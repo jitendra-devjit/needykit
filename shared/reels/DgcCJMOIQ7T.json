@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgcCJMOIQ7T/",
+  "title": "unslop-anything: remove the AI-generated look",
+  "summary": "Shows unslop-anything, an agent skill that detects and fixes generic AI-looking UI in mobile and web apps.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "unslop-anything",
+      "can": "Finds and fixes AI-looking UI with code rules; does not fix functional bugs or measure performance",
+      "tags": "ui review, ai slop, design audit, claude skill, frontend, accessibility, detector",
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Run a design check on a site before showing it to anyone",
+      "type": "skill",
+      "link": "https://github.com/erkamyaman/unslop-anything",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Node 18+; npx unslop-anything. MIT.",
+      "source": "https://github.com/erkamyaman/unslop-anything"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

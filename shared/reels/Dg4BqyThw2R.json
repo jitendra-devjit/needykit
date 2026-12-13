@@ -1,0 +1,40 @@
+{
+  "url": "https://www.instagram.com/reel/Dg4BqyThw2R/",
+  "title": "Reverse engineering tools: IDA, Volatility and REA",
+  "summary": "A short Hindi reel on reverse engineering that shows the IDA disassembler, the Volatility memory forensics framework and REA working with Hopper.",
+  "group": "Dev Tools",
+  "confidence": "medium",
+  "resources": [
+    {
+      "name": "IDA Free",
+      "can": "Disassembles and decompiles x86 programs; free edition is non-commercial and uses cloud decompilers only",
+      "tags": "reverse engineering, disassembler, decompiler, binary analysis, malware, CTF, hex-rays",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Study what a compiled program does while practising CTF challenges",
+      "type": "tool",
+      "link": "https://hex-rays.com/ida-free",
+      "verified": false,
+      "pricing": "freemium",
+      "openSource": false,
+      "about": "Windows, macOS, Linux. Free for non-commercial use; paid plans start at $365 per year.",
+      "source": "https://hex-rays.com/pricing"
+    },
+    {
+      "name": "Volatility 3",
+      "can": "Extracts processes and other evidence from a RAM dump; does not capture the dump itself",
+      "tags": "memory forensics, RAM analysis, malware analysis, incident response, security, python",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Check a memory dump for suspicious running processes",
+      "type": "repo",
+      "link": "https://github.com/volatilityfoundation/volatility3",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Python 3.8+; pip install volatility3. Volatility Software License 1.0.",
+      "source": "https://github.com/volatilityfoundation/volatility3"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/Dg5G7EYPDht/",
+  "title": "Animate Anyone has no code; use Wan-Animate",
+  "summary": "Explains that the Animate Anyone repository contains only a README, licence and demo image, and points to the same team's open Wan-Animate model for animating a character from a video.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Wan-Animate",
+      "can": "Animates a character image with motion from a video or swaps a person; needs a powerful GPU",
+      "tags": "character animation, photo to video, motion transfer, replace person, video generation, wan2.2",
+      "category": "Motion graphics and animation",
+      "where": "Laptop (command line)",
+      "use": "Make a mascot copy a dance from a reference clip",
+      "type": "repo",
+      "link": "https://github.com/Wan-Video/Wan2.2",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Python and torch 2.4+, download Wan2.2-Animate-14B weights; VRAM need not stated, other 14B tasks mention 80GB. Apache-2.0.",
+      "source": "https://github.com/Wan-Video/Wan2.2"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

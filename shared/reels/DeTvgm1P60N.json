@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DeTvgm1P60N/",
+  "title": "9Drive: many Google Drives in one file manager",
+  "summary": "Setup walkthrough for 9Drive, a self-hosted app that joins several Google Drive accounts and S3 buckets into one file manager. It needs Docker and a Google OAuth client.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "9Drive",
+      "can": "Combines several Google Drive and S3 accounts into one view; changes made directly in Drive need a manual sync",
+      "tags": "google drive, cloud storage, file manager, self hosted, s3, merge accounts, backup, docker",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Manage files from several free Google accounts in one place",
+      "type": "repo",
+      "link": "https://github.com/zenhosta/9drive",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Needs Docker (or Node 20+ and MySQL 8+) and a free Google OAuth client. git clone, set .env secrets, docker compose up -d --build. Apache-2.0.",
+      "source": "https://github.com/zenhosta/9drive"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

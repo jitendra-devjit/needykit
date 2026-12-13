@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/Dg5ZWOppDtx/",
+  "title": "YouTube agent skill: 11 skills for creators",
+  "summary": "Shows a free skill pack for Claude Code that helps with YouTube scripts, hooks, titles, retention, Shorts, chapters and planning. It does not publish anything.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "YouTube Agent Skill",
+      "can": "Helps write and score scripts, titles and Shorts ideas; does not film, edit or publish",
+      "tags": "youtube, script writing, hooks, titles, thumbnails, shorts, seo, claude skill",
+      "category": "Social media and marketing",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Draft a video script and test several hooks",
+      "type": "skill",
+      "link": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "/plugin marketplace add Jakeschincariol/youtube-agent-skill. No API key. MIT.",
+      "source": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

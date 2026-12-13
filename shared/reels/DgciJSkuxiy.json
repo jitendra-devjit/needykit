@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgciJSkuxiy/",
+  "title": "brag: make a launch video from your project",
+  "summary": "Shows the brag agent skill, which turns a project you just built into a short shareable launch video.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "brag",
+      "can": "Makes a short launch video with music and motion from your project; voiceover is off by default",
+      "tags": "launch video, demo video, promo, motion graphics, agent skill, hyperframes, share project",
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Make a launch clip for a portfolio project",
+      "type": "skill",
+      "link": "https://github.com/latent-spaces/brag",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Needs Node 22+ and FFmpeg. /plugin marketplace add latent-spaces/brag. MIT.",
+      "source": "https://github.com/latent-spaces/brag"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

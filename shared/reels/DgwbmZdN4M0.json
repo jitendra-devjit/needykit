@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgwbmZdN4M0/",
+  "title": "Magnitude: run big local AI models using SSD and RAM",
+  "summary": "Magnitude is an open-source Rust engine that spreads a large mixture-of-experts model across GPU memory, RAM and SSD so it can run on an ordinary computer. Token speed numbers are the reel's own claims.",
+  "group": "Local AI",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Magnitude",
+      "can": "Runs large GGUF models on a normal computer offline; slower when the model spills to SSD",
+      "tags": "local llm, run AI offline, low vram, inference engine, gguf, openai compatible api, codex, opencode",
+      "category": "AI models and free APIs",
+      "where": "Laptop app",
+      "use": "Run a model bigger than your GPU memory and point a coding agent at it without API bills",
+      "type": "repo",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Windows, macOS, Linux; desktop installer from magnitude.dev/download or CLI install script. Apache-2.0.",
+      "source": "https://github.com/magnitudedev/magnitude"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

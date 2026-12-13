@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/Dg4-8IlzOIC/",
+  "title": "Free Game Claimer: auto-claim free PC games",
+  "summary": "Shows an open-source browser extension that checks Epic Games, Steam, GOG, IndieGala and Prime Gaming and claims free games in your signed-in accounts.",
+  "group": "Automation",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Free Game Claimer",
+      "can": "Claims free games from five stores on a schedule; works only while the browser is running",
+      "tags": "free games, epic games, steam, gog, prime gaming, browser extension, auto claim",
+      "category": "Gaming",
+      "where": "Laptop app",
+      "use": "Collect the weekly free Epic game without remembering to check",
+      "type": "tool",
+      "link": "https://github.com/spin311/epic-free-games-claim",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Chrome or Firefox extension from the Chrome Web Store or Firefox Add-ons; Prime Gaming needs Amazon Prime. GPL-3.0.",
+      "source": "https://github.com/spin311/epic-free-games-claim"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

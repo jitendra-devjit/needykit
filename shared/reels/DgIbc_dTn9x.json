@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgIbc_dTn9x/",
+  "title": "Prism: free open-source download manager",
+  "summary": "Shows Prism, a free open-source alternative to Internet Download Manager that splits a file into up to 32 connections. The speed claim comes from a server that capped each connection.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Prism Download Manager",
+      "can": "Speeds up downloads with up to 32 parallel connections and resume; cannot beat your own internet speed limit",
+      "tags": "download manager, IDM alternative, accelerator, resume, video downloader, torrent, hugging face, youtube",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Download a large Linux ISO or AI model and resume it after the laptop sleeps",
+      "type": "tool",
+      "link": "https://github.com/FortoGraphy/prism-download-manager",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Installers for Windows 10/11, macOS 11+ and Linux (not code-signed). MIT licence.",
+      "source": "https://github.com/FortoGraphy/prism-download-manager"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

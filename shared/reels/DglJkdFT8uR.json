@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DglJkdFT8uR/",
+  "title": "PhoneBox: turn an old phone into a PC panel",
+  "summary": "Shows PhoneBox, a free open-source app that makes an old Android phone a desk screen for PC stats, media controls, shortcut buttons and AI usage limits.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "PhoneBox",
+      "can": "Turns an Android phone into a desk panel with PC stats and buttons; needs an agent app running on the computer",
+      "tags": "old phone, desk dashboard, system monitor, stream deck, second screen, claude usage, android",
+      "category": "Files, security and jobs",
+      "where": "Android phone",
+      "use": "Show CPU, music and Claude limits on a spare phone",
+      "type": "tool",
+      "link": "https://github.com/ersinkoc/phonebox",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Android 5+ with Windows, Linux or macOS; install scripts or releases from the repo. MIT.",
+      "source": "https://github.com/ersinkoc/phonebox"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}

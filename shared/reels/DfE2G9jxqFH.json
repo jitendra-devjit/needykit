@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DfE2G9jxqFH/",
+  "title": "Hermes Agent: open-source agent for content work",
+  "summary": "Pitches Hermes Agent from Nous Research with ten content skills such as video, carousels, SEO and posting. The skill set itself is offered only through a comment, so only the agent is saved.",
+  "group": "AI Agents",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Hermes Agent",
+      "can": "Terminal and chat-app agent that learns skills and runs scheduled jobs; you bring the model or pay for Nous Portal",
+      "tags": "ai agent, personal assistant, telegram, automation, cron, subagents, self improving",
+      "category": "Coding agents and automation",
+      "where": "Laptop (command line)",
+      "use": "Schedule a daily research task that reports to Telegram",
+      "type": "repo",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": true,
+      "about": "Linux, macOS, Windows, Termux; install script from the README. Needs a model API key or Nous Portal. MIT.",
+      "source": "https://github.com/NousResearch/hermes-agent"
+    }
+  ],
+  "addedAt": "2026-12-14"
+}
