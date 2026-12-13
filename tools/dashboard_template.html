@@ -186,17 +186,17 @@ pre{white-space:pre-wrap;font:12.5px/1.6 var(--mono);background:var(--sunken);bo
   <main>
     <div class="bar">
       <button class="control" id="menu" aria-label="Menu">☰</button>
-      <input id="q" type="search" placeholder="Search karo: agent, repo, editing...   ( / )" aria-label="Search">
+      <input id="q" type="search" placeholder="Search: agent, repo, editing...   ( / )" aria-label="Search">
       <select id="sort" class="control" aria-label="Sort">
-        <option value="new">Nayi pehle</option>
-        <option value="old">Purani pehle</option>
-        <option value="stars">Zyada GitHub stars</option>
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="stars">Most GitHub stars</option>
         <option value="title">Title A-Z</option>
       </select>
       <div class="seg" id="layout" role="group" aria-label="Layout">
         <button data-v="list">List</button><button data-v="grid">Cards</button>
       </div>
-      <button class="control" id="copy" title="Jo abhi dikh raha hai, use Claude ko dene layak text me copy karo">Copy</button>
+      <button class="control" id="copy" title="Copy what is shown now as text you can give to Claude">Copy</button>
     </div>
     <div id="out"></div>
   </main>
@@ -204,13 +204,13 @@ pre{white-space:pre-wrap;font:12.5px/1.6 var(--mono);background:var(--sunken);bo
 <dialog id="drawer" aria-label="Detail"></dialog>
 <script id="data" type="application/json">[]</script>
 <script>
-// fixed colour slot per known group; naye group neutral rang lete hain (naam hamesha saath dikhta hai)
+// fixed colour slot per known group; new groups get a neutral colour (the name is always shown)
 const KNOWN = ['AI Agents','Claude Skills/MCP','GitHub Repos','Automation','Video Editing','Shortcuts','Dev Tools'];
-const PRICES = { free: 'Free', freemium: 'Free limit', paid: 'Paid', unknown: 'Price pata nahi' };
+const PRICES = { free: 'Free', freemium: 'Free limit', paid: 'Paid', unknown: 'Price unknown' };
 const TYPES = ['repo','tool','skill','website'];
 const reels = JSON.parse(document.getElementById('data').textContent).map((r, i) => ({
   ...r, i,
-  group: r.group || 'Bina group',
+  group: r.group || 'No group',
   resources: (r.resources || []).map((x) => ({ ...x, pricing: PRICES[x.pricing] ? x.pricing : 'unknown' })),
   title: r.title || (r.summary || 'Find').split(/[.:]/)[0].slice(0, 70),
 }));
@@ -240,18 +240,18 @@ const anchor = (url, label, cls) => el('a', { href: url, class: cls, target: '_b
 const dot = (g) => el('span', { class: 'dot', style: `background:${color(g)}` });
 
 const short = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
-const starText = (x) => (x.stars === undefined ? '' : `★ ${short(x.stars)} · update ${x.updated}${x.archived ? ' · band (archived)' : ''}`);
+const starText = (x) => (x.stars === undefined ? '' : `★ ${short(x.stars)} · update ${x.updated}${x.archived ? ' · archived' : ''}`);
 const topStars = (r) => Math.max(-1, ...r.resources.map((x) => x.stars ?? -1));
-const COMMAND = /(?:\/plugin (?:marketplace add|install)|npx |pip install|uvx |winget install|npm (?:i|install) |claude (?:mcp|plugin) |git clone )[^\n]*?(?=\.(?:\s|$)|,\s|;|\s\(|,?\sphir\b|\saur\b|\sya\b|$)/g;
-const commands = (x) => [...new Set((x.about || '').match(COMMAND) || [])].filter((c) => !/ karke|add\)?$/.test(c)); // prose, not a command
+const COMMAND = /(?:\/plugin (?:marketplace add|install)|npx |pip install|uvx |winget install|npm (?:i|install) |claude (?:mcp|plugin) |git clone )[^\n]*?(?=\.(?:\s|$)|,\s|;|\s\(|,?\sthen\b|\sand\b|\sor\b|$)/g;
+const commands = (x) => [...new Set((x.about || '').match(COMMAND) || [])].filter((c) => !/^git clone (and|into)\b| (to|with) |add\)?$/.test(c)); // prose, not a command
 const commandBox = (x) => commands(x).map((c) => el('div', { class: 'cmd' }, el('code', {}, c), el('button', { class: 'chip', onclick: (e) => copy(c, e.target) }, 'Copy')));
 // what kind of thing it is, worked out from the saved entry so new reels group themselves
-const KINDS = ['Plugins', 'Skills', 'MCP servers', 'Tools aur repos', 'Websites aur data'];
+const KINDS = ['Plugins', 'Skills', 'MCP servers', 'Tools and repos', 'Websites and data'];
 function kind(x) {
   if (/plugin/i.test(x.name) || /\/plugin |claude plugin /i.test(x.about || '') || x.reels.some((r) => /plugin/i.test(r.title))) return 'Plugins';
   if (/\bMCP\b/i.test(x.name)) return 'MCP servers';
   if (x.type === 'skill' || /skills add /.test(x.about || '')) return 'Skills';
-  return x.type === 'website' || x.type === 'data' ? 'Websites aur data' : 'Tools aur repos';
+  return x.type === 'website' || x.type === 'data' ? 'Websites and data' : 'Tools and repos';
 }
 function uniqueResources(list) {
   const map = new Map();
@@ -287,13 +287,13 @@ function sidebar() {
   const go = (page, group, kindName = '') => () => { state.page = page; state.group = group; state.kind = kindName; state.cat = ''; state.type = ''; render(); window.scrollTo(0, 0); };
   side.replaceChildren(
     el('div', { class: 'brand' }, el('span', { class: 'logo' }, 'NK'), 'Needykit'),
-    item('Saari finds', String(reels.length), state.page === 'reels' && !state.group && !state.price, () => { state.price = ''; go('reels', '')(); }),
-    item('Links aur tools', String(uniqueResources(reels).length), state.page === 'links' && !state.kind, go('links', '')),
+    item('All finds', String(reels.length), state.page === 'reels' && !state.group && !state.price, () => { state.price = ''; go('reels', '')(); }),
+    item('Links and tools', String(uniqueResources(reels).length), state.page === 'links' && !state.kind, go('links', '')),
     item('Top GitHub repos ★', '25', state.page === 'top', go('top', '')),
-    el('div', { class: 'label' }, 'Kya cheez hai'),
+    el('div', { class: 'label' }, 'Type'),
     ...KINDS.map((k) => [k, uniqueResources(reels).filter((x) => kind(x) === k).length]).filter(([, n]) => n)
       .map(([k, n]) => item(k, String(n), state.page === 'links' && state.kind === k, go('links', '', k))),
-    el('div', { class: 'label' }, 'Paid ya free'),
+    el('div', { class: 'label' }, 'Price'),
     ...['free', 'freemium', 'paid', 'unknown'].map((p) => [p, uniqueResources(reels).filter((x) => x.pricing === p).length]).filter(([, n]) => n)
       .map(([p, n]) => item(PRICES[p], String(n), state.price === p, () => { state.price = state.price === p ? '' : p; state.group = ''; render(); window.scrollTo(0, 0); }, el('span', { class: `dot ${p}` }))),
     el('div', { class: 'label' }, state.price ? `Groups (${PRICES[state.price]})` : 'Groups'),
@@ -306,14 +306,14 @@ function sidebar() {
 function chips(options) {
   return el('div', { class: 'chips' }, ['', ...options].map((t) =>
     el('button', { class: 'chip', 'aria-pressed': String(state.type === t), onclick: () => { state.type = t; render(); } },
-      t ? t[0].toUpperCase() + t.slice(1) : 'Sab')));
+      t ? t[0].toUpperCase() + t.slice(1) : 'All')));
 }
 
 function tag(x) {
   const body = [x.name, ' ', priceTag(x.pricing)];
   return isUrl(x.link) ? anchor(x.link, body, 'tag') : el('span', { class: 'tag' }, body);
 }
-const lowBadge = (r) => r.confidence === 'low' && el('span', { class: 'badge' }, 'kam bharosa');
+const lowBadge = (r) => r.confidence === 'low' && el('span', { class: 'badge' }, 'low confidence');
 
 const matching = (r) => r.resources.filter((x) => !state.price || x.pricing === state.price);
 
@@ -349,29 +349,29 @@ const countBy = (list, key) => [...list.reduce((m, x) => m.set(key(x), (m.get(ke
 function panels(all) {
   const open = (set) => { Object.assign(state, { page: 'links', group: '', kind: '', cat: '', type: '' }, set); render(); window.scrollTo(0, 0); };
   return el('div', { class: 'panels' },
-    meters('Kaam ke hisaab se', countBy(all, (x) => x.category || 'Baaki').slice(0, 6), (cat) => open({ cat })),
-    meters('Kya cheez hai', countBy(all, kind), (k) => open({ kind: k })),
-    meters('Paid ya free', countBy(all, (x) => PRICES[x.pricing]), (label) => { state.price = Object.keys(PRICES).find((p) => PRICES[p] === label); open({ price: state.price }); }));
+    meters('By job', countBy(all, (x) => x.category || 'Other').slice(0, 6), (cat) => open({ cat })),
+    meters('By type', countBy(all, kind), (k) => open({ kind: k })),
+    meters('By price', countBy(all, (x) => PRICES[x.pricing]), (label) => { state.price = Object.keys(PRICES).find((p) => PRICES[p] === label); open({ price: state.price }); }));
 }
 
 function reelsPage(out) {
   const list = shownReels();
   out.append(
-    el('h1', {}, [state.price && PRICES[state.price], state.group].filter(Boolean).join(' · ') || 'Saari finds'),
-    el('p', { class: 'sub' }, `${list.length} finds dikh rahe hain`),
+    el('h1', {}, [state.price && PRICES[state.price], state.group].filter(Boolean).join(' · ') || 'All finds'),
+    el('p', { class: 'sub' }, `${list.length} finds shown`),
   );
   if (!state.group && !state.price && !state.q && !state.type) {
     const all = uniqueResources(reels);
     out.append(el('div', { class: 'tiles' }, [
       ['Saved finds', reels.length],
-      ['Links aur tools', all.length],
+      ['Links and tools', all.length],
       ['GitHub repos', all.filter((x) => /github\.com/i.test(x.link)).length],
       ['Free tools', all.filter((x) => x.pricing === 'free').length],
     ].map(([label, value]) => el('div', { class: 'tile' }, el('span', {}, label), el('b', {}, String(value))))), panels(all));
   }
   const types = TYPES.filter((t) => reels.some((r) => (!state.group || r.group === state.group) && r.resources.some((x) => x.type === t)));
   if (types.length) out.append(chips(types));
-  if (!list.length) out.append(el('div', { class: 'empty' }, reels.length ? 'Kuch nahi mila. Search ya filter hatao.' : 'Abhi kuch saved nahi hai.'));
+  if (!list.length) out.append(el('div', { class: 'empty' }, reels.length ? 'Nothing found. Clear the search or filter.' : 'Nothing saved yet.'));
   else out.append(state.layout === 'list' ? reelTable(list) : el('div', { class: 'grid' }, list.map(card)));
 }
 
@@ -379,41 +379,41 @@ function shownLinks() {
   const q = state.q.trim().toLowerCase();
   return uniqueResources(reels)
     .filter((x) => (!state.price || x.pricing === state.price) && (!state.type || x.type === state.type) && (!q || `${x.name} ${x.link} ${x.can || ''} ${x.tags || ''} ${x.category || ''} ${x.where || ''} ${x.use || ''} ${x.about || ''} ${x.reels.map((r) => r.title + ' ' + r.group).join(' ')}`.toLowerCase().includes(q)))
-    .sort((a, b) => (a.category || 'Baaki').localeCompare(b.category || 'Baaki') || (b.stars ?? -1) - (a.stars ?? -1) || a.name.localeCompare(b.name));
+    .sort((a, b) => (a.category || 'Other').localeCompare(b.category || 'Other') || (b.stars ?? -1) - (a.stars ?? -1) || a.name.localeCompare(b.name));
 }
 
 function topPage(out) {
   const list = shownLinks().filter((x) => x.stars !== undefined && !x.archived).sort((a, b) => b.stars - a.stars).slice(0, 25);
-  out.append(el('h1', {}, 'Top GitHub repos'), el('p', { class: 'sub' }, 'Aapke collection me sabse zyada stars wale. Stars popularity batate hain, quality ya safety nahi.'));
-  if (!list.length) return out.append(el('div', { class: 'empty' }, 'Kuch nahi mila.'));
-  out.append(table(['#', 'Naam', 'Stars', 'Price', 'Kya kar sakta hai', 'Category'], list.map((x, i) => [
+  out.append(el('h1', {}, 'Top GitHub repos'), el('p', { class: 'sub' }, 'The most starred in your collection. Stars show popularity, not quality or safety.'));
+  if (!list.length) return out.append(el('div', { class: 'empty' }, 'Nothing found.'));
+  out.append(table(['#', 'Name', 'Stars', 'Price', 'What it does', 'Category'], list.map((x, i) => [
     String(i + 1),
     anchor(x.link, x.name),
     [el('b', {}, short(x.stars)), el('div', { class: 'meta' }, `update ${x.updated}`)],
     priceTag(x.pricing),
     [el('div', { class: 'about' }, x.can || 'unknown'), ...commandBox(x)],
-    x.category || 'Baaki',
+    x.category || 'Other',
   ])));
 }
 
-const sourceLink = (r) => isUrl(r.url) && el('a', { href: r.url, class: 'src', target: '_blank', rel: 'noreferrer', title: 'Source post kholo', 'aria-label': 'Source post kholo' }, '\u25b6');
+const sourceLink = (r) => isUrl(r.url) && el('a', { href: r.url, class: 'src', target: '_blank', rel: 'noreferrer', title: 'Open source post', 'aria-label': 'Open source post' }, '\u25b6');
 const toolLink = (x, label, cls) => (isUrl(x.link) ? anchor(x.link, label, cls) : el('span', { class: cls }, label));
 function toolCard(x) {
   return el('article', { class: 'card tool' },
     el('div', { class: 'head' }, toolLink(x, x.name, 'name'), sourceLink(x.reels[0]), priceTag(x.pricing)),
-    el('div', { class: 'meta' }, kind(x).replace(/s$| aur.*$/, ''), x.openSource ? '· open source' : null, starText(x) ? `· ${starText(x)}` : null),
+    el('div', { class: 'meta' }, kind(x).replace(/s$| and.*$/, ''), x.openSource ? '· open source' : null, starText(x) ? `· ${starText(x)}` : null),
     el('p', { class: 'can' }, x.can || x.about || 'unknown'),
-    x.where ? el('div', { class: 'meta' }, `Kahan: ${x.where}`) : null,
+    x.where ? el('div', { class: 'meta' }, `Where: ${x.where}`) : null,
     ...commandBox(x),
     el('div', { class: 'foot' },
-      el('button', { onclick: () => detail(x.reels[0]) }, 'Poori detail'),
-      isUrl(x.link) && !x.verified ? el('span', { class: 'badge' }, 'link check nahi hua') : null,
-      isUrl(x.link) ? anchor(x.link, 'Kholo \u2197') : el('span', { class: 'meta' }, 'link nahi mila')),
+      el('button', { onclick: () => detail(x.reels[0]) }, 'Full details'),
+      isUrl(x.link) && !x.verified ? el('span', { class: 'badge' }, 'link not checked') : null,
+      isUrl(x.link) ? anchor(x.link, 'Open \u2197') : el('span', { class: 'meta' }, 'no link found')),
   );
 }
 
-const toolTable = (list) => table(['Naam', 'Price', 'Kya kar sakta hai / kaise lagayein', 'Kahan se'], list.map((x) => [
-  [toolLink(x, el('b', {}, x.name)), ' ', sourceLink(x.reels[0]), starText(x) ? el('div', { class: 'meta' }, starText(x)) : null, x.where ? el('div', { class: 'meta' }, `Kahan: ${x.where}`) : null],
+const toolTable = (list) => table(['Name', 'Price', 'What it does / how to install', 'Found in'], list.map((x) => [
+  [toolLink(x, el('b', {}, x.name)), ' ', sourceLink(x.reels[0]), starText(x) ? el('div', { class: 'meta' }, starText(x)) : null, x.where ? el('div', { class: 'meta' }, `Where: ${x.where}`) : null],
   priceTag(x.pricing),
   [el('div', { class: 'about' }, el('b', {}, x.can || 'unknown')), el('div', { class: 'about' }, x.about || ''), ...commandBox(x)],
   x.reels.map((r) => el('div', {}, el('button', { class: 'open', onclick: () => detail(r) }, r.title))),
@@ -421,16 +421,16 @@ const toolTable = (list) => table(['Naam', 'Price', 'Kya kar sakta hai / kaise l
 
 function linksPage(out) {
   const found = shownLinks().filter((x) => !state.kind || kind(x) === state.kind);
-  const cats = [...new Set(found.map((x) => x.category || 'Baaki'))];
-  const list = found.filter((x) => !state.cat || (x.category || 'Baaki') === state.cat);
+  const cats = [...new Set(found.map((x) => x.category || 'Other'))];
+  const list = found.filter((x) => !state.cat || (x.category || 'Other') === state.cat);
   out.append(
-    el('h1', {}, state.kind || 'Links aur tools'),
-    el('p', { class: 'sub' }, `${list.length} cheezein, kaam ke hisaab se`),
-    el('div', { class: 'chips' }, ['', ...cats].map((c) => el('button', { class: 'chip', 'aria-pressed': String(state.cat === c), onclick: () => { state.cat = c; render(); } }, c || 'Sab kaam'))),
+    el('h1', {}, state.kind || 'Links and tools'),
+    el('p', { class: 'sub' }, `${list.length} items, grouped by job`),
+    el('div', { class: 'chips' }, ['', ...cats].map((c) => el('button', { class: 'chip', 'aria-pressed': String(state.cat === c), onclick: () => { state.cat = c; render(); } }, c || 'All jobs'))),
   );
-  if (!list.length) return out.append(el('div', { class: 'empty' }, 'Kuch nahi mila.'));
+  if (!list.length) return out.append(el('div', { class: 'empty' }, 'Nothing found.'));
   for (const cat of cats) {
-    const inCat = list.filter((x) => (x.category || 'Baaki') === cat);
+    const inCat = list.filter((x) => (x.category || 'Other') === cat);
     if (inCat.length) out.append(el('div', { class: 'section' }, cat, el('span', {}, String(inCat.length))),
       state.layout === 'list' ? toolTable(inCat) : el('div', { class: 'grid' }, inCat.map(toolCard)));
   }
@@ -441,25 +441,25 @@ function detail(r) {
   d.replaceChildren(
     el('div', { class: 'dhead' }, el('span', { class: 'meta' }, dot(r.group), r.group),
       el('button', { class: 'control', onclick: (e) => copy(markdown([r]), e.target) }, 'Copy'),
-      el('button', { class: 'control', onclick: () => d.close() }, 'Band karo')),
+      el('button', { class: 'control', onclick: () => d.close() }, 'Close')),
     el('div', { class: 'dbody' },
       el('h2', {}, r.title),
-      el('div', { class: 'meta' }, `${r.addedAt || ''} · bharosa: ${r.confidence || 'unknown'}${r.sharedBy ? ` · bheji: ${r.sharedBy}` : ''}`),
-      el('h3', {}, 'Saar'), el('div', {}, r.summary || 'unknown'),
-      r.resources.length ? [el('h3', {}, 'Links aur tools'), r.resources.map((x) => el('div', { class: 'res' },
+      el('div', { class: 'meta' }, `${r.addedAt || ''} · confidence: ${r.confidence || 'unknown'}${r.sharedBy ? ` · sent by: ${r.sharedBy}` : ''}`),
+      el('h3', {}, 'Summary'), el('div', {}, r.summary || 'unknown'),
+      r.resources.length ? [el('h3', {}, 'Links and tools'), r.resources.map((x) => el('div', { class: 'res' },
         el('div', {}, el('b', {}, x.name), ' ', sourceLink(r), ' ', priceTag(x.pricing),
           starText(x) ? el('small', {}, ` ${starText(x)} `) : null,
-          el('small', {}, `${x.type}${x.openSource ? ' · open source' : ''} · `, x.verified ? el('span', { class: 'ok' }, 'link check kiya') : 'link check nahi hua'),
+          el('small', {}, `${x.type}${x.openSource ? ' · open source' : ''} · `, x.verified ? el('span', { class: 'ok' }, 'link checked') : 'link not checked'),
           x.can ? el('p', { class: 'about' }, el('b', {}, x.can)) : null,
-          x.where ? el('p', { class: 'about' }, `Kahan chalta hai: ${x.where}`) : null,
-          x.use ? el('p', { class: 'about' }, `Kis kaam me: ${x.use}`) : null,
+          x.where ? el('p', { class: 'about' }, `Runs on: ${x.where}`) : null,
+          x.use ? el('p', { class: 'about' }, `Use it for: ${x.use}`) : null,
           x.about ? el('p', { class: 'about' }, x.about) : null,
           ...commandBox(x),
-          isUrl(x.source) ? el('small', {}, anchor(x.source, 'Jaankari ka source')) : null),
-        isUrl(x.link) ? anchor(x.link, 'Kholo') : el('span', { class: 'meta' }, 'link nahi mila')))] : null,
-      r.seenOnScreen ? [el('h3', {}, 'Screen par dikha'), el('pre', {}, r.seenOnScreen)] : null,
+          isUrl(x.source) ? el('small', {}, anchor(x.source, 'Info source')) : null),
+        isUrl(x.link) ? anchor(x.link, 'Open') : el('span', { class: 'meta' }, 'no link found')))] : null,
+      r.seenOnScreen ? [el('h3', {}, 'Shown on screen'), el('pre', {}, r.seenOnScreen)] : null,
       r.caption ? [el('h3', {}, 'Caption'), el('pre', {}, r.caption)] : null,
-      el('p', { style: 'margin-top:24px' }, isUrl(r.url) && anchor(r.url, 'Source kholo', 'primary')),
+      el('p', { style: 'margin-top:24px' }, isUrl(r.url) && anchor(r.url, 'Open source', 'primary')),
     ),
   );
   if (!d.open) d.showModal();
@@ -476,8 +476,8 @@ const markdown = (list) => list.map((r) => [
 
 async function copy(text, button) {
   const old = button.textContent;
-  try { await navigator.clipboard.writeText(text); button.textContent = 'Copy ho gaya'; }
-  catch { button.textContent = 'Copy nahi hua'; }
+  try { await navigator.clipboard.writeText(text); button.textContent = 'Copied'; }
+  catch { button.textContent = 'Copy failed'; }
   setTimeout(() => { button.textContent = old; }, 1500);
 }
 

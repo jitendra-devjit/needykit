@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/reel/DgfQAXFoLja/",
-  "title": "APK Start: Windows par Android APK chalao",
-  "summary": "APK file double-click karke Windows par install aur alag window me chalane wala free open-source tool. Abhi early version hai aur download bada hai.",
+  "title": "APK Start: run Android APKs on Windows",
+  "summary": "Free open-source tool that installs an APK on Windows by double-click and runs it in its own window. Still an early version and a large download.",
   "group": "Dev Tools",
   "confidence": "high",
   "resources": [
     {
       "name": "ApkStart",
-      "can": "Windows par APK apni window me chalata hai; early version hai, anti-emulator apps fail ho sakte hain",
+      "can": "Runs APKs in their own window on Windows; early version, anti-emulator apps may fail",
       "tags": "android, apk, windows, emulator, run android apps, wsa alternative",
-      "category": "App aur backend",
+      "category": "App and backend",
       "where": "Laptop app",
-      "use": "Apni Android app ka APK laptop par jaldi test karna",
+      "use": "Quickly testing your Android app's APK on a laptop",
       "type": "repo",
       "link": "https://github.com/RoutineMiku/apkstart",
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Windows 10/11 64-bit, virtualization on rakho, ~1.3 GB space. GitHub Releases ya Microsoft Store se. MIT.",
+      "about": "Windows 10/11 64-bit, keep virtualization on, ~1.3 GB space. From GitHub Releases or Microsoft Store. MIT.",
       "source": "https://github.com/RoutineMiku/apkstart"
     }
   ],

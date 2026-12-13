@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dg16snvxq7b/",
-  "title": "Claude se motion graphics ke 7 GitHub repos",
-  "summary": "Claude ko motion studio banane ke 7 repos: film styles, math animation, pixel effects, beat analysis, product promo recipes, Blender control aur 3D physics. Stars reel ke hisaab se hain.",
+  "title": "7 GitHub repos for motion graphics with Claude",
+  "summary": "7 repos that turn Claude into a motion studio: film styles, maths animation, pixel effects, beat analysis, product promo recipes, Blender control and 3D physics. Star counts are from the reel.",
   "group": "Video Editing",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "99 code-made film styles: claude plugin marketplace add lemomo-ai/lemo-opuscar, phir claude plugin install lemo-opuscar@lemolab. Node 20+, ffmpeg 7+, Python 3.11+. Code MIT, docs CC BY-NC.",
+      "about": "99 code-made film styles: claude plugin marketplace add lemomo-ai/lemo-opuscar, then claude plugin install lemo-opuscar@lemolab. Node 20+, ffmpeg 7+, Python 3.11+. Code MIT, docs CC BY-NC.",
       "source": "https://github.com/lemomo-ai/lemo-opuscar",
-      "can": "99 film styles me code se video banata hai",
+      "can": "Makes video from code in 99 film styles",
       "tags": "film style video create",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Manim (Community)",
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Python se math animation (MIT).",
+      "about": "Maths animation with Python (MIT).",
       "source": "https://github.com/ManimCommunity/manim",
-      "can": "Python code se maths/explainer animation (community version, naye logon ke liye)",
+      "can": "Maths and explainer animation from Python code (community version, good for beginners)",
       "tags": "explainer animation math python",
-      "category": "Motion graphics aur animation",
+      "category": "Motion graphics and animation",
       "where": "Laptop (command line)"
     },
     {
@@ -39,12 +39,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "244 pixel art effects code me + Claude skill (MIT): /plugin marketplace add patch-gg/pixelfx.",
+      "about": "244 pixel art effects in code plus a Claude skill (MIT): /plugin marketplace add patch-gg/pixelfx.",
       "source": "https://github.com/patch-gg/pixelfx",
-      "can": "Pixel art wale animation effects",
+      "can": "Pixel art animation effects",
       "tags": "pixel art effects animation",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "librosa",
@@ -53,12 +53,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Beat detection ke liye Python library (ISC): pip install librosa.",
+      "about": "Python library for beat detection (ISC): pip install librosa.",
       "source": "https://github.com/librosa/librosa",
-      "can": "Audio me beat aur tempo pakadta hai, taaki cut music par lage",
+      "can": "Detects beat and tempo so cuts land on the music",
       "tags": "audio analysis beat detection music tempo",
-      "category": "Sunna aur dekhna",
-      "where": "Code library (apne project me)"
+      "category": "Hearing and seeing",
+      "where": "Code library (in your project)"
     },
     {
       "name": "video-shotcraft",
@@ -67,12 +67,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Remotion se product promo, 124 shot recipes (Apache-2.0): npx skills add Vincentwei1021/video-shotcraft. Node aur FFmpeg chahiye.",
+      "about": "Product promos with Remotion, 124 shot recipes (Apache-2.0): npx skills add Vincentwei1021/video-shotcraft. Needs Node and FFmpeg.",
       "source": "https://github.com/Vincentwei1021/video-shotcraft",
-      "can": "Remotion se product promo video banata hai",
+      "can": "Makes product promo videos with Remotion",
       "tags": "promo product video remotion",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "MCP for Blender",
@@ -81,12 +81,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "LLM se Blender control (GPL-3.0). Windows: uv install karke uvx mcp-for-blender setup. Blender aur AI app chahiye.",
+      "about": "Control Blender from an LLM (GPL-3.0). Windows: install uv, then uvx mcp-for-blender setup. Needs Blender and an AI app.",
       "source": "https://github.com/ahujasid/mcp-for-blender",
-      "can": "Chat se Blender me 3D model aur scene banwata hai",
+      "can": "Builds 3D models and scenes in Blender from chat",
       "tags": "blender 3d model mcp",
       "category": "3D",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "React Three Rapier",
@@ -95,12 +95,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "React Three Fiber me Rapier physics (MIT): npm install @react-three/rapier.",
+      "about": "Rapier physics in React Three Fiber (MIT): npm install @react-three/rapier.",
       "source": "https://github.com/pmndrs/react-three-rapier",
-      "can": "Web 3D me physics: girna, takrana",
+      "can": "Physics in web 3D: falling and colliding",
       "tags": "physics 3d react",
       "category": "3D",
-      "where": "Code library (apne project me)"
+      "where": "Code library (in your project)"
     }
   ],
   "confidence": "high",

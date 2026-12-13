@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/reel/DgcoV7UylIF/",
-  "title": "Sellbird (pehle Harvey): cold email sales agent",
-  "summary": "Open-source agent jo businesses dhoondhta hai, personal cold email likhta hai aur replies sambhalta hai. Claude ya ChatGPT subscription par chalta hai. Reel me Instantly se bhejne ki baat hai, README me Instantly ka zikr nahi mila.",
+  "title": "Sellbird (formerly Harvey): cold email sales agent",
+  "summary": "Open-source agent that finds businesses, writes personal cold emails and handles replies. Runs on a Claude or ChatGPT subscription. The reel mentions sending through Instantly, but the README does not.",
   "group": "AI Agents",
   "confidence": "high",
   "resources": [
     {
       "name": "Sellbird",
-      "can": "lead dhoondhkar cold email likhta aur bhejta hai, par mailbox aur Claude/ChatGPT plan alag chahiye",
+      "can": "Finds leads, writes and sends cold email, but needs a separate mailbox and Claude or ChatGPT plan",
       "tags": "cold email, outreach, sales agent, leads, sdr, marketing, automation, harvey",
-      "category": "Social media aur marketing",
+      "category": "Social media and marketing",
       "where": "Laptop (command line)",
-      "use": "Apni freelance web service ke liye local businesses ko approval ke saath email bhejna",
+      "use": "Emailing local businesses about your freelance web service, with your approval",
       "type": "repo",
       "link": "https://github.com/ethanplusai/sellbird",
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "AGPL-3.0; Python 3.11+, Claude Pro/Max ya ChatGPT plan aur Gmail/SMTP mailbox chahiye. Repo clone karke Claude Code se setup karwao.",
+      "about": "AGPL-3.0; needs Python 3.11+, a Claude Pro/Max or ChatGPT plan and a Gmail or SMTP mailbox. Clone the repo and let Claude Code set it up.",
       "source": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/README.md"
     }
   ],

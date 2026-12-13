@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DggFRN3sG34/",
-  "title": "ECC: Claude Code ke liye agents aur skills pack",
-  "summary": "Portuguese reel: ECC naam ka free repo, jo Claude Code ko agents, skills, commands aur hooks ka poora setup deta hai, taaki alag agents code, test aur review karein. Repo page par abhi counts reel se zyada dikhe (72 agents, 328 skills, 99 commands) aur install se pehle '/plugin marketplace add https://github.com/affaan-m/ECC' bhi chahiye. Hackathon jeetne aur Anthropic wale daave verify nahi hue. Hooks aapke system par code chalate hain, install se pehle dekh lena.",
+  "title": "ECC: a pack of agents and skills for Claude Code",
+  "summary": "Portuguese reel: a free repo called ECC that gives Claude Code a full setup of agents, skills, commands and hooks, so separate agents code, test and review. The repo page now shows higher counts than the reel (72 agents, 328 skills, 99 commands), and installing first needs '/plugin marketplace add https://github.com/affaan-m/ECC'. The hackathon win and Anthropic claims are not verified. Hooks run code on your system, so read them before installing.",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Claude Code, Codex, OpenCode ke liye agents, skills, memory aur security setup (MIT): npx ecc-universal setup. Hooks aapke system par code chalate hain, pehle dekh lena.",
+      "about": "Agents, skills, memory and security setup for Claude Code, Codex and OpenCode (MIT): npx ecc-universal setup. Hooks run code on your system, so read them first.",
       "source": "https://github.com/affaan-m/ECC",
-      "can": "Claude Code ko ready agents, skills, memory aur security setup deta hai",
+      "can": "Gives Claude Code a ready setup of agents, skills, memory and security",
       "tags": "agents skills memory security setup claude code",
-      "category": "Claude ko mazboot banana",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent"
     }
   ],
   "confidence": "high",

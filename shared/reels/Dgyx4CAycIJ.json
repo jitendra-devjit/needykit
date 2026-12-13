@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dgyx4CAycIJ/",
-  "title": "10 MCP se client se payment tak ka kaam",
-  "summary": "10 MCP se freelance website ka poora kaam Claude se karane ka idea: Apify (Google Maps se local businesses), Playwright (unki website/reviews), Figma (UI design), Magnific (stock photos), Gmail (pitch mail), GitHub (code save), Supabase (forms/bookings database), Ahrefs (keyword research/SEO), Hostinger/Netlify/Vercel (live karna), Razorpay (payment). Kuch services paid ho sakti hain. Outreach mail aur payment wale step khud check karke hi chalana.",
+  "title": "10 MCPs for a job from client to payment",
+  "summary": "An idea for doing a whole freelance website job with Claude using 10 MCPs: Apify (local businesses from Google Maps), Playwright (their website and reviews), Figma (UI design), Magnific (stock photos), Gmail (pitch email), GitHub (save code), Supabase (database for forms and bookings), Ahrefs (keyword research and SEO), Hostinger/Netlify/Vercel (go live), Razorpay (payment). Some services may be paid. Run the outreach email and payment steps only after checking them yourself.",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": true,
-      "about": "Web/Maps/social data nikalne wale scrapers. Server open source; service me $5/month free credit. Claude Code: claude mcp add apify \"https://mcp.apify.com\" -t http",
+      "about": "Scrapers that pull web, Maps and social data. The server is open source; the service gives $5/month of free credit. Claude Code: claude mcp add apify \"https://mcp.apify.com\" -t http",
       "source": "https://apify.com/pricing",
-      "can": "Web, Maps aur social media se data scrape karta hai",
+      "can": "Scrapes data from the web, Maps and social media",
       "tags": "scrape web data leads maps social",
-      "category": "Social media aur marketing",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Social media and marketing",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Playwright MCP",
@@ -25,12 +25,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "AI se browser chalwane ka Microsoft ka MCP (Apache-2.0): claude mcp add playwright npx @playwright/mcp@latest",
+      "about": "Microsoft's MCP for AI browser control (Apache-2.0): claude mcp add playwright npx @playwright/mcp@latest",
       "source": "https://github.com/microsoft/playwright-mcp",
-      "can": "AI se browser chalwata hai: kholna, click, form, test, screenshot",
+      "can": "Lets AI drive a browser: open, click, fill forms, test, screenshot",
       "tags": "browser automation test click screenshot website",
-      "category": "Coding agents aur automation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Coding agents and automation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "GitHub MCP",
@@ -39,12 +39,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "GitHub ka official MCP server (MIT). Personal access token lagta hai, Docker ya remote server se chalta hai.",
+      "about": "GitHub's official MCP server (MIT). Needs a personal access token; runs through Docker or a remote server.",
       "source": "https://github.com/github/github-mcp-server",
-      "can": "AI se GitHub par repos, issues aur pull requests sambhalta hai",
+      "can": "Lets AI manage repos, issues and pull requests on GitHub",
       "tags": "github repo issue pull request",
-      "category": "Coding agents aur automation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Coding agents and automation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Supabase MCP",
@@ -53,12 +53,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": true,
-      "about": "Database aur auth ko AI se jodo. Free plan: 500 MB database, 2 projects, 1 hafta idle rahe to pause.",
+      "about": "Connect your database and auth to AI. Free plan: 500 MB database, 2 projects, paused after 1 week idle.",
       "source": "https://supabase.com/pricing",
-      "can": "AI se database, tables aur login (auth) banata aur sambhalta hai",
+      "can": "Lets AI create and manage databases, tables and login (auth)",
       "tags": "database auth backend sql postgres",
-      "category": "App aur backend",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "App and backend",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Razorpay MCP",
@@ -67,12 +67,12 @@
       "verified": true,
       "pricing": "paid",
       "openSource": true,
-      "about": "Razorpay ka official MCP (MIT). Server free, par payment par Razorpay ki fee lagti hai.",
+      "about": "Razorpay's official MCP (MIT). The server is free, but Razorpay charges a fee on payments.",
       "source": "https://github.com/razorpay/razorpay-mcp-server",
-      "can": "AI se payment link aur payment ka kaam (paid fee)",
+      "can": "Payment links and payment tasks through AI (paid fee)",
       "tags": "payment money razorpay invoice client",
-      "category": "App aur backend",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "App and backend",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Hostinger MCP",
@@ -81,12 +81,12 @@
       "verified": true,
       "pricing": "paid",
       "openSource": true,
-      "about": "Hosting manage karne ka MCP (MIT): claude mcp add --transport http hostinger https://mcp.hostinger.com. Hostinger ki hosting paid hai.",
+      "about": "MCP for managing hosting (MIT): claude mcp add --transport http hostinger https://mcp.hostinger.com. Hostinger hosting is paid.",
       "source": "https://github.com/hostinger/mcp",
-      "can": "AI se website hosting aur domain manage karta hai",
+      "can": "Lets AI manage website hosting and domains",
       "tags": "hosting deploy domain website",
-      "category": "App aur backend",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "App and backend",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Figma MCP",
@@ -95,12 +95,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": false,
-      "about": "Figma ka official MCP, design padhne/banane ke liye. Starter plan par tool calls ki chhoti limit (docs me 20/month, purane page par 6).",
+      "about": "Figma's official MCP for reading and creating designs. The Starter plan has a small tool call limit (20/month in the docs, 6 on an older page).",
       "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
-      "can": "Figma design ko padh kar code banata hai",
+      "can": "Reads a Figma design and writes the code",
       "tags": "figma design to code ui",
-      "category": "Images aur design",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Images and design",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Gmail MCP",
@@ -109,12 +109,12 @@
       "verified": true,
       "pricing": "unknown",
       "openSource": false,
-      "about": "Google ka official remote MCP: https://gmailmcp.googleapis.com/mcp/v1 (Google sign-in). Price ke baare me sources alag hain.",
+      "about": "Google's official remote MCP: https://gmailmcp.googleapis.com/mcp/v1 (Google sign-in). Sources disagree on price.",
       "source": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
-      "can": "AI se email padhta aur draft karta hai",
+      "can": "Reads and drafts email with AI",
       "tags": "email gmail draft inbox",
-      "category": "App aur backend",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "App and backend",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Magnific MCP",
@@ -123,12 +123,12 @@
       "verified": true,
       "pricing": "unknown",
       "openSource": false,
-      "about": "Image upscale aur stock media. https://mcp.magnific.com; usage account ke credits se katta hai. Free limit confirm nahi.",
+      "about": "Image upscaling and stock media. https://mcp.magnific.com; usage is deducted from account credits. Free limit not confirmed.",
       "source": "https://docs.magnific.com/modelcontextprotocol.md",
-      "can": "Image ki quality aur size badhata hai, stock media deta hai",
+      "can": "Improves image quality and size, offers stock media",
       "tags": "image upscale enhance stock photo",
-      "category": "Images aur design",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Images and design",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Ahrefs MCP",
@@ -137,12 +137,12 @@
       "verified": true,
       "pricing": "paid",
       "openSource": false,
-      "about": "Keyword research aur SEO data. Ahrefs ke paid plan me aata hai (Lite lagbhag $129/month).",
+      "about": "Keyword research and SEO data. Included in Ahrefs paid plans (Lite about $129/month).",
       "source": "https://ahrefs.com/pricing",
-      "can": "Keyword research aur SEO data deta hai (paid)",
+      "can": "Provides keyword research and SEO data (paid)",
       "tags": "seo keyword research ranking",
-      "category": "Social media aur marketing",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Social media and marketing",
+      "where": "Inside Claude Code / an AI agent"
     }
   ],
   "confidence": "high",

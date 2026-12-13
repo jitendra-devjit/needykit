@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/p/DfwRelXMSzr/",
-  "title": "14 paid AI tools ke free alternatives",
-  "summary": "Image post: 14 paid AI tools ke free alternatives ki list (jaise Claude Code ki jagah Open Code, Cursor ki jagah Cline, Zapier ki jagah n8n). 'Free' ka daava creator ka hai; har tool ki limits check nahi ki gayi. Open Code, Open Design aur n8n self-hosted ke free/open hone ki jaankari unki sites/docs se mili; Cline open source hai par model ki key aapki lagti hai.",
+  "title": "Free alternatives to 14 paid AI tools",
+  "summary": "Image post: free alternatives to 14 paid AI tools (such as Open Code instead of Claude Code, Cline instead of Cursor, n8n instead of Zapier). The \"free\" claim is the creator's; the limits of each tool were not checked. That Open Code, Open Design and self-hosted n8n are free or open comes from their sites and docs; Cline is open source but you pay for the model key.",
   "group": "AI Tool Lists",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Terminal me chalne wala coding agent (MIT). Lagane ke liye: npm i -g @opencode/cli@latest. Model ki API key ka kharcha alag ho sakta hai.",
+      "about": "Coding agent that runs in the terminal (MIT). Install: npm i -g @opencode/cli@latest. The model API key may cost extra.",
       "source": "https://github.com/anomalyco/opencode",
-      "can": "Terminal me AI coding agent: code likhta, badalta aur chalata hai, model aap chunte ho",
+      "can": "AI coding agent in the terminal: writes, changes and runs code, with a model you choose",
       "tags": "coding agent terminal cli code",
-      "category": "Coding agents aur automation",
+      "category": "Coding agents and automation",
       "where": "Laptop (command line)"
     },
     {
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "AI design workspace (Apache-2.0), prototypes, websites, slides. Local chalta hai: git clone https://github.com/nexu-io/open-design.git. AI model aapko lagana padta hai.",
+      "about": "AI design workspace (Apache-2.0) for prototypes, websites and slides. Runs locally: git clone https://github.com/nexu-io/open-design.git. You have to connect an AI model.",
       "source": "https://github.com/nexu-io/open-design",
-      "can": "AI se prototype, website aur slides design karta hai, laptop par",
+      "can": "Designs prototypes, websites and slides with AI, on your laptop",
       "tags": "design ui prototype website slides",
-      "category": "Images aur design",
+      "category": "Images and design",
       "where": "Laptop (command line)"
     },
     {
@@ -39,12 +39,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "VS Code / CLI coding agent (Apache-2.0): npm i -g cline. Model ki API key ka kharcha aapka.",
+      "about": "Coding agent for VS Code and CLI (Apache-2.0): npm i -g cline. You pay for the model API key.",
       "source": "https://github.com/cline/cline",
-      "can": "VS Code ke andar AI coding agent: files banata, edit karta, command chalata hai",
+      "can": "AI coding agent inside VS Code: creates and edits files and runs commands",
       "tags": "coding agent vscode code",
-      "category": "Coding agents aur automation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Coding agents and automation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "n8n Community Edition docs",
@@ -53,11 +53,11 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": false,
-      "about": "Workflow automation. Khud host karo to free (fair-code license, poora open source nahi); cloud paid. Docker image: docker.n8n.io/n8nio/n8n, port 5678.",
+      "about": "Workflow automation. Free if you self-host (fair-code license, not fully open source); cloud is paid. Docker image: docker.n8n.io/n8nio/n8n, port 5678.",
       "source": "https://github.com/n8n-io/n8n",
-      "can": "Apps ko jodkar automation workflow banata hai (ek event par doosra kaam)",
+      "can": "Builds automation workflows that connect apps (one event triggers another task)",
       "tags": "automation workflow integration no-code",
-      "category": "Coding agents aur automation",
+      "category": "Coding agents and automation",
       "where": "Laptop (command line)"
     }
   ],

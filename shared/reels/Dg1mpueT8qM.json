@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dg1mpueT8qM/",
-  "title": "Claude Code limit bachane ke 5 commands",
-  "summary": "Claude Code ki 5-hour limit bachane ke 5 commands: /clear (naye task par fresh session), /compact (lambi chat ka summary), /rewind (galat change chat se hatao), /advisor (coding Sonnet, mushkil faisle par Opus), /usage (tokens kahan ja rahe, F se fix). /advisor official docs me experimental feature hai aur advisor ke tokens alag se lagte hain.",
+  "title": "5 commands to save your Claude Code limit",
+  "summary": "5 commands to make the 5-hour Claude Code limit last: /clear (fresh session for a new task), /compact (summarise a long chat), /rewind (remove a wrong change from the chat), /advisor (code with Sonnet, use Opus for hard decisions), /usage (see where tokens go, press F to fix). The official docs call /advisor experimental, and advisor tokens are charged separately.",
   "group": "Shortcuts",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "paid",
       "openSource": false,
-      "about": "/advisor command ke official docs. Claude Code ke liye Claude subscription ya API chahiye.",
+      "about": "Official docs for the /advisor command. Claude Code needs a Claude subscription or API access.",
       "source": "https://code.claude.com/docs/en/advisor",
-      "can": "/advisor command samjhata hai: kaam ke beech ek doosre model se salah",
+      "can": "Explains the /advisor command: ask a second model for advice mid-task",
       "tags": "claude code limit advisor command docs",
-      "category": "Claude ko mazboot banana",
+      "category": "Boosting Claude",
       "where": "Website"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgnR9BOA1ca/",
-  "title": "Claude ke 5 free plugins (memory, docs, design)",
-  "summary": "5 Claude plugins: pehle brainstorm aur plan karwane wala (audio me Superpowers bola), project yaad rakhne wala, latest documentation dene wala, AI jaisi na dikhne wali website design wala, aur marketing wala. Superpowers aur marketing table saaf hain; claude-mem, Context7 aur frontend-design maine kaam ke description se pehchane hain (andaza, reel me naam chhupe the).",
+  "title": "5 free plugins for Claude (memory, docs, design)",
+  "summary": "5 Claude plugins: one that makes it brainstorm and plan first (Superpowers was said in the audio), one that remembers your project, one that supplies the latest documentation, one for website design that does not look AI made, and one for marketing. Superpowers and marketing are clear; claude-mem, Context7 and frontend-design were identified from the description of what they do (an inference, the names were hidden in the reel).",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Code se pehle brainstorm, plan, TDD wala workflow (MIT): /plugin install superpowers@claude-plugins-official.",
+      "about": "Brainstorm, plan and TDD workflow before coding (MIT): /plugin install superpowers@claude-plugins-official.",
       "source": "https://github.com/obra/superpowers",
-      "can": "Claude ko code se pehle plan aur test karne ka tareeka deta hai",
+      "can": "Gives Claude a way to plan and test before coding",
       "tags": "plan brainstorm test tdd workflow",
-      "category": "Claude ko mazboot banana",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "claude-mem",
@@ -25,12 +25,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": true,
-      "about": "Sessions ke beech project memory (Apache-2.0): npx claude-mem install. Setup email sign-in maangta hai; hosted observer 30 din trial ke baad paid. Local option: --provider host.",
+      "about": "Project memory across sessions (Apache-2.0): npx claude-mem install. Setup asks for email sign-in; the hosted observer is paid after a 30 day trial. Local option: --provider host.",
       "source": "https://github.com/thedotmack/claude-mem",
-      "can": "Claude ko pichle session yaad rakhne deta hai",
+      "can": "Lets Claude remember previous sessions",
       "tags": "memory remember session context",
-      "category": "Claude ko mazboot banana",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Context7",
@@ -39,12 +39,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": true,
-      "about": "Libraries ke latest docs agent ko deta hai: npx ctx7 setup (Node 22.13+). Free 1,000 API calls/month, Pro $10/seat.",
+      "about": "Gives an agent the latest library docs: npx ctx7 setup (Node 22.13+). Free 1,000 API calls/month, Pro $10/seat.",
       "source": "https://context7.com/plans",
-      "can": "Libraries ke latest docs agent ko deta hai, purane code ki galti kam",
+      "can": "Gives an agent the latest library docs, so fewer mistakes from old code",
       "tags": "docs latest library documentation",
-      "category": "Claude ko mazboot banana",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "frontend-design plugin (Anthropic)",
@@ -53,12 +53,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Claude ka UI generic AI jaisa na lage, iske design rules: /plugin install frontend-design@claude-plugins-official. Claude chahiye.",
+      "about": "Design rules so Claude's UI does not look generic AI: /plugin install frontend-design@claude-plugins-official. Needs Claude.",
       "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design",
-      "can": "Claude ke banaye UI ko sundar aur alag banata hai",
+      "can": "Makes UI built by Claude look good and distinct",
       "tags": "ui design frontend css website",
-      "category": "Images aur design",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Images and design",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "knowledge-work-plugins: marketing (Anthropic)",
@@ -67,12 +67,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Content, campaign aur competitor kaam ke plugins (Apache-2.0): claude plugin marketplace add anthropics/knowledge-work-plugins, phir claude plugin install marketing@knowledge-work-plugins.",
+      "about": "Plugins for content, campaign and competitor work (Apache-2.0): claude plugin marketplace add anthropics/knowledge-work-plugins, then claude plugin install marketing@knowledge-work-plugins.",
       "source": "https://github.com/anthropics/knowledge-work-plugins",
-      "can": "Content, campaign aur competitor research me madad",
+      "can": "Helps with content, campaigns and competitor research",
       "tags": "marketing content campaign competitor caption",
-      "category": "Social media aur marketing",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Social media and marketing",
+      "where": "Inside Claude Code / an AI agent"
     }
   ],
   "confidence": "medium",

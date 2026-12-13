@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgnUHH_siVq/",
-  "title": "Claude Skills kya hai aur kaise install karein",
-  "summary": "Claude Skill kya hai (SKILL.md wala folder), Claude app aur Claude Code me install kaise karein, aur example me career-ops: CV ke hisaab se jobs search aur score karta hai, CV aur cover letter tailor karta hai, form bharta hai aur Submit aap dabate ho. 740 jobs check karke job milne ka daava creator ka hai. Caption ke mutabik screen wala demo recreated hai.",
+  "title": "What Claude Skills are and how to install them",
+  "summary": "What a Claude Skill is (a folder with SKILL.md), how to install one in the Claude app and Claude Code, and an example, career-ops: it searches and scores jobs against your CV, tailors the CV and cover letter, fills forms, and you press Submit. The claim of getting a job after checking 740 listings is the creator's. The caption says the on-screen demo is recreated.",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "AI job search agent (MIT): jobs score karta hai, resume aur cover letter banata hai. Shuru: npx @santifer/career-ops init. Chalane ko koi AI CLI chahiye.",
+      "about": "AI job search agent (MIT): scores jobs, writes resumes and cover letters. Start: npx @santifer/career-ops init. Needs an AI CLI to run.",
       "source": "https://github.com/career-ops-hq/career-ops",
-      "can": "Job search: jobs ko score karta hai, resume aur cover letter banata hai",
+      "can": "Job search: scores jobs, writes your resume and cover letter",
       "tags": "job career resume cover letter hiring interview",
-      "category": "Files, security aur job",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Files, security and jobs",
+      "where": "Inside Claude Code / an AI agent"
     }
   ],
   "confidence": "high",

@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/reel/Dg2PpOSxj8-/",
-  "title": "free-for-dev: developers ke liye free tiers ki list",
-  "summary": "Ek GitHub list jisme domain, email, CI/CD, AI API, database, hosting jaisi services ke free tiers likhe hain. Har service ki limit alag hai, use karne se pehle official page par dekh lo.",
+  "title": "free-for-dev: list of free tiers for developers",
+  "summary": "A GitHub list of free tiers for services such as domains, email, CI/CD, AI APIs, databases and hosting. Each service has different limits, check the official page before using one.",
   "group": "GitHub Repos",
   "confidence": "high",
   "resources": [
     {
       "name": "free-for-dev",
-      "can": "SaaS, PaaS aur API ke free tiers ki badi list; khud koi service nahi deta, limits badal sakti hain",
+      "can": "Large list of SaaS, PaaS and API free tiers; provides no service itself, limits can change",
       "tags": "free tier, hosting, api, database, domain, email, ci cd, startup",
-      "category": "Seekhna, data aur stock",
+      "category": "Learning, data and stock",
       "where": "Website",
-      "use": "Naye project ke liye free database ya hosting dhundna",
+      "use": "Finding a free database or hosting for a new project",
       "type": "repo",
       "link": "https://github.com/ripienaar/free-for-dev",
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "List padhne ke liye kuch nahi chahiye; har service ka apna account lagta hai. Licence page par nahi dikha.",
+      "about": "Nothing needed to read the list; each service needs its own account. No licence shown on the page.",
       "source": "https://github.com/ripienaar/free-for-dev"
     }
   ],

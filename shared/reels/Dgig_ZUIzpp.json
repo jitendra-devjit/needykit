@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/p/Dgig_ZUIzpp/",
-  "title": "Mimvox: apni awaaz ka local voice clone aur TTS app",
-  "summary": "Image post: desktop app jo aapki awaaz clone karke computer par hi speech banata hai, video dubbing aur audiobook bhi. Sirf non-commercial use ke liye free.",
+  "title": "Mimvox: local voice clone and TTS app for your own voice",
+  "summary": "Image post: a desktop app that clones your voice and generates speech on your computer, plus video dubbing and audiobooks. Free for non-commercial use only.",
   "group": "AI Tool Lists",
   "confidence": "high",
   "resources": [
     {
       "name": "Mimvox",
-      "can": "apni awaaz clone karke 60+ bhashaon me bolta hai; CPU par bahut slow, commercial use nahi",
+      "can": "Clones your voice and speaks 60+ languages; very slow on CPU, no commercial use",
       "tags": "voice clone, tts, text to speech, dubbing, audiobook, elevenlabs alternative, offline, mcp",
-      "category": "Awaaz aur sound",
+      "category": "Voice and sound",
       "where": "Laptop app",
-      "use": "Project demo video ka voiceover apni awaaz me offline banana",
+      "use": "Making a project demo voiceover offline in your own voice",
       "type": "repo",
       "link": "https://github.com/tarpetos/mimvox",
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "PolyForm Noncommercial license. 8 GB VRAM recommended, 13-52 GB disk; Windows par setup.exe, Linux aur Apple Silicon bhi.",
+      "about": "PolyForm Noncommercial license. 8 GB VRAM recommended, 13-52 GB disk; setup.exe on Windows, also Linux and Apple Silicon.",
       "source": "https://github.com/tarpetos/mimvox"
     }
   ],

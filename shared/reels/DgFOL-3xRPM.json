@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/reel/DgFOL-3xRPM/",
-  "title": "Claude Skills Hub: 42,000+ skills ki searchable directory",
-  "summary": "Third-party website jahan Claude skills search aur category ke hisaab se browse hoti hain. Video category me 793 skills dikhayi, install count ke hisaab se sorted. Anthropic ki official site nahi hai aur affiliate ads hain.",
+  "title": "Claude Skills Hub: searchable directory of 42,000+ skills",
+  "summary": "A third-party website for browsing Claude skills by search and category. The video category showed 793 skills sorted by install count. It is not an official Anthropic site and has affiliate ads.",
   "group": "Claude Skills/MCP",
   "confidence": "high",
   "resources": [
     {
       "name": "Claude Skills Hub (claudeskills.info)",
-      "can": "hazaron Claude skills search aur filter karta hai, par security audit nahi karta",
+      "can": "Searches and filters thousands of Claude skills, but does no security audit",
       "tags": "claude skills, directory, marketplace, search, mcp, plugins, catalog, find tools",
-      "category": "Claude ko mazboot banana",
+      "category": "Boosting Claude",
       "where": "Website",
-      "use": "Video editing wali skill chahiye to video category kholkar installs ke hisaab se dekhna",
+      "use": "Need a video editing skill: open the video category and check by installs",
       "type": "website",
       "link": "https://claudeskills.info/",
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "Browse karna free; har skill ka apna license. Install: npx skills add <owner>/<repo> --skill <name>. Third-party site hai, install se pehle source padho.",
+      "about": "Free to browse; each skill has its own license. Install: npx skills add <owner>/<repo> --skill <name>. Third-party site, read the source before installing.",
       "source": "https://claudeskills.info/about/"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Df2l3DAsmh2/",
   "title": "3 Chinese open-source AI tools (ChatDev)",
-  "summary": "3 Chinese open-source tools wali reel. Pehla ChatDev: AI agents startup team ki tarah design se testing tak project banate hain. Doosra Cursor/GitHub Copilot ka free alternative (code generate aur ek language se doosri me convert, VS Code ke saath), iska naam unknown hai. Teesre ka naam bhi saaf nahi (video me DeepSeek model dikha). ChatDev repo ke mutabik ab version 2.0 zero-code multi-agent platform hai.",
+  "summary": "A reel on 3 Chinese open-source tools. First, ChatDev: AI agents build a project like a startup team, from design to testing. Second, a free alternative to Cursor and GitHub Copilot (generates code and converts between languages, works with VS Code); its name is unknown. The third tool's name is also unclear (the video showed a DeepSeek model). According to the ChatDev repo, version 2.0 is now a zero-code multi-agent platform.",
   "group": "GitHub Repos",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Kai AI agents milkar software banate hain (Apache-2.0). LLM API key lagti hai, uska kharcha alag.",
+      "about": "Multiple AI agents build software together (Apache-2.0). Needs an LLM API key, billed separately.",
       "source": "https://github.com/OpenBMB/ChatDev",
-      "can": "Kai AI agents team bankar software banate hain",
+      "can": "Several AI agents work as a team to build software",
       "tags": "multi agent software build team",
-      "category": "Coding agents aur automation",
+      "category": "Coding agents and automation",
       "where": "Laptop (command line)"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Df9nGbWzwGP/",
-  "title": "SupoClip: lambe video se shorts kaato",
-  "summary": "SupoClip YouTube stream ya lambe video se captions wale vertical clips banata hai. Dusre ki stream ke clips post karne se pehle permission/campaign rules dekho; kamai wala daava verify nahi. Repo link ko Claude me 'install this' paste karne se pehle README khud padho.",
+  "title": "SupoClip: cut shorts from long video",
+  "summary": "SupoClip makes captioned vertical clips from a YouTube stream or long video. Check permission and campaign rules before posting clips of someone else's stream; the earnings claim is not verified. Read the README yourself before pasting the repo link into Claude with 'install this'.",
   "group": "Video Editing",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "Self-host sirf individual/noncommercial use ke liye free (apna noncommercial licence). Docker, AssemblyAI key aur ek LLM key (ya local Ollama) chahiye: git clone, .env bharo, docker-compose up -d.",
+      "about": "Free to self-host only for individual or noncommercial use (its own noncommercial licence). Needs Docker, an AssemblyAI key and one LLM key (or local Ollama): git clone, fill in .env, docker-compose up -d.",
       "source": "https://github.com/FujiwaraChoki/supoclip",
-      "can": "Lambi video se best hisse chun kar shorts banata hai (noncommercial)",
+      "can": "Picks the best parts of a long video and makes shorts (noncommercial)",
       "tags": "shorts clip long video highlight",
-      "category": "Shorts banana",
+      "category": "Making shorts",
       "where": "Laptop (command line)"
     },
     {
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Bina Docker wala clipper (AGPL-3.0), Windows par ek .bat setup. Ye reel me nahi tha, dusri saved reel me hai.",
+      "about": "Clipper without Docker (AGPL-3.0), one .bat setup on Windows. It was not in this reel, it is in another saved reel.",
       "source": "https://github.com/iamajmeena/neonclipping",
-      "can": "Lambi video se shorts, Windows par bina Docker",
+      "can": "Shorts from long video on Windows without Docker",
       "tags": "shorts clip long video windows",
-      "category": "Shorts banana",
+      "category": "Making shorts",
       "where": "Laptop (command line)"
     }
   ],

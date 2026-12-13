@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dg1f3RQT1ir/",
-  "title": "AlterSend: badi files bina cloud ke bhejo",
-  "summary": "Google Drive par upload karne ke bajay file seedha ek device se dusre par bhejo. Reel ke mutabik receiver browser me bhi khol sakta hai aur bhejne wale ko online rehna padta hai.",
+  "title": "AlterSend: send large files without the cloud",
+  "summary": "Send a file straight from one device to another instead of uploading to Google Drive. According to the reel the receiver can also open it in a browser, and the sender has to stay online.",
   "group": "Productivity",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Device se device file transfer, cloud storage nahi (Apache-2.0). Windows: Microsoft Store ya GitHub releases se EXE; macOS, Linux, Android, iOS bhi. Website: altersend.com.",
+      "about": "Device to device file transfer, no cloud storage (Apache-2.0). Windows: EXE from Microsoft Store or GitHub releases; also macOS, Linux, Android, iOS. Website: altersend.com.",
       "source": "https://github.com/denislupookov/altersend",
-      "can": "Badi files ek device se doosre par seedha bhejta hai, cloud ke bina",
+      "can": "Sends large files directly between devices, no cloud",
       "tags": "file share transfer send large",
-      "category": "Files, security aur job",
+      "category": "Files, security and jobs",
       "where": "Laptop app"
     }
   ],

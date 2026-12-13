@@ -54,15 +54,15 @@ Write `data/media/<code>/record.json`, then run `PY tools/add_reel.py save data/
 }
 ```
 For an image post with no result.json, also give `"creator"` and `"caption"`.
-- `title`: what the reel gives, at most 60 characters. No hype, no emojis. `summary` and all text in Hinglish (Roman script), never Devanagari.
+- `title`: what the reel gives, at most 60 characters. No hype, no emojis. `summary` and all other record text (`can`, `use`, `about`, `tags`) in plain English, even when the reel is in Hindi or another language.
 - `group`: the reel's topic (AI Agents, Claude Skills/MCP, GitHub Repos, Automation, Video Editing, Shortcuts, Dev Tools, AI Tool Lists, or a new short one). Never "Other".
 - `sharedBy`: in a group chat, the sender's name as shown; otherwise leave it out.
 - `seenOnScreen`: URLs, commands and prompts visible in the frames, exactly.
 - `name`: one tool = one name and one link, spelled as the project spells it.
-- `can`: one plain line on its power and its limit (e.g. "bolne wali awaaz sunta hai, music nahi samajhta").
+- `can`: one plain line on its power and its limit (e.g. "hears spoken audio, does not understand music").
 - `tags`: 4-10 English search words with everyday synonyms.
-- `category`: Sunna aur dekhna, Video editing, Shorts banana, Motion graphics aur animation, 3D, Awaaz aur sound, Images aur design, Social media aur marketing, Claude ko mazboot banana, Coding agents aur automation, AI models aur free API, App aur backend, "Seekhna, data aur stock", or a new one only if none fits.
-- `where`: Laptop (command line), Laptop app, Claude Code / AI agent ke andar, Website, Android phone, or Code library (apne project me).
+- `category`: Hearing and seeing, Video editing, Making shorts, Motion graphics and animation, 3D, Voice and sound, Images and design, Social media and marketing, Boosting Claude, Coding agents and automation, AI models and free APIs, App and backend, "Learning, data and stock", "Files, security and jobs", or a new one only if none fits.
+- `where`: Laptop (command line), Laptop app, Inside Claude Code / an AI agent, Website, Android phone, or Code library (in your project).
 - `use`: one concrete example of when to use it.
 - `about`: 1-2 lines: what it needs (key, subscription, OS) and the install or start command. `source`: the page where you confirmed it. `verified` true only if you found the link and it opens.
 

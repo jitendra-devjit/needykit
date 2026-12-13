@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/p/Dgch07IESIB/",
-  "title": "Video editing map: raw footage se reel, 10 stages",
-  "summary": "Image post: raw footage se finished reel tak 10 stages (record, transcribe, cut, audio, captions, motion, effects, repurpose, editors, publish) ka cheat sheet, har stage ke free tools, FFmpeg one-liners aur Claude ke liye edit prompts ke saath. 'Brew' wali command Mac ke liye hai; Windows par winget se ffmpeg lagao. yt-dlp, Whisper, HyperFrames, Remotion pichle 15-repo wale record me hain.",
+  "title": "Video editing map: raw footage to reel in 10 stages",
+  "summary": "Image post: a cheat sheet of 10 stages from raw footage to finished reel (record, transcribe, cut, audio, captions, motion, effects, repurpose, editors, publish), with free tools for each stage, FFmpeg one-liners and edit prompts for Claude. The 'brew' command is for Mac; on Windows install ffmpeg with winget. yt-dlp, Whisper, HyperFrames and Remotion are in the earlier 15-repo entry.",
   "group": "Video Editing",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Tez Whisper transcription, local (MIT): pip install faster-whisper",
+      "about": "Fast Whisper transcription, local (MIT): pip install faster-whisper",
       "source": "https://github.com/SYSTRAN/faster-whisper",
-      "can": "SUNTA hai: bolne wali awaaz ko Whisper se tez text banata hai",
+      "can": "HEARS: turns speech into text faster than Whisper",
       "tags": "hear listen audio speech transcribe subtitle fast",
-      "category": "Sunna aur dekhna",
+      "category": "Hearing and seeing",
       "where": "Laptop (command line)"
     },
     {
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Word-level timestamps wala transcription (BSD-2): pip install whisperx",
+      "about": "Transcription with word-level timestamps (BSD-2): pip install whisperx",
       "source": "https://github.com/m-bain/whisperX",
-      "can": "SUNTA hai: har shabd ka time batata hai, word-by-word subtitles ke liye",
+      "can": "HEARS: gives the time of every word, for word-by-word subtitles",
       "tags": "hear audio speech transcribe word timestamp subtitle",
-      "category": "Sunna aur dekhna",
+      "category": "Hearing and seeing",
       "where": "Laptop (command line)"
     },
     {
@@ -39,9 +39,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Cut, loudness, crop, subtitles sab command line se (LGPL/GPL). Windows: winget install Gyan.FFmpeg",
+      "about": "Cuts, loudness, crop and subtitles, all from the command line (LGPL/GPL). Windows: winget install Gyan.FFmpeg",
       "source": "https://github.com/FFmpeg/FFmpeg",
-      "can": "Video/audio ka basic auzaar: cut, frames nikaalna, awaaz alag karna, subtitle chipkana",
+      "can": "The basic video and audio tool: cut, extract frames, separate audio, burn in subtitles",
       "tags": "video audio cut frames extract convert subtitle burn",
       "category": "Video editing",
       "where": "Laptop (command line)"
@@ -53,9 +53,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Bina re-encode cut karne wala desktop app (GPL-2.0).",
+      "about": "Desktop app that cuts without re-encoding (GPL-2.0).",
       "source": "https://github.com/mifi/lossless-cut",
-      "can": "Video ko bina quality khoye turant kaatta hai (khud click karke)",
+      "can": "Cuts video instantly without losing quality (you click through it yourself)",
       "tags": "cut trim video editor app",
       "category": "Video editing",
       "where": "Laptop app"
@@ -67,9 +67,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Silence apne aap kaatta hai (Unlicense): pip install auto-editor",
+      "about": "Cuts silence automatically (Unlicense): pip install auto-editor",
       "source": "https://github.com/WyattBlue/auto-editor",
-      "can": "Audio SUNKAR chup wale hisse apne aap kaat deta hai",
+      "can": "LISTENS to the audio and cuts silent parts automatically",
       "tags": "silence remove audio auto cut jump cut",
       "category": "Video editing",
       "where": "Laptop (command line)"
@@ -81,11 +81,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Voice aur music alag karta hai (MIT): uvx demucs track.mp3",
+      "about": "Separates voice and music (MIT): uvx demucs track.mp3",
       "source": "https://github.com/adefossez/demucs",
-      "can": "Gaane/video ki awaaz me se voice aur music alag karta hai",
+      "can": "Separates vocals and music in a song or video",
       "tags": "separate voice music audio vocals",
-      "category": "Awaaz aur sound",
+      "category": "Voice and sound",
       "where": "Laptop (command line)"
     },
     {
@@ -95,11 +95,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Speech denoise/enhance (MIT): pip install resemble-enhance --upgrade. 2024 ke baad update nahi.",
+      "about": "Speech denoise and enhancement (MIT): pip install resemble-enhance --upgrade. Not updated since 2024.",
       "source": "https://github.com/resemble-ai/resemble-enhance",
-      "can": "Kharab recording ki awaaz saaf karta hai, noise hatata hai",
+      "can": "Cleans up a bad recording and removes noise",
       "tags": "audio noise clean enhance speech",
-      "category": "Awaaz aur sound",
+      "category": "Voice and sound",
       "where": "Laptop (command line)"
     },
     {
@@ -111,9 +111,9 @@
       "openSource": true,
       "about": "Local text-to-speech (GPL-3.0): pip install piper-tts",
       "source": "https://github.com/OHF-Voice/piper1-gpl",
-      "can": "Text ko awaaz me badalta hai (voiceover), laptop par",
+      "can": "Turns text into speech (voiceover) on your laptop",
       "tags": "voiceover text to speech tts voice",
-      "category": "Awaaz aur sound",
+      "category": "Voice and sound",
       "where": "Laptop (command line)"
     },
     {
@@ -123,11 +123,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Purani/low quality video-image upscale (BSD-3).",
+      "about": "Upscales old or low quality video and images (BSD-3).",
       "source": "https://github.com/xinntao/Real-ESRGAN",
-      "can": "Dhundhli/low quality photo-video ko saaf aur badi karta hai",
+      "can": "Sharpens and enlarges blurry or low quality photos and videos",
       "tags": "upscale enhance quality blur video image",
-      "category": "Images aur design",
+      "category": "Images and design",
       "where": "Laptop (command line)"
     },
     {
@@ -137,11 +137,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Image ka background hatao (MIT): pip install \"rembg[cpu,cli]\"",
+      "about": "Remove image backgrounds (MIT): pip install \"rembg[cpu,cli]\"",
       "source": "https://github.com/danielgatis/rembg",
-      "can": "Photo ka background hatata hai",
+      "can": "Removes the background from a photo",
       "tags": "background remove image",
-      "category": "Images aur design",
+      "category": "Images and design",
       "where": "Laptop (command line)"
     },
     {
@@ -151,11 +151,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Python se math/explainer animation (MIT): pip install manimgl",
+      "about": "Maths and explainer animation with Python (MIT): pip install manimgl",
       "source": "https://github.com/3b1b/manim",
-      "can": "Python code se maths/explainer animation banata hai",
+      "can": "Makes maths and explainer animations from Python code",
       "tags": "explainer animation math python",
-      "category": "Motion graphics aur animation",
+      "category": "Motion graphics and animation",
       "where": "Laptop (command line)"
     },
     {
@@ -165,12 +165,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Coding agent se video edit (MIT). ElevenLabs API key aur ffmpeg chahiye; setup repo ke install.md se.",
+      "about": "Video editing from a coding agent (MIT). Needs an ElevenLabs API key and ffmpeg; set up from the repo's install.md.",
       "source": "https://github.com/browser-use/video-use",
-      "can": "Coding agent ko aapki raw video edit karne deta hai (ElevenLabs key)",
+      "can": "Lets a coding agent edit your raw video (ElevenLabs key)",
       "tags": "edit video agent transcript cut",
       "category": "Video editing",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "OpenShorts",
@@ -179,11 +179,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Long video se 9:16 clips (MIT). Self-host free: docker compose up --build, apni Gemini key chahiye (kuch features me ElevenLabs/fal.ai); hosted cloud paid $12/month se.",
+      "about": "Long video to 9:16 clips (MIT). Free to self-host: docker compose up --build, needs your own Gemini key (some features use ElevenLabs/fal.ai); hosted cloud is paid from $12/month.",
       "source": "https://github.com/mutonby/openshorts",
-      "can": "Lambi video se apne aap 9:16 clips banata hai",
+      "can": "Automatically makes 9:16 clips from long video",
       "tags": "shorts clip long video reel auto",
-      "category": "Shorts banana",
+      "category": "Making shorts",
       "where": "Laptop (command line)"
     },
     {
@@ -193,12 +193,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Agentic video production system (AGPL-3.0). git clone karke setup; API keys optional, zyada keys se zyada tools.",
+      "about": "Agentic video production system (AGPL-3.0). git clone and set up; API keys are optional, more keys unlock more tools.",
       "source": "https://github.com/OpenMontageInc/OpenMontage",
-      "can": "Agent se poora video production: script se final video",
+      "can": "Full video production by an agent: from script to final video",
       "tags": "video production agent edit create",
       "category": "Video editing",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "OpenCut",
@@ -207,9 +207,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "CapCut jaisa free editor (MIT). Repo rewrite ho raha hai; abhi opencut.app classic version chalata hai.",
+      "about": "Free CapCut-style editor (MIT). The repo is being rewritten; opencut.app currently runs the classic version.",
       "source": "https://github.com/OpenCut-app/OpenCut",
-      "can": "CapCut jaisa free editor (khud chalane wala)",
+      "can": "Free CapCut-style editor (you operate it yourself)",
       "tags": "video editor app capcut",
       "category": "Video editing",
       "where": "Laptop app"
@@ -221,9 +221,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Free desktop video editor, Windows bhi (GPL-3.0).",
+      "about": "Free desktop video editor, also on Windows (GPL-3.0).",
       "source": "https://github.com/mltframework/shotcut",
-      "can": "Free video editor app, Windows par (khud chalane wala)",
+      "can": "Free video editor app for Windows (you operate it yourself)",
       "tags": "video editor app windows timeline",
       "category": "Video editing",
       "where": "Laptop app"
@@ -237,7 +237,7 @@
       "openSource": true,
       "about": "Free desktop video editor (GPL-3.0).",
       "source": "https://github.com/KDE/kdenlive",
-      "can": "Free desktop video editor (khud chalane wala)",
+      "can": "Free desktop video editor (you operate it yourself)",
       "tags": "video editor app timeline",
       "category": "Video editing",
       "where": "Laptop app"
@@ -249,12 +249,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Python se video editing (MIT): pip install moviepy",
+      "about": "Video editing with Python (MIT): pip install moviepy",
       "source": "https://github.com/Zulko/moviepy",
-      "can": "Python script se video cut, jodna aur text lagana",
+      "can": "Cut, join and add text to video from a Python script",
       "tags": "python video edit script",
       "category": "Video editing",
-      "where": "Code library (apne project me)"
+      "where": "Code library (in your project)"
     },
     {
       "name": "editly",
@@ -263,9 +263,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Command line/JSON se video banao (MIT).",
+      "about": "Create video from the command line or JSON (MIT).",
       "source": "https://github.com/mifi/editly",
-      "can": "Command/JSON se clips jodkar video banata hai",
+      "can": "Makes video by joining clips from a command or JSON",
       "tags": "video create json command slideshow",
       "category": "Video editing",
       "where": "Laptop (command line)"
@@ -277,9 +277,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Screen/camera recording (GPL-2.0).",
+      "about": "Screen and camera recording (GPL-2.0).",
       "source": "https://github.com/obsproject/obs-studio",
-      "can": "Screen aur camera record karta hai",
+      "can": "Records your screen and camera",
       "tags": "record screen camera stream",
       "category": "Video editing",
       "where": "Laptop app"

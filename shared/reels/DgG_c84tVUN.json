@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgG_c84tVUN/",
-  "title": "Kaggle ke free TPU par AI/ML chalao",
-  "summary": "Kaggle notebook me free TPU milta hai, bade AI models aur heavy data ke liye; phone verification lagta hai. Reel ke numbers (TPU v3-8, 330 GB RAM, 96 cores, ~20 ghante/hafta) official page se confirm nahi ho paaye, notebook ke resource panel me check karo.",
+  "title": "Run AI/ML on Kaggle's free TPU",
+  "summary": "Kaggle notebooks offer a free TPU for large AI models and heavy data; phone verification is required. The reel's numbers (TPU v3-8, 330 GB RAM, 96 cores, ~20 hours/week) could not be confirmed on an official page, check the notebook's resource panel.",
   "group": "Learning Resources",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "kaggle.com par account banao, phone verify karo, New Notebook me Accelerator = TPU chuno. Weekly quota hota hai; TPU code (JAX/TensorFlow/PyTorch XLA) likhna padta hai.",
+      "about": "Create an account on kaggle.com, verify your phone, choose Accelerator = TPU in a New Notebook. There is a weekly quota; you have to write TPU code (JAX/TensorFlow/PyTorch XLA).",
       "source": "https://www.kaggle.com/docs/tpu",
-      "can": "AI/ML chalane ke liye free cloud TPU",
+      "can": "Free cloud TPU for running AI/ML",
       "tags": "free gpu tpu train ml cloud",
-      "category": "Seekhna, data aur stock",
+      "category": "Learning, data and stock",
       "where": "Website"
     }
   ],

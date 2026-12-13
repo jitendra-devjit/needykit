@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dg2wnpdNdw5/",
-  "title": "Is mahine ke 5 trending AI GitHub repos",
-  "summary": "5 naye repos: AI agents ke liye 3D modeling engine, Microsoft ka simple coding agent harness, CPU par local LLM, image se SVG banane wala model aur free video clipper. Speed aur benchmark daave repos ke apne hain. Reel ke end me creator ke apne product InfiniBot ka promo hai (save nahi kiya).",
+  "title": "5 trending AI GitHub repos this month",
+  "summary": "5 new repos: a 3D modeling engine for AI agents, Microsoft's simple coding agent harness, a local LLM on CPU, a model that turns images into SVG, and a free video clipper. Speed and benchmark claims are the repos' own. The reel ends with a promo for the creator's product InfiniBot (not saved).",
   "group": "GitHub Repos",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "AI agents ke liye Rust 3D modeling engine, CLI + MCP (GPL-3.0): npm install sculta-3d.",
+      "about": "Rust 3D modeling engine for AI agents, CLI and MCP (GPL-3.0): npm install sculta-3d.",
       "source": "https://github.com/wrong-nebula/sculta",
-      "can": "AI agent se 3D model banwata hai",
+      "can": "Builds 3D models with an AI agent",
       "tags": "3d model create agent",
       "category": "3D",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Freehand (Microsoft)",
@@ -25,12 +25,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Ek bash tool wala agent harness (MIT): pip install freehand-ai. macOS/Linux, Windows par WSL2; LLM model/key alag se chahiye.",
+      "about": "Agent harness with a single bash tool (MIT): pip install freehand-ai. macOS/Linux, WSL2 on Windows; the LLM model and key are separate.",
       "source": "https://github.com/microsoft/FreeHand",
-      "can": "Chhota agent framework: ek terminal tool wala AI agent banane ke liye",
+      "can": "Small agent framework: for building an AI agent with a single terminal tool",
       "tags": "agent framework build harness",
-      "category": "Coding agents aur automation",
-      "where": "Code library (apne project me)"
+      "category": "Coding agents and automation",
+      "where": "Code library (in your project)"
     },
     {
       "name": "openset-llm",
@@ -39,11 +39,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "CPU par local LLM, OpenAI-compatible server (MIT), 8 GB RAM. Windows par WSL2; get.sh script chalane se pehle padho.",
+      "about": "Local LLM on CPU with an OpenAI-compatible server (MIT), 8 GB RAM. WSL2 on Windows; read the get.sh script before running it.",
       "source": "https://github.com/opensetlabs/openset-llm",
-      "can": "Bina GPU ke laptop par local AI model chalata hai",
+      "can": "Runs a local AI model on a laptop without a GPU",
       "tags": "local llm offline cpu",
-      "category": "AI models aur free API",
+      "category": "AI models and free APIs",
       "where": "Laptop (command line)"
     },
     {
@@ -53,11 +53,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Images ko SVG me badalne wala model (MIT). uv se Python 3.12 env; apna model run karne ke liye GPU jaisa hardware lag sakta hai.",
+      "about": "Model that turns images into SVG (MIT). Python 3.12 env with uv; running the model yourself may need GPU class hardware.",
       "source": "https://github.com/baidu/Unlimited-SVG",
-      "can": "Image ko SVG (vector) me badalta hai",
+      "can": "Converts an image to SVG (vector)",
       "tags": "image to svg vector",
-      "category": "Images aur design",
+      "category": "Images and design",
       "where": "Laptop (command line)"
     },
     {
@@ -67,11 +67,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Link se captions wale 9:16 clips, local aur bina account (AGPL-3.0). Windows: releases se NeonClipping-Setup.bat; Python 3.10-3.13, FFmpeg.",
+      "about": "Captioned 9:16 clips from a link, local and with no account (AGPL-3.0). Windows: NeonClipping-Setup.bat from releases; Python 3.10-3.13, FFmpeg.",
       "source": "https://github.com/iamajmeena/neonclipping",
-      "can": "Lambi video se shorts, Windows par bina Docker",
+      "can": "Shorts from long video on Windows without Docker",
       "tags": "shorts clip long video windows",
-      "category": "Shorts banana",
+      "category": "Making shorts",
       "where": "Laptop (command line)"
     }
   ],

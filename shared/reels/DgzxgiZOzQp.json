@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgzxgiZOzQp/",
-  "title": "YouTube channel ko Claude se chalao (Uplika)",
-  "summary": "Claude ko Uplika connector se YouTube channel se jodne ka demo. Caption ke mutabik Claude videos/views analyze karega, trending Shorts dhoondhega, title/hook/description likhega aur approval ke baad hafte bhar ke uploads schedule karega. Full mega prompt comment \"youtube\" karne par milta hai. Uplika ki site par Free plan (20 posts/month) dikha; analytics wale daave site se confirm nahi hue.",
+  "title": "Run your YouTube channel from Claude (Uplika)",
+  "summary": "A demo of connecting a YouTube channel to Claude with the Uplika connector. According to the caption, Claude analyses videos and views, finds trending Shorts, writes titles, hooks and descriptions, and schedules a week of uploads after your approval. The full mega prompt is sent if you comment \"youtube\". Uplika's site showed a Free plan (20 posts/month); the analytics claims could not be confirmed from the site.",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": false,
-      "about": "Social media (YouTube) ko Claude se jodne wala hosted MCP. Free plan hai; paid lagbhag $10/month bataya gaya. Claude me custom connector: https://api.uplika.com/mcp (reel me dikha). Beta/price ke baare me sources alag-alag hain.",
+      "about": "Hosted MCP that connects social media (YouTube) to Claude. There is a free plan; paid was reported at about $10/month. Custom connector in Claude: https://api.uplika.com/mcp (shown in the reel). Sources disagree on beta status and price.",
       "source": "https://alternativeto.net/software/uplika/about/",
-      "can": "Claude se YouTube/social account jodta hai, taaki chat se hi channel ka kaam ho",
+      "can": "Connects a YouTube or social account to Claude so you can run the channel from chat",
       "tags": "youtube channel social media mcp manage",
-      "category": "Social media aur marketing",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Social media and marketing",
+      "where": "Inside Claude Code / an AI agent"
     }
   ],
   "confidence": "high",

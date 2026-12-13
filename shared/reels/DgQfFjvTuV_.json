@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgQfFjvTuV_/",
-  "title": "Free AI tiers jodkar Claude Code chalao",
-  "summary": "FreeLLMAPI naam ka open-source local gateway: alag-alag providers ke free tier apni API keys se jodkar ek endpoint banata hai, aur usse Claude Code chalane ka PowerShell setup dikhaya. 10.1B tokens/month sab free tiers ka jod hai, guarantee nahi. Repo ke mutabik yeh personal experimentation ke liye hai, frontier models nahi milte, aur Claude model names ke peeche aksar koi free model jawab deta hai. Naya (reel DgFQjuHMjDm, theopenstack): Claude desktop app ko bhi Gateway settings me local base URL (http://127.0.0.1:31415) aur unified key dekar is pool par chalaya gaya; creator ne sirf 5 free keys se dashboard, website aur file sorting test ki.",
+  "title": "Run Claude Code on pooled free AI tiers",
+  "summary": "An open-source local gateway called FreeLLMAPI: it combines free tiers from different providers, using your own API keys, into one endpoint, and the reel shows a PowerShell setup to run Claude Code on it. The 10.1B tokens/month figure is all free tiers added up, not a guarantee. The repo says it is for personal experimentation, has no frontier models, and a free model often answers behind the Claude model names. Newer reel (DgFQjuHMjDm, theopenstack): the Claude desktop app was also run on this pool by setting the local base URL (http://127.0.0.1:31415) and unified key in Gateway settings; the creator tested a dashboard, a website and file sorting with just 5 free keys.",
   "group": "Dev Tools",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Kai providers ke free tier ek endpoint ke peeche (MIT). Apni API keys lagti hain. Repo ke mutabik sirf personal experiment ke liye. Claude Code ke liye: npx freellmapi setup-claude --url http://localhost:3001 --api-key <unified-key> (desktop app ka port reel me 31415 dikha).",
+      "about": "Free tiers of many providers behind one endpoint (MIT). You need your own API keys. The repo says it is for personal experiments only. For Claude Code: npx freellmapi setup-claude --url http://localhost:3001 --api-key <unified-key> (the reel showed port 31415 for the desktop app).",
       "source": "https://github.com/tashfeenahmed/freellmapi",
-      "can": "Kai free AI APIs ko ek jagah jodta hai, taaki free me model chale",
+      "can": "Combines several free AI APIs in one place so you can run models for free",
       "tags": "free llm api model proxy",
-      "category": "AI models aur free API",
+      "category": "AI models and free APIs",
       "where": "Laptop (command line)"
     }
   ],

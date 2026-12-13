@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgxyJFLPA3E/",
-  "title": "Cinematic Skill: prompt se narrated documentary",
-  "summary": "Portuguese reel: Claude Code skill topic se research aur script likhti hai, Wikimedia ki free-licence archival photos uthati hai, narration, maps, stamps, sound effects aur subtitles code se jodkar documentary banati hai (AI generated video nahi). Repo search karke mila, uska README isi flow se match karta hai.",
+  "title": "Cinematic Skill: narrated documentary from a prompt",
+  "summary": "Portuguese reel: a Claude Code skill researches a topic and writes a script, picks free-licence archival photos from Wikimedia, and combines narration, maps, stamps, sound effects and subtitles in code to build a documentary (not AI generated video). Found by searching repos; its README matches this flow.",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Code se narrated films (MIT). npx skills add Moh4696/cinematic-skill (Node 22.20+), Python packages bhi lagte hain. Test ke liye free voice; final voice koi bhi TTS ya apni recording. Claude Code jaisa agent alag se chahiye.",
+      "about": "Narrated films from code (MIT). npx skills add Moh4696/cinematic-skill (Node 22.20+), also needs Python packages. Free voice for testing; final voice can be any TTS or your own recording. Needs an agent such as Claude Code separately.",
       "source": "https://github.com/Moh4696/cinematic-skill",
-      "can": "Prompt se narration wali documentary/film banata hai",
+      "can": "Makes a narrated documentary or film from a prompt",
       "tags": "documentary narration video create film",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     }
   ],
   "confidence": "high",

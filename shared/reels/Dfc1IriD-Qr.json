@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/reel/Dfc1IriD-Qr/",
-  "title": "Jellyfin: apna khud ka streaming server",
-  "summary": "Apni movies, shows aur music apne server se har device par stream karne ka free open-source media system. Content tumhe khud laana padta hai.",
+  "title": "Jellyfin: your own streaming server",
+  "summary": "Free open-source media system that streams your movies, shows and music from your own server to any device. You supply the content.",
   "group": "GitHub Repos",
   "confidence": "high",
   "resources": [
     {
       "name": "Jellyfin",
-      "can": "Apni media library stream karta hai; Netflix jaisa content nahi deta, server chalu rakhna padta hai",
+      "can": "Streams your media library; does not provide content like Netflix, and the server must stay on",
       "tags": "media server, streaming, movies, music, self hosted, plex alternative",
-      "category": "App aur backend",
+      "category": "App and backend",
       "where": "Laptop app",
-      "use": "Ghar ke PC par rakhi movies TV aur phone par dekhna",
+      "use": "Watching movies stored on a home PC on TV and phone",
       "type": "repo",
       "link": "https://github.com/jellyfin/jellyfin",
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "jellyfin.org se installer download karo; web client default http://localhost:8096. GPL-2.0.",
+      "about": "Download the installer from jellyfin.org; the web client is at http://localhost:8096 by default. GPL-2.0.",
       "source": "https://github.com/jellyfin/jellyfin"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dgc8tr_Svsp/",
-  "title": "Amazon Ergo: naya open-weight coding/agent model",
-  "summary": "News reel: Amazon ne Ergo model ke weights free diye hain. 1.1 trillion parameters aur sabse chhota download 626 GB hai, isliye normal laptop par nahi chalega; aam use ke liye paid API (Amazon Bedrock) hi raasta hai. Benchmarks Amazon ke apne hain.",
+  "title": "Amazon Ergo: a new open-weight coding and agent model",
+  "summary": "News reel: Amazon released the Ergo model weights for free. It has 1.1 trillion parameters and the smallest download is 626 GB, so it will not run on a normal laptop; for everyday use the paid API (Amazon Bedrock) is the way. Benchmarks are Amazon's own.",
   "group": "AI Models",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "Weights free download (apna Amazon Ergo Open-Weights licence), par bade GPU server chahiye. Bedrock API paid: $1 input / $3 output per 10 lakh tokens.",
+      "about": "Weights free to download (its own Amazon Ergo Open-Weights licence), but needs large GPU servers. Bedrock API is paid: $1 input / $3 output per million tokens.",
       "source": "https://huggingface.co/Amazon-FMR/Ergo",
-      "can": "Bada coding/agent AI model (laptop par nahi chalega)",
+      "can": "Large coding and agent AI model (will not run on a laptop)",
       "tags": "model llm coding large",
-      "category": "AI models aur free API",
+      "category": "AI models and free APIs",
       "where": "Website"
     }
   ],

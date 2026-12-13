@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Df9vIXXB3hE/",
-  "title": "Motion graphics ke 18 GitHub repos (ek ball demo)",
-  "summary": "Ek simple bouncing ball ko 18 repos se step by step better banaya: animation copy, easing, art styles, Blender, particles, effects, sliders, compositing, launch films, free sounds, beat detection, captions aur Remotion. Stars ka number reel ka hai; ball wale upgrades creator ka illustration hai.",
+  "title": "18 GitHub repos for motion graphics (one ball demo)",
+  "summary": "A simple bouncing ball improved step by step with 18 repos: copying animation, easing, art styles, Blender, particles, effects, sliders, compositing, launch films, free sounds, beat detection, captions and Remotion. Star counts are from the reel; the ball upgrades are the creator's illustration.",
   "group": "Video Editing",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Kisi animation ko frame by frame samajh kar code banata hai (MIT): npx skills add NiazMorshed2007/reanimate -g.",
+      "about": "Understands an animation frame by frame and writes the code (MIT): npx skills add NiazMorshed2007/reanimate -g.",
       "source": "https://github.com/NiazMorshed2007/reanimate",
-      "can": "Kisi animation ko frame by frame dekh-samajh kar uska code banata hai",
+      "can": "Studies an animation frame by frame and writes its code",
       "tags": "watch animation frames copy code motion see video",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "motion-design-skill (LottieFiles)",
@@ -25,12 +25,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Agent ko timing, easing, choreography sikhata hai (MIT): npx skills add LottieFiles/motion-design-skill.",
+      "about": "Teaches an agent timing, easing and choreography (MIT): npx skills add LottieFiles/motion-design-skill.",
       "source": "https://github.com/LottieFiles/motion-design-skill",
-      "can": "Agent ko animation ki timing aur smoothness sikhata hai",
+      "can": "Teaches an agent animation timing and smoothness",
       "tags": "animation timing easing motion design",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "mg-styles-15",
@@ -39,11 +39,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "15 motion design styles, prompts aur source code ke saath (MIT). Render ke liye Node 22.12+, Chrome, ffmpeg, Python 3.11+.",
+      "about": "15 motion design styles with prompts and source code (MIT). Rendering needs Node 22.12+, Chrome, ffmpeg, Python 3.11+.",
       "source": "https://github.com/Vincentwei1021/mg-styles-15",
-      "can": "15 motion design styles ke ready prompt aur code",
+      "can": "Ready prompts and code for 15 motion design styles",
       "tags": "motion design style template prompt",
-      "category": "Motion graphics aur animation",
+      "category": "Motion graphics and animation",
       "where": "Laptop (command line)"
     },
     {
@@ -53,12 +53,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Painting jaise 35 art styles wale code animation (MIT): npx skills add alchaincyf/huashu-art-motion.",
+      "about": "Code animations in 35 painting-like art styles (MIT): npx skills add alchaincyf/huashu-art-motion.",
       "source": "https://github.com/alchaincyf/huashu-art-motion",
-      "can": "35 painting styles me code se animation banata hai",
+      "can": "Makes animation in code in 35 painting styles",
       "tags": "art style animation",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "anidoodle",
@@ -67,12 +67,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Doodle, loop aur launch video code se (Apache-2.0): /plugin marketplace add alexgreensh/anidoodle.",
+      "about": "Doodle, loop and launch videos from code (Apache-2.0): /plugin marketplace add alexgreensh/anidoodle.",
       "source": "https://github.com/alexgreensh/anidoodle",
-      "can": "Code se doodle, loop aur launch video banata hai",
+      "can": "Makes doodle, loop and launch videos from code",
       "tags": "doodle animation launch video",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Manim (Community)",
@@ -81,11 +81,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Python se math animation (MIT). uv ya Docker se install, docs.manim.community dekho.",
+      "about": "Maths animation with Python (MIT). Install with uv or Docker, see docs.manim.community.",
       "source": "https://github.com/ManimCommunity/manim",
-      "can": "Python code se maths/explainer animation (community version, naye logon ke liye)",
+      "can": "Maths and explainer animation from Python code (community version, good for beginners)",
       "tags": "explainer animation math python",
-      "category": "Motion graphics aur animation",
+      "category": "Motion graphics and animation",
       "where": "Laptop (command line)"
     },
     {
@@ -95,12 +95,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Blender workflows agent ke liye (MIT): npx @el4cteo/blender-skills list. Blender chahiye.",
+      "about": "Blender workflows for agents (MIT): npx @el4cteo/blender-skills list. Needs Blender.",
       "source": "https://github.com/EL4CTEO/blender-skills",
-      "can": "Agent ko Blender me 3D kaam karna sikhata hai",
+      "can": "Teaches an agent to do 3D work in Blender",
       "tags": "blender 3d animation",
       "category": "3D",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "three.quarks",
@@ -109,12 +109,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "three.js ke liye particles/VFX engine (MIT): npm install three.quarks.",
+      "about": "Particle and VFX engine for three.js (MIT): npm install three.quarks.",
       "source": "https://github.com/Alchemist0823/three.quarks",
-      "can": "3D me aag, dhuan, particle effects banata hai",
+      "can": "Creates fire, smoke and particle effects in 3D",
       "tags": "particles vfx effects 3d",
       "category": "3D",
-      "where": "Code library (apne project me)"
+      "where": "Code library (in your project)"
     },
     {
       "name": "react-postprocessing",
@@ -123,12 +123,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "React Three Fiber me bloom, depth of field (MIT): npm install @react-three/postprocessing.",
+      "about": "Bloom and depth of field in React Three Fiber (MIT): npm install @react-three/postprocessing.",
       "source": "https://github.com/pmndrs/react-postprocessing",
-      "can": "Web 3D me glow, blur jaise effects lagata hai",
+      "can": "Adds effects such as glow and blur to web 3D",
       "tags": "3d effects bloom blur react",
       "category": "3D",
-      "where": "Code library (apne project me)"
+      "where": "Code library (in your project)"
     },
     {
       "name": "Tweakpane",
@@ -137,12 +137,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Value tune karne wale chhote sliders/GUI (MIT). Docs: tweakpane.github.io/docs.",
+      "about": "Small sliders and GUI for tuning values (MIT). Docs: tweakpane.github.io/docs.",
       "source": "https://github.com/cocopon/tweakpane",
-      "can": "Animation ki values ko slider se live tune karta hai",
+      "can": "Tunes animation values live with sliders",
       "tags": "slider gui tune values",
-      "category": "Motion graphics aur animation",
-      "where": "Code library (apne project me)"
+      "category": "Motion graphics and animation",
+      "where": "Code library (in your project)"
     },
     {
       "name": "EffectCraft",
@@ -151,11 +151,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Rust me bana motion graphics/compositing tool (Apache-2.0). Windows MSI ya portable zip GitHub downloads se.",
+      "about": "Motion graphics and compositing tool built in Rust (Apache-2.0). Windows MSI or portable zip from GitHub downloads.",
       "source": "https://github.com/storytold/effectcraft",
-      "can": "Motion graphics aur effects jodne (compositing) wala app",
+      "can": "App for motion graphics and compositing effects",
       "tags": "motion graphics compositing effects app",
-      "category": "Motion graphics aur animation",
+      "category": "Motion graphics and animation",
       "where": "Laptop app"
     },
     {
@@ -165,12 +165,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Coding agent se launch films (MIT): npx skills add Leonxlnx/cinetic.",
+      "about": "Launch films from a coding agent (MIT): npx skills add Leonxlnx/cinetic.",
       "source": "https://github.com/Leonxlnx/cinetic",
-      "can": "Coding agent se product launch film banata hai",
+      "can": "Makes a product launch film with a coding agent",
       "tags": "launch video promo film",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "motionmaxxing",
@@ -179,12 +179,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Basic AI video ko designer jaisa banane ki skill (Apache-2.0); git clone karke ~/.claude/skills me. Node 22+, Python 3, ffmpeg, Chrome; ElevenLabs key optional.",
+      "about": "Skill that makes a basic AI video look designer made (Apache-2.0); git clone into ~/.claude/skills. Node 22+, Python 3, ffmpeg, Chrome; ElevenLabs key optional.",
       "source": "https://github.com/Tejashmakwana/motionmaxxing",
-      "can": "Saadi AI video ko designer jaisa polish karta hai",
+      "can": "Polishes a plain AI video the way a designer would",
       "tags": "improve polish video design motion",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Openverse",
@@ -193,11 +193,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "openverse.org par openly-licensed images aur audio search. Har file ka licence aur credit check karo.",
+      "about": "Search openly licensed images and audio at openverse.org. Check the licence and credit for every file.",
       "source": "https://github.com/WordPress/openverse",
-      "can": "Free licence wali images aur audio dhoondhta hai",
+      "can": "Finds freely licensed images and audio",
       "tags": "stock free images music audio",
-      "category": "Seekhna, data aur stock",
+      "category": "Learning, data and stock",
       "where": "Website"
     },
     {
@@ -207,12 +207,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Python audio analysis, beat detection (ISC): pip install librosa.",
+      "about": "Python audio analysis and beat detection (ISC): pip install librosa.",
       "source": "https://github.com/librosa/librosa",
-      "can": "Audio me beat aur tempo pakadta hai, taaki cut music par lage",
+      "can": "Detects beat and tempo so cuts land on the music",
       "tags": "audio analysis beat detection music tempo",
-      "category": "Sunna aur dekhna",
-      "where": "Code library (apne project me)"
+      "category": "Hearing and seeing",
+      "where": "Code library (in your project)"
     },
     {
       "name": "whisperX",
@@ -221,11 +221,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Word-level timing wale captions (open source).",
+      "about": "Captions with word-level timing (open source).",
       "source": "https://github.com/m-bain/whisperX",
-      "can": "SUNTA hai: har shabd ka time batata hai, word-by-word subtitles ke liye",
+      "can": "HEARS: gives the time of every word, for word-by-word subtitles",
       "tags": "hear audio speech transcribe word timestamp subtitle",
-      "category": "Sunna aur dekhna",
+      "category": "Hearing and seeing",
       "where": "Laptop (command line)"
     },
     {
@@ -235,12 +235,12 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": false,
-      "about": "npx skills add remotion-dev/skills. Skills repo me licence file nahi; Remotion khud individuals aur 3 tak employees wali company ke liye free, badi company ko paid licence.",
+      "about": "npx skills add remotion-dev/skills. The skills repo has no licence file; Remotion itself is free for individuals and companies of up to 3 employees, larger companies need a paid licence.",
       "source": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
-      "can": "Claude ko Remotion se sahi video banana sikhata hai",
+      "can": "Teaches Claude to make video correctly with Remotion",
       "tags": "remotion video create skills",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "FFmpeg",
@@ -249,9 +249,9 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Sab kuch ek MP4 me jodne ka command line tool.",
+      "about": "Command line tool that joins everything into one MP4.",
       "source": "https://github.com/FFmpeg/FFmpeg",
-      "can": "Video/audio ka basic auzaar: cut, frames nikaalna, awaaz alag karna, subtitle chipkana",
+      "can": "The basic video and audio tool: cut, extract frames, separate audio, burn in subtitles",
       "tags": "video audio cut frames extract convert subtitle burn",
       "category": "Video editing",
       "where": "Laptop (command line)"

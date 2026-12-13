@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/Dg2hD-siug0/",
-  "title": "Claude Code me token bachao (Caveman, RTK)",
-  "summary": "Claude Code ki limit der se khatam ho, iske liye 2 free open-source tools: Caveman (agent ke jawab aur tool output chhote) aur RTK (terminal output compress karke deta hai). Caveman repo apne benchmark me 42.9% sasta session aur RTK 90% tak kam output batata hai; yeh unke apne numbers hain, actual bachat kaam par depend karegi.",
+  "title": "Save tokens in Claude Code (Caveman, RTK)",
+  "summary": "Two free open-source tools to make your Claude Code limit last longer: Caveman (shorter agent replies and tool output) and RTK (compresses terminal output). Caveman's repo reports a 42.9% cheaper session in its own benchmark and RTK up to 90% less output; these are their numbers, real savings depend on the work.",
   "group": "Claude Skills/MCP",
   "resources": [
     {
@@ -11,12 +11,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Coding agent ke jawab aur tool output chhote karke token bachata hai (Apache-2.0): npx skills add JuliusBrussee/caveman -g",
+      "about": "Saves tokens by shortening coding agent replies and tool output (Apache-2.0): npx skills add JuliusBrussee/caveman -g",
       "source": "https://github.com/JuliusBrussee/caveman",
-      "can": "Coding agent ke jawab chhote karta hai, token aur limit bachti hai",
+      "can": "Makes coding agent replies shorter, saving tokens and limit",
       "tags": "token save limit short output",
-      "category": "Claude ko mazboot banana",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "RTK (rtk-ai)",
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Terminal output chhota karke token bachane wala CLI. Windows: winget install rtk-ai.rtk. README me alag Apache-2.0 'oss' edition ka zikr hai.",
+      "about": "CLI that saves tokens by shrinking terminal output. Windows: winget install rtk-ai.rtk. The README mentions a separate Apache-2.0 'oss' edition.",
       "source": "https://github.com/rtk-ai/rtk",
-      "can": "Terminal output ko chhota karke agent ko deta hai, token bachte hain",
+      "can": "Shrinks terminal output before the agent sees it, saving tokens",
       "tags": "token save limit terminal output",
-      "category": "Claude ko mazboot banana",
+      "category": "Boosting Claude",
       "where": "Laptop (command line)"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/p/DgRw_bGItZw/",
-  "title": "Claude se video editing ke 15 free GitHub repos",
-  "summary": "Image post: Claude se video editing karane ke liye 15 GitHub repos ki list (download, captions, cut, shorts, motion graphics, 3D). Saare 15 repos GitHub par mile. Dhyan rahe: repos free hain par Claude Code ko paid Claude plan chahiye, kuch tools ke license/GPU ki shart hai, aur kuch repos chhote/naye hain to install se pehle code dekh lena.",
+  "title": "15 free GitHub repos for video editing with Claude",
+  "summary": "Image post: a list of 15 GitHub repos for video editing with Claude (download, captions, cuts, shorts, motion graphics, 3D). All 15 repos were found on GitHub. Note: the repos are free but Claude Code needs a paid Claude plan, some tools have license or GPU conditions, and some repos are small or new, so check the code before installing.",
   "group": "Video Editing",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Video/audio downloader, command line (Unlicense). Start: pip install yt-dlp. Sirf wahi download karo jiska haq ho.",
+      "about": "Video and audio downloader for the command line (Unlicense). Start: pip install yt-dlp. Download only what you have the right to.",
       "source": "https://github.com/yt-dlp/yt-dlp",
-      "can": "YouTube, Instagram waghera se video/audio download karta hai",
+      "can": "Downloads video and audio from YouTube, Instagram and similar sites",
       "tags": "download video audio youtube instagram",
-      "category": "Seekhna, data aur stock",
+      "category": "Learning, data and stock",
       "where": "Laptop (command line)"
     },
     {
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Speech se text / subtitles, local chalta hai, key nahi (MIT). pip install -U openai-whisper, ffmpeg chahiye.",
+      "about": "Speech to text and subtitles, runs locally, no key (MIT). pip install -U openai-whisper, needs ffmpeg.",
       "source": "https://github.com/openai/whisper",
-      "can": "SUNTA hai: video/audio ki bolne wali awaaz ko text aur subtitles banata hai (music nahi samajhta)",
+      "can": "HEARS: turns spoken audio in video or audio files into text and subtitles (does not understand music)",
       "tags": "hear listen audio speech transcribe subtitle caption",
-      "category": "Sunna aur dekhna",
+      "category": "Hearing and seeing",
       "where": "Laptop (command line)"
     },
     {
@@ -39,12 +39,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Coding agent ke liye local video editor skill + MCP: cut, captions, reframe, loudness. API key nahi (MIT). npx ffmpeg-skill",
+      "about": "Local video editor skill and MCP for coding agents: cuts, captions, reframing, loudness. No API key (MIT). npx ffmpeg-skill",
       "source": "https://github.com/kajisho5/ffmpeg-skill",
-      "can": "Claude se video EDIT karwata hai: cut, captions, 9:16 reframe, awaaz ka level",
+      "can": "Lets Claude EDIT video: cuts, captions, 9:16 reframe, audio levels",
       "tags": "edit video cut trim caption reframe loudness",
       "category": "Video editing",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "claude-ffmpeg-skill",
@@ -53,12 +53,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Chhota FFmpeg skill Claude ke liye (MIT). git clone karke repo ka install.sh, ffmpeg chahiye.",
+      "about": "Small FFmpeg skill for Claude (MIT). git clone and run the repo's install.sh; needs ffmpeg.",
       "source": "https://github.com/ychoi-kr/claude-ffmpeg-skill",
-      "can": "Claude ko sahi FFmpeg command banana sikhata hai, video convert/edit ke liye",
+      "can": "Teaches Claude to write correct FFmpeg commands for converting and editing video",
       "tags": "ffmpeg video edit convert cut",
       "category": "Video editing",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "ghost-editor",
@@ -67,12 +67,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Talking-head raw take se reel banane wala skill (MIT). Paid Claude plan chahiye; Gemini free key optional. Mac ke liye bana hai, Windows port Git Bash se chalta hai par v0.3.0 ke baad test nahi hua.",
+      "about": "Skill that makes a reel from a raw talking-head take (MIT). Needs a paid Claude plan; a free Gemini key is optional. Built for Mac; the Windows port runs through Git Bash but has not been tested since v0.3.0.",
       "source": "https://github.com/kurbaitaev/ghost-editor",
-      "can": "Camera ke saamne boli hui raw recording se tayyar reel banata hai",
+      "can": "Turns a raw recording of you talking to camera into a finished reel",
       "tags": "edit talking head reel raw footage",
       "category": "Video editing",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "claude-shorts",
@@ -81,12 +81,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Long video se Shorts, animated captions (MIT). git clone, phir bash install.sh; Windows par WSL2 chahiye.",
+      "about": "Long video to Shorts with animated captions (MIT). git clone, then bash install.sh; Windows needs WSL2.",
       "source": "https://github.com/AgriciDaniel/claude-shorts",
-      "can": "Lambi video se shorts kaat kar animated captions lagata hai",
+      "can": "Cuts shorts from long video and adds animated captions",
       "tags": "shorts clip long video caption reel",
-      "category": "Shorts banana",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Making shorts",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "threejs-skills",
@@ -95,12 +95,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Three.js 3D ke skills (MIT): npx skills add cloudai-x/threejs-skills",
+      "about": "Three.js 3D skills (MIT): npx skills add cloudai-x/threejs-skills",
       "source": "https://github.com/CloudAI-X/threejs-skills",
-      "can": "Claude ko Three.js se web par 3D scene banana sikhata hai",
+      "can": "Teaches Claude to build 3D scenes on the web with Three.js",
       "tags": "3d threejs web animation",
       "category": "3D",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Three.js Claude Skill Package",
@@ -109,12 +109,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "24 Three.js skills (MIT). Post wala Impertio-Studio naam ab is repo par redirect hota hai. git clone karke use karo.",
+      "about": "24 Three.js skills (MIT). The Impertio-Studio name in the post now redirects to this repo. git clone to use.",
       "source": "https://github.com/FreekHeijting/Three.js-Claude-Skill-Package",
-      "can": "Claude ke liye 24 Three.js 3D skills",
+      "can": "24 Three.js 3D skills for Claude",
       "tags": "3d threejs web skills",
       "category": "3D",
-      "where": "Claude Code / AI agent ke andar"
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "motion-skills (iart-ai)",
@@ -123,12 +123,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Motion graphics/video skills (MIT): npx skills add iart-ai/motion-skills. Unka hosted MCP API key maangta hai.",
+      "about": "Motion graphics and video skills (MIT): npx skills add iart-ai/motion-skills. Their hosted MCP asks for an API key.",
       "source": "https://github.com/iart-ai/motion-skills",
-      "can": "Claude se motion graphics video banwata hai",
+      "can": "Makes motion graphics videos with Claude",
       "tags": "motion graphics animation video create",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "motion-graphics (Barty-Bart)",
@@ -137,12 +137,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Motion graphics skills, Claude Code/Codex (MIT): npx skills add Barty-Bart/motion-graphics",
+      "about": "Motion graphics skills for Claude Code and Codex (MIT): npx skills add Barty-Bart/motion-graphics",
       "source": "https://github.com/Barty-Bart/motion-graphics",
-      "can": "Claude Code se motion graphics video banwata hai",
+      "can": "Makes motion graphics videos with Claude Code",
       "tags": "motion graphics animation video create",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "Motion-graphics-skill (mattypark)",
@@ -151,12 +151,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "Motion/video editing skill, local render. README install: npx skills add Miftahul-Islam-Efaz/Motion-graphics-skill (naam alag hai, pehle check karo). License nahi mila.",
+      "about": "Motion and video editing skill with local render. README install: npx skills add Miftahul-Islam-Efaz/Motion-graphics-skill (the name differs, check first). No license found.",
       "source": "https://github.com/mattypark/Motion-graphics-skill",
-      "can": "Motion graphics banata aur video edit karta hai, laptop par render",
+      "can": "Creates motion graphics and edits video, rendering on your laptop",
       "tags": "motion graphics video edit render",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "MotionClone",
@@ -165,11 +165,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "Research code (ICLR 2025): ek video ka motion copy karke video generation. Stable Diffusion models aur GPU setup chahiye; license file nahi mila.",
+      "about": "Research code (ICLR 2025): video generation that copies the motion of another video. Needs Stable Diffusion models and a GPU setup; no license file found.",
       "source": "https://github.com/LPengYang/MotionClone",
-      "can": "Ek video ki movement copy karke nayi AI video banata hai (GPU chahiye)",
+      "can": "Copies the movement in one video to make a new AI video (needs a GPU)",
       "tags": "motion copy ai video generate",
-      "category": "Motion graphics aur animation",
+      "category": "Motion graphics and animation",
       "where": "Laptop (command line)"
     },
     {
@@ -179,12 +179,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": false,
-      "about": "React se video banao: npx create-video@latest. Individuals aur chhoti companies ke liye free, badi companies ko company license (special license, normal open-source nahi).",
+      "about": "Build video with React: npx create-video@latest. Free for individuals and small companies; larger companies need a company license (special license, not standard open source).",
       "source": "https://github.com/remotion-dev/remotion",
-      "can": "React code se video banata hai",
+      "can": "Makes video from React code",
       "tags": "video create react code render",
-      "category": "Motion graphics aur animation",
-      "where": "Code library (apne project me)"
+      "category": "Motion graphics and animation",
+      "where": "Code library (in your project)"
     },
     {
       "name": "HyperFrames",
@@ -193,12 +193,12 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "HTML likho, MP4 render karo; AI video editor (Apache-2.0): npx skills add heygen-com/hyperframes. Node aur FFmpeg chahiye.",
+      "about": "Write HTML, render MP4; AI video editor (Apache-2.0): npx skills add heygen-com/hyperframes. Needs Node and FFmpeg.",
       "source": "https://github.com/heygen-com/hyperframes",
-      "can": "HTML likhkar MP4 video banata hai",
+      "can": "Writes HTML and turns it into MP4 video",
       "tags": "video create html mp4 render edit",
-      "category": "Motion graphics aur animation",
-      "where": "Claude Code / AI agent ke andar"
+      "category": "Motion graphics and animation",
+      "where": "Inside Claude Code / an AI agent"
     },
     {
       "name": "awesome-claude-video-skills",
@@ -207,11 +207,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Claude/Codex ke video skills ki list, type wise (list CC0; har project ka license alag).",
+      "about": "List of Claude and Codex video skills, grouped by type (the list is CC0; each project has its own license).",
       "source": "https://github.com/zhuyansen/awesome-claude-video-skills",
-      "can": "Claude ke video skills ki list, type ke hisaab se",
+      "can": "List of Claude video skills by type",
       "tags": "list video skills collection",
-      "category": "Claude ko mazboot banana",
+      "category": "Boosting Claude",
       "where": "Website"
     }
   ],

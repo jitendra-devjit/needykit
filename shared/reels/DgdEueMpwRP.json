@@ -1,7 +1,7 @@
 {
   "url": "https://www.instagram.com/reel/DgdEueMpwRP/",
-  "title": "NVIDIA ka free model OpenCode me chalao",
-  "summary": "NVIDIA ke Nemotron model ko free API key ke saath OpenCode (terminal coding agent) me chalane ka tareeka. Video me dikhi key sirf testing ke liye aur 16 ghante valid likhi thi. 'Claude Code aur Codex ko khatam kar diya' wala daava creator ka hai, verify nahi hua. Exact model version unknown hai.",
+  "title": "Run NVIDIA's free model in OpenCode",
+  "summary": "How to run NVIDIA's Nemotron model with a free API key in OpenCode (a terminal coding agent). The key shown in the video was for testing only and marked valid for 16 hours. The claim that it \"killed Claude Code and Codex\" is the creator's, not verified. Exact model version unknown.",
   "group": "Dev Tools",
   "resources": [
     {
@@ -11,11 +11,11 @@
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Terminal me chalne wala coding agent (MIT). Lagane ke liye: npm i -g @opencode/cli@latest. Model ki API key ka kharcha alag ho sakta hai.",
+      "about": "Coding agent that runs in the terminal (MIT). Install: npm i -g @opencode/cli@latest. The model API key may cost extra.",
       "source": "https://github.com/anomalyco/opencode",
-      "can": "Terminal me AI coding agent: code likhta, badalta aur chalata hai, model aap chunte ho",
+      "can": "AI coding agent in the terminal: writes, changes and runs code, with a model you choose",
       "tags": "coding agent terminal cli code",
-      "category": "Coding agents aur automation",
+      "category": "Coding agents and automation",
       "where": "Laptop (command line)"
     },
     {
@@ -25,11 +25,11 @@
       "verified": true,
       "pricing": "freemium",
       "openSource": false,
-      "about": "Developer account se free API key. Model ke hisaab se rate limit (forum ke mutabik lagbhag 40 request/minute). Sirf development/testing ke liye.",
+      "about": "Free API key with a developer account. Rate limit depends on the model (about 40 requests/minute according to the forum). For development and testing only.",
       "source": "https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317",
-      "can": "AI models ki free API key deta hai, testing ke liye",
+      "can": "Gives a free API key for AI models, for testing",
       "tags": "free api key model inference llm",
-      "category": "AI models aur free API",
+      "category": "AI models and free APIs",
       "where": "Website"
     }
   ],

@@ -1,23 +1,23 @@
 {
   "url": "https://www.instagram.com/reel/Dgy0mf8CSGy/",
-  "title": "OpenJarvis: apne computer par personal AI assistant",
-  "summary": "Stanford ka local-first personal AI framework. Google (Gmail, Calendar) connect karke roz ka digest bol kar sunata hai. Reel ke WhatsApp/Telegram aur ElevenLabs wale daave README me confirm nahi kiye.",
+  "title": "OpenJarvis: a personal AI assistant on your own computer",
+  "summary": "Stanford's local-first personal AI framework. Connect Google (Gmail, Calendar) and it reads out a daily digest. The reel's WhatsApp/Telegram and ElevenLabs claims were not confirmed in the README.",
   "group": "AI Agents",
   "confidence": "high",
   "resources": [
     {
       "name": "OpenJarvis",
-      "can": "Local model par chalne wala personal agent, Gmail/Calendar digest; bada model chalane ko achha hardware chahiye",
+      "can": "Personal agent on a local model with a Gmail and Calendar digest; a large model needs good hardware",
       "tags": "personal assistant, jarvis, local ai, agent, ollama, gmail digest, voice",
-      "category": "Coding agents aur automation",
+      "category": "Coding agents and automation",
       "where": "Laptop (command line)",
-      "use": "Subah unread mail aur calendar ka bola hua summary sunna",
+      "use": "Hearing a spoken summary of unread mail and calendar in the morning",
       "type": "repo",
       "link": "https://github.com/open-jarvis/OpenJarvis",
       "verified": true,
       "pricing": "free",
       "openSource": true,
-      "about": "Python 3.11+, installer Ollama aur starter model laga deta hai. Windows: irm https://open-jarvis.github.io/OpenJarvis/install.ps1 | iex . Apache-2.0.",
+      "about": "Python 3.11+, the installer sets up Ollama and a starter model. Windows: irm https://open-jarvis.github.io/OpenJarvis/install.ps1 | iex . Apache-2.0.",
       "source": "https://github.com/open-jarvis/OpenJarvis"
     }
   ],
