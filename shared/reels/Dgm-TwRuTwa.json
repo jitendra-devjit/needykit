@@ -1,0 +1,40 @@
+{
+  "url": "https://www.instagram.com/p/Dgm-TwRuTwa/",
+  "title": "Use your TV as a wireless second monitor",
+  "summary": "Install Apollo on a Windows laptop and Moonlight on the TV, pair them with a PIN, then press Windows + P and choose Extend.",
+  "group": "Shortcuts",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Apollo",
+      "can": "Streams your desktop to another screen with a virtual display; the virtual display works only on Windows",
+      "tags": "second monitor, screen mirroring, wireless display, tv, streaming host, extend screen, sunshine",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Extend your laptop desktop onto a smart TV without a cable",
+      "type": "repo",
+      "link": "https://github.com/ClassicOldSong/Apollo",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "GPL-3.0, Windows 10+ for the virtual display. winget install ClassicOldSong.Apollo, pair at localhost:47990",
+      "source": "https://github.com/ClassicOldSong/Apollo"
+    },
+    {
+      "name": "Moonlight",
+      "can": "Receives the stream on Android phones and Android TV; it needs a host such as Apollo or Sunshine on the computer",
+      "tags": "remote desktop, game streaming, android tv, second screen, wireless monitor, client",
+      "category": "Files, security and jobs",
+      "where": "Android phone",
+      "use": "Install on an Android TV or phone to show your laptop screen",
+      "type": "repo",
+      "link": "https://github.com/moonlight-stream/moonlight-android",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "GPL-3.0; get it from Google Play, F-Droid or GitHub Releases",
+      "source": "https://github.com/moonlight-stream/moonlight-android"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

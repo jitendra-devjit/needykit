@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DfZsrZnSn6R/",
+  "title": "Self-hosted UPI payment gateway with no commission",
+  "summary": "An open-source Laravel app that makes a QR code per order, sends money straight to your UPI account and tells your website when it is paid. UPI only.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "UPI Gateway",
+      "can": "Creates UPI QR orders and signed paid webhooks; automatic checking needs Paytm or PhonePe gateway access, a plain UPI ID needs manual UTR review",
+      "tags": "upi, payment gateway, india, qr code, razorpay alternative, self hosted, laravel, webhook",
+      "category": "App and backend",
+      "where": "Code library (in your project)",
+      "use": "Accept UPI payments on your own small business website",
+      "type": "repo",
+      "link": "https://github.com/mynkdev-21/upi-gateway",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT; needs PHP 8.2+, MySQL, HTTPS hosting and possibly provider fees. Upload the release ZIP and open /install. Test well before live use",
+      "source": "https://github.com/mynkdev-21/upi-gateway"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

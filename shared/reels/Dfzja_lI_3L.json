@@ -1,0 +1,40 @@
+{
+  "url": "https://www.instagram.com/p/Dfzja_lI_3L/",
+  "title": "10 GitHub repos to add to Claude (part 2)",
+  "summary": "An image list of ten add-ons for Claude. Seven were already saved; the new ones are REA for reverse engineering, Scrapling for web scraping and a design-taste skill.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Scrapling",
+      "can": "Python web scraper with stealth browsers, crawling and an MCP server; needs extra installs for browser fetching",
+      "tags": "web scraping, crawler, scraper, python, mcp, data extraction, stealth browser",
+      "category": "Coding agents and automation",
+      "where": "Code library (in your project)",
+      "use": "Collect public listings from a website into your project",
+      "type": "repo",
+      "link": "https://github.com/D4Vinci/Scrapling",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "BSD-3, Python 3.10+. pip install \"scrapling[ai]\" for MCP, then scrapling install. Respect each site's terms",
+      "source": "https://scrapling.readthedocs.io/en/latest/"
+    },
+    {
+      "name": "taste-skill by senlindesign",
+      "can": "Reads a public website and explains its colours, fonts and design choices; not for pages behind login or blocked to bots",
+      "tags": "design tokens, website design, copy style, colors, fonts, claude skill, ui inspiration",
+      "category": "Images and design",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Run /taste on a site you like and reuse its design rules in your app",
+      "type": "skill",
+      "link": "https://github.com/senlindesign/taste-skill",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT; needs Claude Code or Gemini CLI and Playwright MCP. git clone into ~/.claude/skills/taste, then /taste <url>",
+      "source": "https://github.com/senlindesign/taste-skill"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DghjlMqyhyO/",
+  "title": "Viśvarūpa: Indian scriptures as a searchable MCP server",
+  "summary": "A knowledge graph of nine Indian sacred texts that AI tools can query through a keyless MCP server, with every link tied to a verse.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Viśvarūpa",
+      "can": "Looks up verses, people and ideas across nine Indian scriptures; only part of the epics is deeply indexed",
+      "tags": "gita, vedas, sanskrit, scriptures, knowledge graph, mcp, mahabharata, ramayana, dataset",
+      "category": "Learning, data and stock",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Ask Claude for a Gita verse with its translation and source",
+      "type": "data",
+      "link": "https://github.com/HimanshuMohanty-Git24/visvarupa",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Code MIT, graph data CC BY 4.0, no key. claude mcp add --transport http visvarupa https://visvarupa.vercel.app/api/mcp",
+      "source": "https://github.com/HimanshuMohanty-Git24/visvarupa"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

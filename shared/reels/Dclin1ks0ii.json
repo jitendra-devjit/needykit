@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/Dclin1ks0ii/",
+  "title": "Komi Store: an app store for open-source releases",
+  "summary": "A free open-source store that installs apps published as GitHub releases on Android, Windows, Mac and Linux. It was earlier called GitHub Store.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Komi Store",
+      "can": "Finds and installs apps from GitHub and similar release pages; it does not check that those apps are safe",
+      "tags": "app store, github releases, installer, open source apps, android, windows, auto update, download",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Install and update open-source apps without hunting through release pages",
+      "type": "repo",
+      "link": "https://github.com/OpenHub-Store/GitHub-Store",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Apache-2.0; Android, Windows, macOS, Linux. winget install zed.rainxch.githubstore",
+      "source": "https://github.com/OpenHub-Store/GitHub-Store"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

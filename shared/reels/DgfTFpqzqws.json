@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgfTFpqzqws/",
+  "title": "flow-mcp: let Claude make videos in Google Flow",
+  "summary": "A local MCP server that lets Claude drive Google Flow to plan shots, generate images and clips, and join them into a short film using your own Flow credits.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "flow-mcp",
+      "can": "Drives Google Flow from Claude to make images, clips and narration and join them; limited by your Flow credits and breaks if Google changes the page",
+      "tags": "ai video, google flow, movie maker, text to video, mcp, claude, clips, narration",
+      "category": "Making shorts",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Give Claude a story topic and let it generate consistent shots and stitch a short film",
+      "type": "repo",
+      "link": "https://github.com/GTAI-1/flow-mcp",
+      "verified": true,
+      "pricing": "free",
+      "openSource": false,
+      "about": "Needs Node.js 22+, Chrome and a Google account (50 free Flow credits a day); no licence file, and automating Flow may break Google's terms. git clone, npm install, npm run build, npm run login",
+      "source": "https://github.com/GTAI-1/flow-mcp"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

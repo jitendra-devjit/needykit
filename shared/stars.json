@@ -1,132 +1,142 @@
 {
  "3b1b/manim": {
   "archived": false,
-  "stars": 97674,
+  "stars": 97687,
   "updated": "2026-09-09"
  },
  "addyosmani/agent-skills": {
   "archived": false,
-  "stars": 124438,
+  "stars": 124479,
   "updated": "2026-12-03"
  },
  "adefossez/demucs": {
   "archived": false,
-  "stars": 3691,
+  "stars": 3693,
   "updated": "2026-10-26"
  },
  "affaan-m/ecc": {
   "archived": false,
-  "stars": 322034,
+  "stars": 322201,
   "updated": "2026-12-10"
  },
  "agricidaniel/claude-shorts": {
   "archived": false,
-  "stars": 812,
+  "stars": 813,
   "updated": "2026-07-11"
  },
  "ahujasid/mcp-for-blender": {
   "archived": false,
-  "stars": 38666,
+  "stars": 38732,
   "updated": "2026-12-08"
  },
  "alchaincyf/huashu-art-motion": {
   "archived": false,
-  "stars": 8644,
+  "stars": 8654,
   "updated": "2026-12-11"
  },
  "alchemist0823/three.quarks": {
   "archived": false,
-  "stars": 1466,
+  "stars": 1468,
   "updated": "2026-11-18"
  },
  "alexgreensh/anidoodle": {
   "archived": false,
-  "stars": 3107,
+  "stars": 3116,
   "updated": "2026-12-07"
  },
  "anthropics/claude-plugins-official": {
   "archived": false,
-  "stars": 49749,
+  "stars": 49786,
   "updated": "2026-12-13"
  },
  "anthropics/knowledge-work-plugins": {
   "archived": false,
-  "stars": 37994,
+  "stars": 38013,
   "updated": "2026-12-11"
  },
  "anthropics/skills": {
   "archived": false,
-  "stars": 207555,
+  "stars": 207648,
   "updated": "2026-12-04"
  },
  "antigem/antigem": {
   "archived": false,
-  "stars": 810,
+  "stars": 816,
   "updated": "2026-12-13"
  },
  "apify/apify-mcp-server": {
   "archived": false,
-  "stars": 20560,
+  "stars": 20598,
+  "updated": "2026-12-13"
+ },
+ "assistant-ui/assistant-ui": {
+  "archived": false,
+  "stars": 13631,
   "updated": "2026-12-13"
  },
  "ayghri/i-have-adhd": {
   "archived": false,
-  "stars": 66258,
+  "stars": 66299,
   "updated": "2026-12-10"
  },
  "baidu/unlimited-svg": {
   "archived": false,
-  "stars": 5022,
+  "stars": 5056,
   "updated": "2026-12-12"
  },
  "barty-bart/motion-graphics": {
   "archived": false,
-  "stars": 1799,
+  "stars": 1802,
   "updated": "2026-10-13"
  },
  "blader/humanizer": {
   "archived": false,
-  "stars": 80057,
+  "stars": 80174,
   "updated": "2026-12-13"
  },
  "bmad-code-org/bmad-method": {
   "archived": false,
-  "stars": 56611,
+  "stars": 56628,
   "updated": "2026-12-13"
  },
  "bradautomates/claude-video": {
   "archived": false,
-  "stars": 23473,
+  "stars": 23502,
   "updated": "2026-09-25"
  },
  "browser-use/video-use": {
   "archived": false,
-  "stars": 32292,
+  "stars": 32304,
   "updated": "2026-10-08"
  },
  "career-ops-hq/career-ops": {
   "archived": false,
-  "stars": 88169,
+  "stars": 88221,
   "updated": "2026-12-13"
  },
  "cathrynlavery/diagram-design": {
   "archived": false,
-  "stars": 81792,
+  "stars": 81856,
   "updated": "2026-12-13"
  },
  "ccusage/ccusage": {
   "archived": false,
-  "stars": 19861,
+  "stars": 19864,
   "updated": "2026-12-13"
+ },
+ "classicoldsong/apollo": {
+  "archived": false,
+  "stars": 11994,
+  "updated": "2026-05-21"
  },
  "cloudai-x/threejs-skills": {
   "archived": false,
-  "stars": 5181,
+  "stars": 5201,
   "updated": "2026-10-19"
  },
  "cocopon/tweakpane": {
   "archived": false,
-  "stars": 4870,
+  "stars": 4871,
   "updated": "2026-03-15"
  },
  "colingpt9/clips-studio": {
@@ -136,142 +146,172 @@
  },
  "coreyhaines31/marketingskills": {
   "archived": false,
-  "stars": 66019,
+  "stars": 66065,
   "updated": "2026-12-11"
+ },
+ "d4vinci/scrapling": {
+  "archived": false,
+  "stars": 109265,
+  "updated": "2026-12-13"
  },
  "danielgatis/rembg": {
   "archived": false,
-  "stars": 26137,
-  "updated": "2026-12-11"
+  "stars": 26141,
+  "updated": "2026-12-13"
  },
  "debpalash/voicestudio": {
   "archived": false,
-  "stars": 126602,
-  "updated": "2026-12-12"
+  "stars": 126753,
+  "updated": "2026-12-13"
  },
  "denislupookov/altersend": {
   "archived": false,
-  "stars": 2763,
+  "stars": 2769,
   "updated": "2026-12-04"
  },
  "dietrichgebert/ponytail": {
   "archived": false,
-  "stars": 210995,
+  "stars": 211415,
   "updated": "2026-12-13"
  },
  "drona23/claude-token-efficient": {
   "archived": false,
-  "stars": 6291,
+  "stars": 6292,
   "updated": "2026-06-16"
  },
  "egonex-ai/understand-anything": {
   "archived": false,
-  "stars": 96295,
+  "stars": 96314,
   "updated": "2026-12-12"
  },
  "el4cteo/blender-skills": {
   "archived": false,
-  "stars": 5812,
+  "stars": 5835,
   "updated": "2026-12-11"
  },
  "ethanplusai/sellbird": {
   "archived": false,
-  "stars": 10871,
+  "stars": 10922,
+  "updated": "2026-12-12"
+ },
+ "expo/skills": {
+  "archived": false,
+  "stars": 4404,
   "updated": "2026-12-12"
  },
  "facebook/astryx": {
   "archived": false,
-  "stars": 36118,
+  "stars": 36153,
   "updated": "2026-12-13"
  },
  "ffmpeg/ffmpeg": {
   "archived": false,
-  "stars": 69346,
-  "updated": "2026-12-12"
+  "stars": 69377,
+  "updated": "2026-12-13"
+ },
+ "founded-labs/react-native-reusables": {
+  "archived": false,
+  "stars": 8758,
+  "updated": "2026-11-17"
  },
  "freekheijting/three.js-claude-skill-package": {
   "archived": false,
-  "stars": 51,
+  "stars": 52,
   "updated": "2026-07-08"
  },
  "fujiwarachoki/supoclip": {
   "archived": false,
-  "stars": 4517,
+  "stars": 4524,
   "updated": "2026-12-13"
  },
  "garrytan/gstack": {
   "archived": false,
-  "stars": 143818,
+  "stars": 143849,
   "updated": "2026-12-13"
+ },
+ "getlago/lago": {
+  "archived": false,
+  "stars": 10990,
+  "updated": "2026-12-12"
  },
  "github/github-mcp-server": {
   "archived": false,
-  "stars": 35239,
+  "stars": 35251,
   "updated": "2026-12-11"
  },
  "google/artemis": {
   "archived": false,
-  "stars": 19010,
+  "stars": 19024,
   "updated": "2026-10-01"
  },
  "graphify-labs/graphify": {
   "archived": false,
-  "stars": 160370,
+  "stars": 160473,
   "updated": "2026-12-12"
+ },
+ "gtai-1/flow-mcp": {
+  "archived": false,
+  "stars": 1328,
+  "updated": "2026-12-09"
  },
  "headroomlabs-ai/headroom": {
   "archived": false,
-  "stars": 81994,
+  "stars": 82015,
   "updated": "2026-12-13"
  },
  "heydamir/unslop": {
   "archived": false,
-  "stars": 29627,
+  "stars": 29716,
   "updated": "2026-12-11"
  },
  "heygen-com/hyperframes": {
   "archived": false,
-  "stars": 100700,
+  "stars": 101491,
   "updated": "2026-12-13"
+ },
+ "himanshumohanty-git24/visvarupa": {
+  "archived": false,
+  "stars": 116,
+  "updated": "2026-12-01"
  },
  "hostinger/mcp": {
   "archived": false,
-  "stars": 182,
+  "stars": 183,
   "updated": "2026-12-11"
  },
  "hugohe3/ppt-master": {
   "archived": false,
-  "stars": 84252,
+  "stars": 84329,
   "updated": "2026-12-13"
  },
  "hypit-ai/hypit": {
   "archived": false,
-  "stars": 33179,
+  "stars": 33201,
   "updated": "2026-12-13"
  },
  "iamajmeena/neonclipping": {
   "archived": false,
-  "stars": 3561,
+  "stars": 3574,
   "updated": "2026-12-06"
  },
  "iart-ai/motion-skills": {
   "archived": false,
-  "stars": 3009,
+  "stars": 3024,
   "updated": "2026-12-09"
  },
  "immich-app/immich": {
   "archived": false,
-  "stars": 121309,
+  "stars": 121339,
   "updated": "2026-12-13"
  },
  "jellyfin/jellyfin": {
   "archived": false,
-  "stars": 60451,
+  "stars": 60465,
   "updated": "2026-12-11"
  },
  "juliusbrussee/caveman": {
   "archived": false,
-  "stars": 126454,
+  "stars": 126502,
   "updated": "2026-12-08"
  },
  "kairothq/claude-photo-sorter": {
@@ -281,87 +321,87 @@
  },
  "kajisho5/ffmpeg-skill": {
   "archived": false,
-  "stars": 16297,
+  "stars": 16368,
   "updated": "2026-12-12"
  },
  "kde/kdenlive": {
   "archived": false,
-  "stars": 6297,
+  "stars": 6302,
   "updated": "2026-12-13"
  },
  "kurbaitaev/ghost-editor": {
   "archived": false,
-  "stars": 1324,
+  "stars": 1330,
   "updated": "2026-12-12"
  },
  "lemomo-ai/lemo-opuscar": {
   "archived": false,
-  "stars": 29064,
+  "stars": 29190,
   "updated": "2026-11-26"
  },
  "leonxlnx/cinetic": {
   "archived": false,
-  "stars": 1832,
+  "stars": 1841,
   "updated": "2026-12-13"
  },
  "leonxlnx/earshot": {
   "archived": false,
-  "stars": 7012,
+  "stars": 7037,
   "updated": "2026-11-22"
  },
  "leonxlnx/taste-skill": {
   "archived": false,
-  "stars": 128797,
+  "stars": 128891,
   "updated": "2026-12-13"
  },
  "librosa/librosa": {
   "archived": false,
-  "stars": 10030,
+  "stars": 10037,
   "updated": "2026-12-12"
  },
  "lottiefiles/motion-design-skill": {
   "archived": false,
-  "stars": 4479,
+  "stars": 4493,
   "updated": "2026-11-23"
  },
  "lpengyang/motionclone": {
   "archived": false,
-  "stars": 737,
+  "stars": 739,
   "updated": "2025-06-17"
  },
  "lucasmarkes/hairline": {
   "archived": false,
-  "stars": 4859,
+  "stars": 4874,
   "updated": "2026-11-13"
  },
  "m-bain/whisperx": {
   "archived": false,
-  "stars": 26746,
+  "stars": 26760,
   "updated": "2026-11-21"
  },
  "manimcommunity/manim": {
   "archived": false,
-  "stars": 43982,
-  "updated": "2026-12-07"
+  "stars": 43993,
+  "updated": "2026-12-13"
  },
  "mattpocock/skills": {
   "archived": false,
-  "stars": 345901,
-  "updated": "2026-12-12"
+  "stars": 346123,
+  "updated": "2026-12-13"
  },
  "mattypark/motion-graphics-skill": {
   "archived": false,
-  "stars": 270,
+  "stars": 274,
   "updated": "2026-10-08"
  },
  "microsoft/freehand": {
   "archived": false,
-  "stars": 11089,
+  "stars": 11223,
   "updated": "2026-12-13"
  },
  "microsoft/playwright-mcp": {
   "archived": false,
-  "stars": 40969,
+  "stars": 40980,
   "updated": "2026-12-11"
  },
  "mifi/editly": {
@@ -371,137 +411,172 @@
  },
  "mifi/lossless-cut": {
   "archived": false,
-  "stars": 47012,
+  "stars": 47027,
   "updated": "2026-12-09"
  },
  "mltframework/shotcut": {
   "archived": false,
-  "stars": 15933,
+  "stars": 15936,
   "updated": "2026-12-12"
  },
  "moh4696/cinematic-skill": {
   "archived": false,
-  "stars": 1841,
+  "stars": 1850,
   "updated": "2026-11-09"
+ },
+ "moonlight-stream/moonlight-android": {
+  "archived": false,
+  "stars": 7786,
+  "updated": "2026-12-10"
  },
  "morluto/rea": {
   "archived": false,
-  "stars": 497776,
+  "stars": 498073,
   "updated": "2026-12-13"
  },
  "multica-ai/andrej-karpathy-skills": {
   "archived": false,
-  "stars": 240747,
+  "stars": 240858,
   "updated": "2026-04-20"
  },
  "mutonby/openshorts": {
   "archived": false,
-  "stars": 10512,
+  "stars": 10519,
   "updated": "2026-12-10"
  },
  "mvanhorn/last30days-skill": {
   "archived": false,
-  "stars": 83962,
+  "stars": 84024,
   "updated": "2026-12-13"
+ },
+ "mynkdev-21/upi-gateway": {
+  "archived": false,
+  "stars": 285,
+  "updated": "2026-12-03"
+ },
+ "nextify-limited/saasfly": {
+  "archived": false,
+  "stars": 2971,
+  "updated": "2025-08-04"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
   "archived": false,
-  "stars": 163091,
-  "updated": "2026-12-12"
+  "stars": 163211,
+  "updated": "2026-12-13"
  },
  "nexu-io/open-design": {
   "archived": false,
-  "stars": 112091,
+  "stars": 112122,
+  "updated": "2026-12-13"
+ },
+ "nhost/nhost": {
+  "archived": false,
+  "stars": 9406,
   "updated": "2026-12-13"
  },
  "niazmorshed2007/reanimate": {
   "archived": false,
-  "stars": 3819,
+  "stars": 3831,
   "updated": "2026-10-31"
  },
  "nutlope/hallmark": {
   "archived": false,
-  "stars": 69851,
+  "stars": 69921,
   "updated": "2026-11-11"
  },
  "obra/superpowers": {
   "archived": false,
-  "stars": 337000,
+  "stars": 337133,
   "updated": "2026-12-12"
  },
  "obsproject/obs-studio": {
   "archived": false,
-  "stars": 80872,
+  "stars": 80890,
   "updated": "2026-12-13"
+ },
+ "obytes/react-native-template-obytes": {
+  "archived": false,
+  "stars": 4394,
+  "updated": "2026-10-08"
  },
  "ohf-voice/piper1-gpl": {
   "archived": false,
-  "stars": 6617,
+  "stars": 6621,
   "updated": "2026-12-12"
  },
  "open-gsd/gsd-core": {
   "archived": false,
-  "stars": 12233,
+  "stars": 12238,
   "updated": "2026-12-13"
  },
  "open-jarvis/openjarvis": {
   "archived": false,
-  "stars": 21586,
+  "stars": 21640,
   "updated": "2026-12-13"
  },
  "openai/whisper": {
   "archived": false,
-  "stars": 114623,
+  "stars": 114641,
   "updated": "2026-08-31"
  },
  "openbmb/chatdev": {
   "archived": false,
-  "stars": 34962,
+  "stars": 34963,
   "updated": "2026-11-06"
  },
  "opencut-app/opencut": {
   "archived": false,
-  "stars": 100372,
+  "stars": 100390,
   "updated": "2026-09-24"
+ },
+ "openhub-store/github-store": {
+  "archived": false,
+  "stars": 24662,
+  "updated": "2026-12-10"
  },
  "openmontageinc/openmontage": {
   "archived": false,
-  "stars": 87276,
+  "stars": 87341,
   "updated": "2026-12-11"
  },
  "opensetlabs/openset-llm": {
   "archived": false,
-  "stars": 2973,
+  "stars": 2981,
   "updated": "2026-12-09"
  },
  "panniantong/agent-reach": {
   "archived": false,
-  "stars": 119940,
+  "stars": 120007,
   "updated": "2026-12-12"
  },
  "patch-gg/pixelfx": {
   "archived": false,
-  "stars": 12509,
+  "stars": 12559,
   "updated": "2026-11-13"
  },
  "pbakaus/impeccable": {
   "archived": false,
-  "stars": 125899,
+  "stars": 125998,
   "updated": "2026-12-13"
  },
  "pmndrs/react-postprocessing": {
   "archived": false,
-  "stars": 1962,
+  "stars": 1963,
   "updated": "2026-10-21"
  },
  "pmndrs/react-three-rapier": {
   "archived": false,
-  "stars": 2253,
+  "stars": 2257,
   "updated": "2026-10-12"
+ },
+ "puckeditor/puck": {
+  "archived": false,
+  "stars": 13856,
+  "updated": "2026-12-11"
  },
  "raphire/win11debloat": {
   "archived": false,
-  "stars": 65414,
+  "stars": 65432,
   "updated": "2026-12-12"
  },
  "razorpay/razorpay-mcp-server": {
@@ -511,12 +586,12 @@
  },
  "remotion-dev/remotion": {
   "archived": false,
-  "stars": 79200,
-  "updated": "2026-12-12"
+  "stars": 79251,
+  "updated": "2026-12-13"
  },
  "remotion-dev/skills": {
   "archived": false,
-  "stars": 9223,
+  "stars": 9255,
   "updated": "2026-12-07"
  },
  "resemble-ai/resemble-enhance": {
@@ -526,32 +601,37 @@
  },
  "ripienaar/free-for-dev": {
   "archived": false,
-  "stars": 145434,
+  "stars": 145454,
   "updated": "2026-12-13"
  },
  "routinemiku/apkstart": {
   "archived": false,
-  "stars": 12231,
+  "stars": 12269,
   "updated": "2026-12-01"
  },
  "rtk-ai/rtk": {
   "archived": false,
-  "stars": 89732,
-  "updated": "2026-12-10"
+  "stars": 89745,
+  "updated": "2026-12-13"
+ },
+ "senlindesign/taste-skill": {
+  "archived": false,
+  "stars": 575,
+  "updated": "2026-07-07"
  },
  "spotx-official/spotx": {
   "archived": false,
-  "stars": 23827,
+  "stars": 23835,
   "updated": "2026-12-11"
  },
  "stirling-tools/stirling-pdf": {
   "archived": false,
-  "stars": 98720,
-  "updated": "2026-12-12"
+  "stars": 98747,
+  "updated": "2026-12-13"
  },
  "storytold/effectcraft": {
   "archived": false,
-  "stars": 9813,
+  "stars": 9822,
   "updated": "2026-12-13"
  },
  "supabase/mcp": {
@@ -559,104 +639,114 @@
   "stars": 3055,
   "updated": "2026-12-11"
  },
+ "supabase/supabase": {
+  "archived": false,
+  "stars": 115934,
+  "updated": "2026-12-13"
+ },
  "systran/faster-whisper": {
   "archived": false,
-  "stars": 27470,
+  "stars": 27478,
   "updated": "2026-11-25"
  },
  "tarpetos/mimvox": {
   "archived": false,
-  "stars": 2181,
+  "stars": 2235,
   "updated": "2026-12-13"
  },
  "tashfeenahmed/freellmapi": {
   "archived": false,
-  "stars": 65043,
+  "stars": 65151,
   "updated": "2026-12-11"
  },
  "tejashmakwana/motionmaxxing": {
   "archived": false,
-  "stars": 2177,
+  "stars": 2192,
   "updated": "2026-10-06"
  },
  "thedotmack/claude-mem": {
   "archived": false,
-  "stars": 122738,
+  "stars": 122768,
   "updated": "2026-12-13"
  },
  "tt-a1i/archify": {
   "archived": false,
-  "stars": 109191,
+  "stars": 109385,
   "updated": "2026-12-13"
  },
  "upstash/context7": {
   "archived": false,
-  "stars": 66333,
+  "stars": 66343,
   "updated": "2026-12-12"
  },
  "usestrix/strix": {
   "archived": false,
-  "stars": 80198,
+  "stars": 80224,
   "updated": "2026-12-13"
+ },
+ "vercel/next-forge": {
+  "archived": false,
+  "stars": 7817,
+  "updated": "2026-12-08"
  },
  "vincentwei1021/mg-styles-15": {
   "archived": false,
-  "stars": 4832,
+  "stars": 4844,
   "updated": "2026-12-09"
  },
  "vincentwei1021/video-shotcraft": {
   "archived": false,
-  "stars": 26761,
+  "stars": 26820,
   "updated": "2026-12-13"
  },
  "wordpress/openverse": {
   "archived": false,
-  "stars": 1120,
-  "updated": "2026-12-12"
+  "stars": 1126,
+  "updated": "2026-12-13"
  },
  "wquguru/cicada": {
   "archived": false,
-  "stars": 4545,
+  "stars": 4554,
   "updated": "2026-12-12"
  },
  "wrong-nebula/sculta": {
   "archived": false,
-  "stars": 21250,
+  "stars": 22458,
   "updated": "2026-12-13"
  },
  "wyattblue/auto-editor": {
   "archived": false,
-  "stars": 6413,
+  "stars": 6415,
   "updated": "2026-12-13"
  },
  "xinntao/real-esrgan": {
   "archived": false,
-  "stars": 38113,
+  "stars": 38117,
   "updated": "2024-08-06"
  },
  "ychoi-kr/claude-ffmpeg-skill": {
   "archived": false,
-  "stars": 95,
+  "stars": 96,
   "updated": "2025-10-19"
  },
  "yt-dlp/yt-dlp": {
   "archived": false,
-  "stars": 215076,
+  "stars": 215171,
   "updated": "2026-12-13"
  },
  "yuliskov/smarttube": {
   "archived": false,
-  "stars": 37164,
-  "updated": "2026-12-12"
+  "stars": 37180,
+  "updated": "2026-12-13"
  },
  "zhuyansen/awesome-claude-video-skills": {
   "archived": false,
-  "stars": 3792,
+  "stars": 3805,
   "updated": "2026-12-12"
  },
  "zulko/moviepy": {
   "archived": false,
-  "stars": 15307,
+  "stars": 15308,
   "updated": "2026-08-26"
  }
 }
