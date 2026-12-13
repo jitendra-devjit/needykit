@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DggFRN3sG34/",
+  "title": "ECC: Claude Code ke liye agents aur skills pack",
+  "summary": "Portuguese reel: ECC naam ka free repo, jo Claude Code ko agents, skills, commands aur hooks ka poora setup deta hai, taaki alag agents code, test aur review karein. Repo page par abhi counts reel se zyada dikhe (72 agents, 328 skills, 99 commands) aur install se pehle '/plugin marketplace add https://github.com/affaan-m/ECC' bhi chahiye. Hackathon jeetne aur Anthropic wale daave verify nahi hue. Hooks aapke system par code chalate hain, install se pehle dekh lena.",
+  "group": "Claude Skills/MCP",
+  "resources": [
+    {
+      "name": "ECC (affaan-m)",
+      "type": "repo",
+      "link": "https://github.com/affaan-m/ECC",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Claude Code, Codex, OpenCode ke liye agents, skills, memory aur security setup (MIT): npx ecc-universal setup. Hooks aapke system par code chalate hain, pehle dekh lena.",
+      "source": "https://github.com/affaan-m/ECC",
+      "can": "Claude Code ko ready agents, skills, memory aur security setup deta hai",
+      "tags": "agents skills memory security setup claude code",
+      "category": "Claude ko mazboot banana",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-12"
+}

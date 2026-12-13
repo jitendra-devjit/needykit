@@ -1,0 +1,38 @@
+{
+  "url": "https://www.instagram.com/reel/DgZlLrjPw_a/",
+  "title": "Claude ko video dikhao aur sound effects banao",
+  "summary": "Do free open-source repos: claude-video se Claude video link ya local file ko frames aur transcript me padhta hai, aur earshot se simple shabdon me bolkar sound effect code se banta hai. Creator ke mutabik setup thoda technical hai.",
+  "group": "Claude Skills/MCP",
+  "resources": [
+    {
+      "name": "claude-video (/watch)",
+      "type": "skill",
+      "link": "https://github.com/bradautomates/claude-video",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Video ko frames + transcript banakar Claude ko deta hai (MIT). Claude Code me: /plugin marketplace add bradautomates/claude-video, phir /plugin install watch@claude-video. Python 3.10+, FFmpeg, yt-dlp chahiye; Gemini free key optional. Claude khud alag se chahiye.",
+      "source": "https://github.com/bradautomates/claude-video",
+      "can": "Claude ko AANKH aur KAAN deta hai: video (link ya apni file) ke frames dikhata aur bolne wali awaaz ka text deta hai. Music/sound nahi samajhta",
+      "tags": "watch see hear video eyes ears frames transcript understand analyze",
+      "category": "Sunna aur dekhna",
+      "where": "Claude Code / AI agent ke andar"
+    },
+    {
+      "name": "earshot",
+      "type": "tool",
+      "link": "https://github.com/Leonxlnx/earshot",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Text se sound effects, CPU par, koi audio model nahi (MIT). npx skills add Leonxlnx/earshot aur pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\"; Python 3.10+.",
+      "source": "https://github.com/Leonxlnx/earshot",
+      "can": "Sound effects BANATA hai (text likho, awaaz milti hai). Video sunta nahi",
+      "tags": "sound effects sfx generate audio create",
+      "category": "Awaaz aur sound",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgKA786SODM/",
+  "title": "Clips Kitty: lambi video se vertical shorts",
+  "summary": "Open-source Windows app jo YouTube, Twitch, Kick ya local video se best moments nikalkar 9:16 clips aur captions banata hai. Default me local models par chalta hai.",
+  "group": "Video Editing",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Clips Kitty",
+      "can": "lambi video se captions wale shorts banata hai; live stream nahi, kamzor PC par slow",
+      "tags": "clips, shorts, reels, youtube, captions, vertical video, clipping, opus clip alternative",
+      "category": "Shorts banana",
+      "where": "Laptop app",
+      "use": "Kisi podcast ya stream VOD se 5-6 shorts nikalna",
+      "type": "repo",
+      "link": "https://github.com/ColinGPT9/clips-studio",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Apache-2.0; minimum RTX 2060, 16 GB RAM, 20 GB disk. Install: winget install ColinGPT9.ClipsKitty",
+      "source": "https://github.com/ColinGPT9/clips-studio"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

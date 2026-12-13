@@ -1,0 +1,38 @@
+{
+  "url": "https://www.instagram.com/reel/Df9nGbWzwGP/",
+  "title": "SupoClip: lambe video se shorts kaato",
+  "summary": "SupoClip YouTube stream ya lambe video se captions wale vertical clips banata hai. Dusre ki stream ke clips post karne se pehle permission/campaign rules dekho; kamai wala daava verify nahi. Repo link ko Claude me 'install this' paste karne se pehle README khud padho.",
+  "group": "Video Editing",
+  "resources": [
+    {
+      "name": "SupoClip",
+      "type": "tool",
+      "link": "https://github.com/FujiwaraChoki/supoclip",
+      "verified": true,
+      "pricing": "free",
+      "openSource": false,
+      "about": "Self-host sirf individual/noncommercial use ke liye free (apna noncommercial licence). Docker, AssemblyAI key aur ek LLM key (ya local Ollama) chahiye: git clone, .env bharo, docker-compose up -d.",
+      "source": "https://github.com/FujiwaraChoki/supoclip",
+      "can": "Lambi video se best hisse chun kar shorts banata hai (noncommercial)",
+      "tags": "shorts clip long video highlight",
+      "category": "Shorts banana",
+      "where": "Laptop (command line)"
+    },
+    {
+      "name": "NeonClipping",
+      "type": "tool",
+      "link": "https://github.com/iamajmeena/neonclipping",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Bina Docker wala clipper (AGPL-3.0), Windows par ek .bat setup. Ye reel me nahi tha, dusri saved reel me hai.",
+      "source": "https://github.com/iamajmeena/neonclipping",
+      "can": "Lambi video se shorts, Windows par bina Docker",
+      "tags": "shorts clip long video windows",
+      "category": "Shorts banana",
+      "where": "Laptop (command line)"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

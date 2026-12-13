@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/Df9FVNDyT2I/",
+  "title": "Buffer MCP: Claude se reels auto-schedule karo",
+  "summary": "Buffer me Instagram aur YouTube connect karo, Buffer MCP Claude me jodo, phir Claude se posts schedule karwao. Reach wala daava creator ki raay hai, verify nahi. Aakhir me 1:1 call ka promo hai.",
+  "group": "Automation",
+  "resources": [
+    {
+      "name": "Buffer MCP",
+      "type": "tool",
+      "link": "https://buffer.com/integrations/claude-code",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": false,
+      "about": "claude mcp add --transport http buffer https://mcp.buffer.com/mcp, phir /mcp se login. Free plan: 3 channels, har channel par 10 scheduled posts.",
+      "source": "https://buffer.com/pricing",
+      "can": "Claude se reels/posts schedule aur publish karta hai",
+      "tags": "schedule post publish reel social",
+      "category": "Social media aur marketing",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

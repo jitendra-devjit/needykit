@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/Dg05hY1ySXB/",
+  "title": "Instagram reels plan aur schedule (Metricool MCP)",
+  "summary": "ChatGPT me Metricool ko custom connector ki tarah jod kar Instagram analytics padhne aur hafte bhar ki reels plan/schedule karne ka demo. Reel ka daava hai ki hooks se music tak sab AI banata hai; yeh verify nahi hua. Metricool ki site ke mutabik MCP free plan par bhi chalta hai (limits: 20 scheduled posts, 30 din tak ka data).",
+  "group": "Automation",
+  "resources": [
+    {
+      "name": "Metricool MCP",
+      "type": "tool",
+      "link": "https://metricool.com/mcp/",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": false,
+      "about": "Instagram analytics aur post scheduling. MCP free plan par bhi chalta hai: 20 scheduled posts, 30 din ka data, 1 brand.",
+      "source": "https://help.metricool.com/en/article/mcp-limits-and-plan-requirements-h72jg/",
+      "can": "Instagram ke analytics dikhata hai aur posts/reels schedule karta hai",
+      "tags": "instagram analytics schedule post reel publish",
+      "category": "Social media aur marketing",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "medium",
+  "addedAt": "2026-12-12"
+}

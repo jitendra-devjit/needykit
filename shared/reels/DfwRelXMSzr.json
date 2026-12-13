@@ -1,0 +1,66 @@
+{
+  "url": "https://www.instagram.com/p/DfwRelXMSzr/",
+  "title": "14 paid AI tools ke free alternatives",
+  "summary": "Image post: 14 paid AI tools ke free alternatives ki list (jaise Claude Code ki jagah Open Code, Cursor ki jagah Cline, Zapier ki jagah n8n). 'Free' ka daava creator ka hai; har tool ki limits check nahi ki gayi. Open Code, Open Design aur n8n self-hosted ke free/open hone ki jaankari unki sites/docs se mili; Cline open source hai par model ki key aapki lagti hai.",
+  "group": "AI Tool Lists",
+  "resources": [
+    {
+      "name": "OpenCode",
+      "type": "tool",
+      "link": "https://opencode.ai",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Terminal me chalne wala coding agent (MIT). Lagane ke liye: npm i -g @opencode/cli@latest. Model ki API key ka kharcha alag ho sakta hai.",
+      "source": "https://github.com/anomalyco/opencode",
+      "can": "Terminal me AI coding agent: code likhta, badalta aur chalata hai, model aap chunte ho",
+      "tags": "coding agent terminal cli code",
+      "category": "Coding agents aur automation",
+      "where": "Laptop (command line)"
+    },
+    {
+      "name": "Open Design (nexu-io)",
+      "type": "repo",
+      "link": "https://github.com/nexu-io/open-design",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "AI design workspace (Apache-2.0), prototypes, websites, slides. Local chalta hai: git clone https://github.com/nexu-io/open-design.git. AI model aapko lagana padta hai.",
+      "source": "https://github.com/nexu-io/open-design",
+      "can": "AI se prototype, website aur slides design karta hai, laptop par",
+      "tags": "design ui prototype website slides",
+      "category": "Images aur design",
+      "where": "Laptop (command line)"
+    },
+    {
+      "name": "Cline",
+      "type": "tool",
+      "link": "https://cline.bot",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "VS Code / CLI coding agent (Apache-2.0): npm i -g cline. Model ki API key ka kharcha aapka.",
+      "source": "https://github.com/cline/cline",
+      "can": "VS Code ke andar AI coding agent: files banata, edit karta, command chalata hai",
+      "tags": "coding agent vscode code",
+      "category": "Coding agents aur automation",
+      "where": "Claude Code / AI agent ke andar"
+    },
+    {
+      "name": "n8n Community Edition docs",
+      "type": "tool",
+      "link": "https://docs.n8n.io/hosting/community-edition-features/",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": false,
+      "about": "Workflow automation. Khud host karo to free (fair-code license, poora open source nahi); cloud paid. Docker image: docker.n8n.io/n8nio/n8n, port 5678.",
+      "source": "https://github.com/n8n-io/n8n",
+      "can": "Apps ko jodkar automation workflow banata hai (ek event par doosra kaam)",
+      "tags": "automation workflow integration no-code",
+      "category": "Coding agents aur automation",
+      "where": "Laptop (command line)"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-12"
+}

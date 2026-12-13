@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgPfZDdTA-0/",
+  "title": "VoiceStudio: ElevenLabs ka free local alternative",
+  "summary": "Reel me VoiceStudio GitHub repo dikhaya: apne computer par voice cloning, dubbing aur transcription, ElevenLabs ke bina. Caption kehta hai Claude se connect karke chalta hai (ye claim verify nahi kiya). Kisi ki awaaz uski ijazat ke bina clone mat karna.",
+  "group": "GitHub Repos",
+  "resources": [
+    {
+      "name": "VoiceStudio (debpalash)",
+      "type": "tool",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Desktop app free (AGPL-3.0), account nahi; Windows 10/11 x64 installer repo README se, lagbhag 8 GB RAM se shuru. Pro/Lifetime alag paid builds ($99/saal ya $199 launch price). Default OmniVoice model weights non-commercial hain.",
+      "source": "https://voicestudio.sh",
+      "can": "AI awaaz banane wala desktop app, ElevenLabs ka local vikalp",
+      "tags": "voice generate tts voiceover",
+      "category": "Awaaz aur sound",
+      "where": "Laptop app"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

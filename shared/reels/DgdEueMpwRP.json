@@ -1,0 +1,38 @@
+{
+  "url": "https://www.instagram.com/reel/DgdEueMpwRP/",
+  "title": "NVIDIA ka free model OpenCode me chalao",
+  "summary": "NVIDIA ke Nemotron model ko free API key ke saath OpenCode (terminal coding agent) me chalane ka tareeka. Video me dikhi key sirf testing ke liye aur 16 ghante valid likhi thi. 'Claude Code aur Codex ko khatam kar diya' wala daava creator ka hai, verify nahi hua. Exact model version unknown hai.",
+  "group": "Dev Tools",
+  "resources": [
+    {
+      "name": "OpenCode",
+      "type": "tool",
+      "link": "https://opencode.ai",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Terminal me chalne wala coding agent (MIT). Lagane ke liye: npm i -g @opencode/cli@latest. Model ki API key ka kharcha alag ho sakta hai.",
+      "source": "https://github.com/anomalyco/opencode",
+      "can": "Terminal me AI coding agent: code likhta, badalta aur chalata hai, model aap chunte ho",
+      "tags": "coding agent terminal cli code",
+      "category": "Coding agents aur automation",
+      "where": "Laptop (command line)"
+    },
+    {
+      "name": "NVIDIA Build (free inference endpoints)",
+      "type": "website",
+      "link": "https://build.nvidia.com",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": false,
+      "about": "Developer account se free API key. Model ke hisaab se rate limit (forum ke mutabik lagbhag 40 request/minute). Sirf development/testing ke liye.",
+      "source": "https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317",
+      "can": "AI models ki free API key deta hai, testing ke liye",
+      "tags": "free api key model inference llm",
+      "category": "AI models aur free API",
+      "where": "Website"
+    }
+  ],
+  "confidence": "medium",
+  "addedAt": "2026-12-12"
+}

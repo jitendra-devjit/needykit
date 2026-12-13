@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+dist/
+.DS_Store
+
+# Reel Vault: private data
+library/
+.venv/
+data/
+config.json
+CLAUDE.local.md
+__pycache__/

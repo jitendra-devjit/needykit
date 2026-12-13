@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgQfFjvTuV_/",
+  "title": "Free AI tiers jodkar Claude Code chalao",
+  "summary": "FreeLLMAPI naam ka open-source local gateway: alag-alag providers ke free tier apni API keys se jodkar ek endpoint banata hai, aur usse Claude Code chalane ka PowerShell setup dikhaya. 10.1B tokens/month sab free tiers ka jod hai, guarantee nahi. Repo ke mutabik yeh personal experimentation ke liye hai, frontier models nahi milte, aur Claude model names ke peeche aksar koi free model jawab deta hai. Naya (reel DgFQjuHMjDm, theopenstack): Claude desktop app ko bhi Gateway settings me local base URL (http://127.0.0.1:31415) aur unified key dekar is pool par chalaya gaya; creator ne sirf 5 free keys se dashboard, website aur file sorting test ki.",
+  "group": "Dev Tools",
+  "resources": [
+    {
+      "name": "FreeLLMAPI (tashfeenahmed)",
+      "type": "repo",
+      "link": "https://github.com/tashfeenahmed/freellmapi",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Kai providers ke free tier ek endpoint ke peeche (MIT). Apni API keys lagti hain. Repo ke mutabik sirf personal experiment ke liye. Claude Code ke liye: npx freellmapi setup-claude --url http://localhost:3001 --api-key <unified-key> (desktop app ka port reel me 31415 dikha).",
+      "source": "https://github.com/tashfeenahmed/freellmapi",
+      "can": "Kai free AI APIs ko ek jagah jodta hai, taaki free me model chale",
+      "tags": "free llm api model proxy",
+      "category": "AI models aur free API",
+      "where": "Laptop (command line)"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-12"
+}

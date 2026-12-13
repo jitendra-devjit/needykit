@@ -1,0 +1,662 @@
+{
+ "3b1b/manim": {
+  "archived": false,
+  "stars": 97674,
+  "updated": "2026-09-09"
+ },
+ "addyosmani/agent-skills": {
+  "archived": false,
+  "stars": 124438,
+  "updated": "2026-12-03"
+ },
+ "adefossez/demucs": {
+  "archived": false,
+  "stars": 3691,
+  "updated": "2026-10-26"
+ },
+ "affaan-m/ecc": {
+  "archived": false,
+  "stars": 322034,
+  "updated": "2026-12-10"
+ },
+ "agricidaniel/claude-shorts": {
+  "archived": false,
+  "stars": 812,
+  "updated": "2026-07-11"
+ },
+ "ahujasid/mcp-for-blender": {
+  "archived": false,
+  "stars": 38666,
+  "updated": "2026-12-08"
+ },
+ "alchaincyf/huashu-art-motion": {
+  "archived": false,
+  "stars": 8644,
+  "updated": "2026-12-11"
+ },
+ "alchemist0823/three.quarks": {
+  "archived": false,
+  "stars": 1466,
+  "updated": "2026-11-18"
+ },
+ "alexgreensh/anidoodle": {
+  "archived": false,
+  "stars": 3107,
+  "updated": "2026-12-07"
+ },
+ "anthropics/claude-plugins-official": {
+  "archived": false,
+  "stars": 49749,
+  "updated": "2026-12-13"
+ },
+ "anthropics/knowledge-work-plugins": {
+  "archived": false,
+  "stars": 37994,
+  "updated": "2026-12-11"
+ },
+ "anthropics/skills": {
+  "archived": false,
+  "stars": 207555,
+  "updated": "2026-12-04"
+ },
+ "antigem/antigem": {
+  "archived": false,
+  "stars": 810,
+  "updated": "2026-12-13"
+ },
+ "apify/apify-mcp-server": {
+  "archived": false,
+  "stars": 20560,
+  "updated": "2026-12-13"
+ },
+ "ayghri/i-have-adhd": {
+  "archived": false,
+  "stars": 66258,
+  "updated": "2026-12-10"
+ },
+ "baidu/unlimited-svg": {
+  "archived": false,
+  "stars": 5022,
+  "updated": "2026-12-12"
+ },
+ "barty-bart/motion-graphics": {
+  "archived": false,
+  "stars": 1799,
+  "updated": "2026-10-13"
+ },
+ "blader/humanizer": {
+  "archived": false,
+  "stars": 80057,
+  "updated": "2026-12-13"
+ },
+ "bmad-code-org/bmad-method": {
+  "archived": false,
+  "stars": 56611,
+  "updated": "2026-12-13"
+ },
+ "bradautomates/claude-video": {
+  "archived": false,
+  "stars": 23473,
+  "updated": "2026-09-25"
+ },
+ "browser-use/video-use": {
+  "archived": false,
+  "stars": 32292,
+  "updated": "2026-10-08"
+ },
+ "career-ops-hq/career-ops": {
+  "archived": false,
+  "stars": 88169,
+  "updated": "2026-12-13"
+ },
+ "cathrynlavery/diagram-design": {
+  "archived": false,
+  "stars": 81792,
+  "updated": "2026-12-13"
+ },
+ "ccusage/ccusage": {
+  "archived": false,
+  "stars": 19861,
+  "updated": "2026-12-13"
+ },
+ "cloudai-x/threejs-skills": {
+  "archived": false,
+  "stars": 5181,
+  "updated": "2026-10-19"
+ },
+ "cocopon/tweakpane": {
+  "archived": false,
+  "stars": 4870,
+  "updated": "2026-03-15"
+ },
+ "colingpt9/clips-studio": {
+  "archived": false,
+  "stars": 866,
+  "updated": "2026-12-11"
+ },
+ "coreyhaines31/marketingskills": {
+  "archived": false,
+  "stars": 66019,
+  "updated": "2026-12-11"
+ },
+ "danielgatis/rembg": {
+  "archived": false,
+  "stars": 26137,
+  "updated": "2026-12-11"
+ },
+ "debpalash/voicestudio": {
+  "archived": false,
+  "stars": 126602,
+  "updated": "2026-12-12"
+ },
+ "denislupookov/altersend": {
+  "archived": false,
+  "stars": 2763,
+  "updated": "2026-12-04"
+ },
+ "dietrichgebert/ponytail": {
+  "archived": false,
+  "stars": 210995,
+  "updated": "2026-12-13"
+ },
+ "drona23/claude-token-efficient": {
+  "archived": false,
+  "stars": 6291,
+  "updated": "2026-06-16"
+ },
+ "egonex-ai/understand-anything": {
+  "archived": false,
+  "stars": 96295,
+  "updated": "2026-12-12"
+ },
+ "el4cteo/blender-skills": {
+  "archived": false,
+  "stars": 5812,
+  "updated": "2026-12-11"
+ },
+ "ethanplusai/sellbird": {
+  "archived": false,
+  "stars": 10871,
+  "updated": "2026-12-12"
+ },
+ "facebook/astryx": {
+  "archived": false,
+  "stars": 36118,
+  "updated": "2026-12-13"
+ },
+ "ffmpeg/ffmpeg": {
+  "archived": false,
+  "stars": 69346,
+  "updated": "2026-12-12"
+ },
+ "freekheijting/three.js-claude-skill-package": {
+  "archived": false,
+  "stars": 51,
+  "updated": "2026-07-08"
+ },
+ "fujiwarachoki/supoclip": {
+  "archived": false,
+  "stars": 4517,
+  "updated": "2026-12-13"
+ },
+ "garrytan/gstack": {
+  "archived": false,
+  "stars": 143818,
+  "updated": "2026-12-13"
+ },
+ "github/github-mcp-server": {
+  "archived": false,
+  "stars": 35239,
+  "updated": "2026-12-11"
+ },
+ "google/artemis": {
+  "archived": false,
+  "stars": 19010,
+  "updated": "2026-10-01"
+ },
+ "graphify-labs/graphify": {
+  "archived": false,
+  "stars": 160370,
+  "updated": "2026-12-12"
+ },
+ "headroomlabs-ai/headroom": {
+  "archived": false,
+  "stars": 81994,
+  "updated": "2026-12-13"
+ },
+ "heydamir/unslop": {
+  "archived": false,
+  "stars": 29627,
+  "updated": "2026-12-11"
+ },
+ "heygen-com/hyperframes": {
+  "archived": false,
+  "stars": 100700,
+  "updated": "2026-12-13"
+ },
+ "hostinger/mcp": {
+  "archived": false,
+  "stars": 182,
+  "updated": "2026-12-11"
+ },
+ "hugohe3/ppt-master": {
+  "archived": false,
+  "stars": 84252,
+  "updated": "2026-12-13"
+ },
+ "hypit-ai/hypit": {
+  "archived": false,
+  "stars": 33179,
+  "updated": "2026-12-13"
+ },
+ "iamajmeena/neonclipping": {
+  "archived": false,
+  "stars": 3561,
+  "updated": "2026-12-06"
+ },
+ "iart-ai/motion-skills": {
+  "archived": false,
+  "stars": 3009,
+  "updated": "2026-12-09"
+ },
+ "immich-app/immich": {
+  "archived": false,
+  "stars": 121309,
+  "updated": "2026-12-13"
+ },
+ "jellyfin/jellyfin": {
+  "archived": false,
+  "stars": 60451,
+  "updated": "2026-12-11"
+ },
+ "juliusbrussee/caveman": {
+  "archived": false,
+  "stars": 126454,
+  "updated": "2026-12-08"
+ },
+ "kairothq/claude-photo-sorter": {
+  "archived": false,
+  "stars": 612,
+  "updated": "2026-11-14"
+ },
+ "kajisho5/ffmpeg-skill": {
+  "archived": false,
+  "stars": 16297,
+  "updated": "2026-12-12"
+ },
+ "kde/kdenlive": {
+  "archived": false,
+  "stars": 6297,
+  "updated": "2026-12-13"
+ },
+ "kurbaitaev/ghost-editor": {
+  "archived": false,
+  "stars": 1324,
+  "updated": "2026-12-12"
+ },
+ "lemomo-ai/lemo-opuscar": {
+  "archived": false,
+  "stars": 29064,
+  "updated": "2026-11-26"
+ },
+ "leonxlnx/cinetic": {
+  "archived": false,
+  "stars": 1832,
+  "updated": "2026-12-13"
+ },
+ "leonxlnx/earshot": {
+  "archived": false,
+  "stars": 7012,
+  "updated": "2026-11-22"
+ },
+ "leonxlnx/taste-skill": {
+  "archived": false,
+  "stars": 128797,
+  "updated": "2026-12-13"
+ },
+ "librosa/librosa": {
+  "archived": false,
+  "stars": 10030,
+  "updated": "2026-12-12"
+ },
+ "lottiefiles/motion-design-skill": {
+  "archived": false,
+  "stars": 4479,
+  "updated": "2026-11-23"
+ },
+ "lpengyang/motionclone": {
+  "archived": false,
+  "stars": 737,
+  "updated": "2025-06-17"
+ },
+ "lucasmarkes/hairline": {
+  "archived": false,
+  "stars": 4859,
+  "updated": "2026-11-13"
+ },
+ "m-bain/whisperx": {
+  "archived": false,
+  "stars": 26746,
+  "updated": "2026-11-21"
+ },
+ "manimcommunity/manim": {
+  "archived": false,
+  "stars": 43982,
+  "updated": "2026-12-07"
+ },
+ "mattpocock/skills": {
+  "archived": false,
+  "stars": 345901,
+  "updated": "2026-12-12"
+ },
+ "mattypark/motion-graphics-skill": {
+  "archived": false,
+  "stars": 270,
+  "updated": "2026-10-08"
+ },
+ "microsoft/freehand": {
+  "archived": false,
+  "stars": 11089,
+  "updated": "2026-12-13"
+ },
+ "microsoft/playwright-mcp": {
+  "archived": false,
+  "stars": 40969,
+  "updated": "2026-12-11"
+ },
+ "mifi/editly": {
+  "archived": false,
+  "stars": 5677,
+  "updated": "2025-05-12"
+ },
+ "mifi/lossless-cut": {
+  "archived": false,
+  "stars": 47012,
+  "updated": "2026-12-09"
+ },
+ "mltframework/shotcut": {
+  "archived": false,
+  "stars": 15933,
+  "updated": "2026-12-12"
+ },
+ "moh4696/cinematic-skill": {
+  "archived": false,
+  "stars": 1841,
+  "updated": "2026-11-09"
+ },
+ "morluto/rea": {
+  "archived": false,
+  "stars": 497776,
+  "updated": "2026-12-13"
+ },
+ "multica-ai/andrej-karpathy-skills": {
+  "archived": false,
+  "stars": 240747,
+  "updated": "2026-04-20"
+ },
+ "mutonby/openshorts": {
+  "archived": false,
+  "stars": 10512,
+  "updated": "2026-12-10"
+ },
+ "mvanhorn/last30days-skill": {
+  "archived": false,
+  "stars": 83962,
+  "updated": "2026-12-13"
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "archived": false,
+  "stars": 163091,
+  "updated": "2026-12-12"
+ },
+ "nexu-io/open-design": {
+  "archived": false,
+  "stars": 112091,
+  "updated": "2026-12-13"
+ },
+ "niazmorshed2007/reanimate": {
+  "archived": false,
+  "stars": 3819,
+  "updated": "2026-10-31"
+ },
+ "nutlope/hallmark": {
+  "archived": false,
+  "stars": 69851,
+  "updated": "2026-11-11"
+ },
+ "obra/superpowers": {
+  "archived": false,
+  "stars": 337000,
+  "updated": "2026-12-12"
+ },
+ "obsproject/obs-studio": {
+  "archived": false,
+  "stars": 80872,
+  "updated": "2026-12-13"
+ },
+ "ohf-voice/piper1-gpl": {
+  "archived": false,
+  "stars": 6617,
+  "updated": "2026-12-12"
+ },
+ "open-gsd/gsd-core": {
+  "archived": false,
+  "stars": 12233,
+  "updated": "2026-12-13"
+ },
+ "open-jarvis/openjarvis": {
+  "archived": false,
+  "stars": 21586,
+  "updated": "2026-12-13"
+ },
+ "openai/whisper": {
+  "archived": false,
+  "stars": 114623,
+  "updated": "2026-08-31"
+ },
+ "openbmb/chatdev": {
+  "archived": false,
+  "stars": 34962,
+  "updated": "2026-11-06"
+ },
+ "opencut-app/opencut": {
+  "archived": false,
+  "stars": 100372,
+  "updated": "2026-09-24"
+ },
+ "openmontageinc/openmontage": {
+  "archived": false,
+  "stars": 87276,
+  "updated": "2026-12-11"
+ },
+ "opensetlabs/openset-llm": {
+  "archived": false,
+  "stars": 2973,
+  "updated": "2026-12-09"
+ },
+ "panniantong/agent-reach": {
+  "archived": false,
+  "stars": 119940,
+  "updated": "2026-12-12"
+ },
+ "patch-gg/pixelfx": {
+  "archived": false,
+  "stars": 12509,
+  "updated": "2026-11-13"
+ },
+ "pbakaus/impeccable": {
+  "archived": false,
+  "stars": 125899,
+  "updated": "2026-12-13"
+ },
+ "pmndrs/react-postprocessing": {
+  "archived": false,
+  "stars": 1962,
+  "updated": "2026-10-21"
+ },
+ "pmndrs/react-three-rapier": {
+  "archived": false,
+  "stars": 2253,
+  "updated": "2026-10-12"
+ },
+ "raphire/win11debloat": {
+  "archived": false,
+  "stars": 65414,
+  "updated": "2026-12-12"
+ },
+ "razorpay/razorpay-mcp-server": {
+  "archived": false,
+  "stars": 233,
+  "updated": "2026-12-09"
+ },
+ "remotion-dev/remotion": {
+  "archived": false,
+  "stars": 79200,
+  "updated": "2026-12-12"
+ },
+ "remotion-dev/skills": {
+  "archived": false,
+  "stars": 9223,
+  "updated": "2026-12-07"
+ },
+ "resemble-ai/resemble-enhance": {
+  "archived": false,
+  "stars": 2524,
+  "updated": "2024-12-03"
+ },
+ "ripienaar/free-for-dev": {
+  "archived": false,
+  "stars": 145434,
+  "updated": "2026-12-13"
+ },
+ "routinemiku/apkstart": {
+  "archived": false,
+  "stars": 12231,
+  "updated": "2026-12-01"
+ },
+ "rtk-ai/rtk": {
+  "archived": false,
+  "stars": 89732,
+  "updated": "2026-12-10"
+ },
+ "spotx-official/spotx": {
+  "archived": false,
+  "stars": 23827,
+  "updated": "2026-12-11"
+ },
+ "stirling-tools/stirling-pdf": {
+  "archived": false,
+  "stars": 98720,
+  "updated": "2026-12-12"
+ },
+ "storytold/effectcraft": {
+  "archived": false,
+  "stars": 9813,
+  "updated": "2026-12-13"
+ },
+ "supabase/mcp": {
+  "archived": false,
+  "stars": 3055,
+  "updated": "2026-12-11"
+ },
+ "systran/faster-whisper": {
+  "archived": false,
+  "stars": 27470,
+  "updated": "2026-11-25"
+ },
+ "tarpetos/mimvox": {
+  "archived": false,
+  "stars": 2181,
+  "updated": "2026-12-13"
+ },
+ "tashfeenahmed/freellmapi": {
+  "archived": false,
+  "stars": 65043,
+  "updated": "2026-12-11"
+ },
+ "tejashmakwana/motionmaxxing": {
+  "archived": false,
+  "stars": 2177,
+  "updated": "2026-10-06"
+ },
+ "thedotmack/claude-mem": {
+  "archived": false,
+  "stars": 122738,
+  "updated": "2026-12-13"
+ },
+ "tt-a1i/archify": {
+  "archived": false,
+  "stars": 109191,
+  "updated": "2026-12-13"
+ },
+ "upstash/context7": {
+  "archived": false,
+  "stars": 66333,
+  "updated": "2026-12-12"
+ },
+ "usestrix/strix": {
+  "archived": false,
+  "stars": 80198,
+  "updated": "2026-12-13"
+ },
+ "vincentwei1021/mg-styles-15": {
+  "archived": false,
+  "stars": 4832,
+  "updated": "2026-12-09"
+ },
+ "vincentwei1021/video-shotcraft": {
+  "archived": false,
+  "stars": 26761,
+  "updated": "2026-12-13"
+ },
+ "wordpress/openverse": {
+  "archived": false,
+  "stars": 1120,
+  "updated": "2026-12-12"
+ },
+ "wquguru/cicada": {
+  "archived": false,
+  "stars": 4545,
+  "updated": "2026-12-12"
+ },
+ "wrong-nebula/sculta": {
+  "archived": false,
+  "stars": 21250,
+  "updated": "2026-12-13"
+ },
+ "wyattblue/auto-editor": {
+  "archived": false,
+  "stars": 6413,
+  "updated": "2026-12-13"
+ },
+ "xinntao/real-esrgan": {
+  "archived": false,
+  "stars": 38113,
+  "updated": "2024-08-06"
+ },
+ "ychoi-kr/claude-ffmpeg-skill": {
+  "archived": false,
+  "stars": 95,
+  "updated": "2025-10-19"
+ },
+ "yt-dlp/yt-dlp": {
+  "archived": false,
+  "stars": 215076,
+  "updated": "2026-12-13"
+ },
+ "yuliskov/smarttube": {
+  "archived": false,
+  "stars": 37164,
+  "updated": "2026-12-12"
+ },
+ "zhuyansen/awesome-claude-video-skills": {
+  "archived": false,
+  "stars": 3792,
+  "updated": "2026-12-12"
+ },
+ "zulko/moviepy": {
+  "archived": false,
+  "stars": 15307,
+  "updated": "2026-08-26"
+ }
+}

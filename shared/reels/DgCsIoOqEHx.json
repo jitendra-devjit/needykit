@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgCsIoOqEHx/",
+  "title": "Android phone par Claude Code (AntiGem)",
+  "summary": "Android phone par Claude Code chalane ka tareeka AntiGem app se: GitHub release se APK, permissions, Linux environment (~350 MB) install, phir agent choose karo. Claude Code ke liye Claude subscription ya API account chahiye; OpenCode me free models ka option dikha. Yeh third-party APK hai, install aur file permission dene se pehle soch lena.",
+  "group": "Dev Tools",
+  "resources": [
+    {
+      "name": "AntiGem",
+      "type": "repo",
+      "link": "https://github.com/antigem/antigem",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Android par coding agents chalane wala IDE (GPL-3.0). GitHub release se APK. Claude Code ke liye Claude account alag chahiye. Third-party APK, soch kar install karo.",
+      "source": "https://github.com/antigem/antigem",
+      "can": "Android phone par coding agent chalata hai",
+      "tags": "android phone mobile coding agent",
+      "category": "Coding agents aur automation",
+      "where": "Android phone"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgzxgiZOzQp/",
+  "title": "YouTube channel ko Claude se chalao (Uplika)",
+  "summary": "Claude ko Uplika connector se YouTube channel se jodne ka demo. Caption ke mutabik Claude videos/views analyze karega, trending Shorts dhoondhega, title/hook/description likhega aur approval ke baad hafte bhar ke uploads schedule karega. Full mega prompt comment \"youtube\" karne par milta hai. Uplika ki site par Free plan (20 posts/month) dikha; analytics wale daave site se confirm nahi hue.",
+  "group": "Claude Skills/MCP",
+  "resources": [
+    {
+      "name": "Uplika",
+      "type": "tool",
+      "link": "https://uplika.com",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": false,
+      "about": "Social media (YouTube) ko Claude se jodne wala hosted MCP. Free plan hai; paid lagbhag $10/month bataya gaya. Claude me custom connector: https://api.uplika.com/mcp (reel me dikha). Beta/price ke baare me sources alag-alag hain.",
+      "source": "https://alternativeto.net/software/uplika/about/",
+      "can": "Claude se YouTube/social account jodta hai, taaki chat se hi channel ka kaam ho",
+      "tags": "youtube channel social media mcp manage",
+      "category": "Social media aur marketing",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-12"
+}

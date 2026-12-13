@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgcoV7UylIF/",
+  "title": "Sellbird (pehle Harvey): cold email sales agent",
+  "summary": "Open-source agent jo businesses dhoondhta hai, personal cold email likhta hai aur replies sambhalta hai. Claude ya ChatGPT subscription par chalta hai. Reel me Instantly se bhejne ki baat hai, README me Instantly ka zikr nahi mila.",
+  "group": "AI Agents",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Sellbird",
+      "can": "lead dhoondhkar cold email likhta aur bhejta hai, par mailbox aur Claude/ChatGPT plan alag chahiye",
+      "tags": "cold email, outreach, sales agent, leads, sdr, marketing, automation, harvey",
+      "category": "Social media aur marketing",
+      "where": "Laptop (command line)",
+      "use": "Apni freelance web service ke liye local businesses ko approval ke saath email bhejna",
+      "type": "repo",
+      "link": "https://github.com/ethanplusai/sellbird",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "AGPL-3.0; Python 3.11+, Claude Pro/Max ya ChatGPT plan aur Gmail/SMTP mailbox chahiye. Repo clone karke Claude Code se setup karwao.",
+      "source": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/README.md"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

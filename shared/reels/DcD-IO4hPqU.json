@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DcD-IO4hPqU/",
+  "title": "Strix: apni app ki security AI se test karo",
+  "summary": "Strix naam ka open-source AI pentest tool dikhaya jo apni app me security holes dhoondhta hai aur report deta hai. Sirf apni ya likhit permission wali app par chalao; dusre ki site scan karna gair-kanooni ho sakta hai.",
+  "group": "Dev Tools",
+  "resources": [
+    {
+      "name": "Strix",
+      "type": "tool",
+      "link": "https://github.com/usestrix/strix",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "AI pentest agent (Apache-2.0). curl -sSL https://strix.ai/install | bash; Docker chalu aur apni LLM API key (paid ho sakti hai) chahiye. Strix Cloud alag hosted option hai.",
+      "source": "https://github.com/usestrix/strix",
+      "can": "Aapki apni app ki security AI se test karta hai",
+      "tags": "security test pentest vulnerability",
+      "category": "Files, security aur job",
+      "where": "Laptop (command line)"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

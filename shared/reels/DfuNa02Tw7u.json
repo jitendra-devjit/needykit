@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DfuNa02Tw7u/",
+  "title": "Claude se camera roll ki photos folders me sort karo",
+  "summary": "Tool hazaron photos aur videos ko folders me baant deta hai aur duplicates alag karta hai, localhost dashboard par. Reel me 1,357 files sort hoti dikhti hain. Repo ka naam reel me nahi tha, creator ke naam se GitHub par mila.",
+  "group": "Automation",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "claude-photo-sorter",
+      "can": "photos/videos sort aur duplicates pakadta hai; mainly macOS ke liye, Claude plan chahiye",
+      "tags": "photo sorter, organize photos, duplicates, camera roll, gallery, cleanup, dashboard",
+      "category": "Images aur design",
+      "where": "Claude Code / AI agent ke andar",
+      "use": "Phone ka gallery backup folders me sort karna, pehle 200 photos par try karke",
+      "type": "repo",
+      "link": "https://github.com/kairothq/claude-photo-sorter",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT; Python 3.9+, Claude plan, video preview ke liye ffmpeg. ./setup.sh phir ./start.sh; Windows par kuch suvidha kam.",
+      "source": "https://github.com/kairothq/claude-photo-sorter"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

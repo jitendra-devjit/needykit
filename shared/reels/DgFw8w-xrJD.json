@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/reel/DgFw8w-xrJD/",
+  "title": "Cicada: kisi bhi call par live translation",
+  "summary": "Call ka audio sunkar live subtitles, translation aur awaaz me interpretation deta hai, koi bot meeting me nahi aata. Windows par AI service key chahiye.",
+  "group": "Automation",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Cicada",
+      "can": "Call par live subtitles aur interpreting; Windows/Linux me AI key zaroori, translation galat ho sakta hai",
+      "tags": "live translation, subtitles, interpreter, meeting notes, zoom, speech to text",
+      "category": "Sunna aur dekhna",
+      "where": "Laptop app",
+      "use": "Videsh ke client se apni bhasha me baat karna",
+      "type": "repo",
+      "link": "https://github.com/wquguru/cicada",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "App free (Apache-2.0). Apple silicon Mac par basic bina key; Windows/Linux/Intel Mac par AI service key chahiye. GitHub Releases se download.",
+      "source": "https://github.com/wquguru/cicada"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgMNEWBx0iR/",
+  "title": "ARTEMIS: AI se Android phone chalwao aur app test karo",
+  "summary": "Google ka open-source ARTEMIS agent plain language instruction se Android phone par apps kholta, tap karta aur test karta hai, MCP se Claude Code, Codex ya Cursor se judta hai. 99% benchmark Google ka apna daava hai.",
+  "group": "AI Agents",
+  "resources": [
+    {
+      "name": "ARTEMIS (google/artemis)",
+      "type": "tool",
+      "link": "https://github.com/google/artemis",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Android automation agent (Apache-2.0). git clone karke Windows par .\\start.bat; Python 3.12+, USB debugging wala Android phone ya emulator, aur Gemini/OpenAI/Anthropic jaisi kisi ek LLM ki API key chahiye. Test phone par hi chalao.",
+      "source": "https://github.com/google/artemis",
+      "can": "AI se Android phone chalwata aur app test karwata hai",
+      "tags": "android phone control app test automation",
+      "category": "Coding agents aur automation",
+      "where": "Laptop (command line)"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

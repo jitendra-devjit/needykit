@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgBF5zkJ_ET/",
+  "title": "Hypit: AI agent se video format clone karo",
+  "summary": "Hypit repo se Claude Code ya Codex kisi video ka format dekh kar footage, captions, B-roll aur effects ke saath naya version aur variations banata hai. Software free hai, par AI video/image models ka kharcha alag lagta hai. Dusre ka content ya chehra bina ijazat copy mat karo.",
+  "group": "Video Editing",
+  "resources": [
+    {
+      "name": "Hypit",
+      "type": "tool",
+      "link": "https://github.com/hypit-ai/hypit",
+      "verified": true,
+      "pricing": "free",
+      "openSource": false,
+      "about": "npx skills add hypit-ai/hypit -g; Node 22.15+. Licence modified Apache-2.0 (SaaS/resale par commercial licence), isliye pure open source nahi. Model services paid ho sakti hain.",
+      "source": "https://github.com/hypit-ai/hypit/blob/main/LICENSE",
+      "can": "Kisi video ka format dekh kar waisi nayi video banane me madad",
+      "tags": "video format clone copy style reel",
+      "category": "Motion graphics aur animation",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-13"
+}

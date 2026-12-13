@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/Dg1mpueT8qM/",
+  "title": "Claude Code limit bachane ke 5 commands",
+  "summary": "Claude Code ki 5-hour limit bachane ke 5 commands: /clear (naye task par fresh session), /compact (lambi chat ka summary), /rewind (galat change chat se hatao), /advisor (coding Sonnet, mushkil faisle par Opus), /usage (tokens kahan ja rahe, F se fix). /advisor official docs me experimental feature hai aur advisor ke tokens alag se lagte hain.",
+  "group": "Shortcuts",
+  "resources": [
+    {
+      "name": "Claude Code advisor docs",
+      "type": "website",
+      "link": "https://code.claude.com/docs/en/advisor",
+      "verified": true,
+      "pricing": "paid",
+      "openSource": false,
+      "about": "/advisor command ke official docs. Claude Code ke liye Claude subscription ya API chahiye.",
+      "source": "https://code.claude.com/docs/en/advisor",
+      "can": "/advisor command samjhata hai: kaam ke beech ek doosre model se salah",
+      "tags": "claude code limit advisor command docs",
+      "category": "Claude ko mazboot banana",
+      "where": "Website"
+    }
+  ],
+  "confidence": "high",
+  "addedAt": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgpW7zxzkbK/",
+  "title": "Kisi bhi animation ko code me banao (reanimate)",
+  "summary": "'reanimate' naam ki free Claude skill ka demo: kisi website ya video ka animation do, skill use frame by frame study karke (timing, rotation) code me dobara banati hai, phir apne brand ke hisaab se badal sakte ho. Repo MIT hai; uske page ke mutabik Bun 1.1+ chahiye aur macOS/Linux par chalta hai, Windows untested hai. Video download timeout hua, isliye audio transcript unknown hai.",
+  "group": "Claude Skills/MCP",
+  "resources": [
+    {
+      "name": "reanimate (NiazMorshed2007)",
+      "type": "skill",
+      "link": "https://github.com/NiazMorshed2007/reanimate",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Animation ko frame by frame samajh kar code banane wali Claude Code skill (MIT): npx skills add NiazMorshed2007/reanimate -g. Claude Code khud paid hai.",
+      "source": "https://github.com/NiazMorshed2007/reanimate",
+      "can": "Kisi animation ko frame by frame dekh-samajh kar uska code banata hai",
+      "tags": "watch animation frames copy code motion see video",
+      "category": "Motion graphics aur animation",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "medium",
+  "addedAt": "2026-12-12"
+}

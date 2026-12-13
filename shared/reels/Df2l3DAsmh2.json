@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/Df2l3DAsmh2/",
+  "title": "3 Chinese open-source AI tools (ChatDev)",
+  "summary": "3 Chinese open-source tools wali reel. Pehla ChatDev: AI agents startup team ki tarah design se testing tak project banate hain. Doosra Cursor/GitHub Copilot ka free alternative (code generate aur ek language se doosri me convert, VS Code ke saath), iska naam unknown hai. Teesre ka naam bhi saaf nahi (video me DeepSeek model dikha). ChatDev repo ke mutabik ab version 2.0 zero-code multi-agent platform hai.",
+  "group": "GitHub Repos",
+  "resources": [
+    {
+      "name": "ChatDev (OpenBMB)",
+      "type": "repo",
+      "link": "https://github.com/OpenBMB/ChatDev",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Kai AI agents milkar software banate hain (Apache-2.0). LLM API key lagti hai, uska kharcha alag.",
+      "source": "https://github.com/OpenBMB/ChatDev",
+      "can": "Kai AI agents team bankar software banate hain",
+      "tags": "multi agent software build team",
+      "category": "Coding agents aur automation",
+      "where": "Laptop (command line)"
+    }
+  ],
+  "confidence": "medium",
+  "addedAt": "2026-12-12"
+}

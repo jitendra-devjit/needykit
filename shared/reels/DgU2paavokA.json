@@ -1,0 +1,40 @@
+{
+  "url": "https://www.instagram.com/reel/DgU2paavokA/",
+  "title": "Claude limit bachane ke 3 free GitHub repos",
+  "summary": "Token kharch dekhne ka ccusage, memory ke liye claude-mem aur chhote jawab wala CLAUDE.md. Dhyan rahe: token-efficient ka apna benchmark sirf 4-12% output bachat dikhata hai.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "ccusage",
+      "can": "local logs se token aur cost report deta hai; limit badhata nahi",
+      "tags": "token usage, cost, claude limit, codex, monitor, cli, stats",
+      "category": "Claude ko mazboot banana",
+      "where": "Laptop (command line)",
+      "use": "Dekhna ki kis session ne sabse zyada tokens khaye",
+      "type": "repo",
+      "link": "https://github.com/ccusage/ccusage",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT; Node ya Bun chahiye. Chalao: npx ccusage@latest",
+      "source": "https://github.com/ccusage/ccusage"
+    },
+    {
+      "name": "claude-token-efficient",
+      "can": "CLAUDE.md file jo Claude ke jawab chhote karti hai; chhote kaam me fayda nahi",
+      "tags": "save tokens, claude.md, short answers, prompt, limit, concise",
+      "category": "Claude ko mazboot banana",
+      "where": "Claude Code / AI agent ke andar",
+      "use": "Lambe coding sessions me faltu text kam karna",
+      "type": "repo",
+      "link": "https://github.com/drona23/claude-token-efficient",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT; root CLAUDE.md apne project me rakho. Apni CLAUDE.md ko overwrite mat karna, merge karo.",
+      "source": "https://github.com/drona23/claude-token-efficient"
+    }
+  ],
+  "addedAt": "2026-12-13"
+}

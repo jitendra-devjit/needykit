@@ -1,0 +1,24 @@
+{
+  "url": "https://www.instagram.com/reel/DgAbnrFh0mH/",
+  "title": "ChatGPT me Higgsfield MCP se video editing",
+  "summary": "ChatGPT me Higgsfield MCP jodkar studio jaisa video edit/generate karne ka promo (timeline par clips, captions, audio, export). Caption me Higgsfield ki paid plans wali sale aur naye users ke 3 din free ka zikr hai, yaani yeh poori tarah free nahi hai. 'Seconds me' wala daava verify nahi hua.",
+  "group": "Video Editing",
+  "resources": [
+    {
+      "name": "Higgsfield MCP",
+      "type": "tool",
+      "link": "https://higgsfield.ai/mcp",
+      "verified": true,
+      "pricing": "paid",
+      "openSource": false,
+      "about": "AI video generate/edit. MCP free plan par nahi chalta; Starter lagbhag $19/month (credits). Server URL: https://mcp.higgsfield.ai/mcp",
+      "source": "https://higgsfield.ai/blog/higgsfield-pricing-explained",
+      "can": "Chat se AI video generate aur edit karta hai (paid)",
+      "tags": "ai video generate edit",
+      "category": "Motion graphics aur animation",
+      "where": "Claude Code / AI agent ke andar"
+    }
+  ],
+  "confidence": "medium",
+  "addedAt": "2026-12-12"
+}
