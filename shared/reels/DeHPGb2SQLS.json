@@ -1,0 +1,25 @@
+{
+  "title": "public-apis: big list of free public APIs",
+  "summary": "Community-kept GitHub list of free APIs (weather, finance, news, NASA and more) to use as data in apps and agents.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "public-apis",
+      "can": "Directory of free APIs by category; each API has its own limits and some need keys",
+      "tags": "free api, public api list, data, weather, news, finance, nasa, project ideas, directory",
+      "category": "AI models and free APIs",
+      "where": "Website",
+      "use": "Find a free movie or weather API for a college project",
+      "type": "data",
+      "link": "https://github.com/public-apis/public-apis",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Just browse the README; no install. Check each listed API for its own limits and licence.",
+      "source": "https://github.com/public-apis/public-apis"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DeHPGb2SQLS/",
+  "addedAt": "2026-12-15"
+}

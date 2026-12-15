@@ -1,0 +1,25 @@
+{
+  "title": "API Anything: turn websites into APIs for agents",
+  "summary": "Open-source tool that learns a site's own network calls so AI agents can call it like an API instead of clicking in a browser.",
+  "group": "AI Agents",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "API Anything",
+      "can": "Turns websites into callable APIs for agents (122 sites, 373 read operations ready); calls run on your machine",
+      "tags": "agent, website to api, mcp server, browser automation, claude code, codex, cursor, scraping, network requests",
+      "category": "Coding agents and automation",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Let your agent search Hacker News without opening a browser",
+      "type": "repo",
+      "link": "https://github.com/goodnight000/api-anything",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Needs Node 22.13+. Try: npx -y api-anything setup. In Claude Code: /plugin marketplace add goodnight000/api-anything",
+      "source": "https://github.com/goodnight000/api-anything"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DfTwHU9h0-h/",
+  "addedAt": "2026-12-15"
+}

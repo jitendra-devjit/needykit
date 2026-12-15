@@ -1,0 +1,55 @@
+{
+  "title": "Claude Code plugins to save tokens and add memory",
+  "summary": "Five Claude Code add-ons were listed; claude-mem was already saved. Three more are added. Two of the five (a token-compressing proxy and a plugin I could not name) stay unidentified.",
+  "group": "Claude Skills/MCP",
+  "confidence": "low",
+  "resources": [
+    {
+      "name": "claude-code-setup",
+      "can": "Scans your project and recommends MCP servers, skills, hooks, subagents and slash commands; read-only",
+      "tags": "claude code, setup, recommend automations, hooks, mcp servers, skills, official plugin",
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Ask what hooks and MCP servers suit your repo",
+      "type": "skill",
+      "link": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
+      "verified": true,
+      "pricing": "unknown",
+      "openSource": false,
+      "about": "Official Anthropic plugin directory. Licence file exists but its type was not confirmed. Install steps not on the page; ask: recommend automations for this project.",
+      "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup"
+    },
+    {
+      "name": "OmniRoute",
+      "can": "Local AI gateway that routes Claude Code and other tools across many providers and falls back to free ones when a limit hits; you still bring provider keys",
+      "tags": "ai gateway, llm router, free tokens, fallback, rate limit, claude code, openai compatible, proxy",
+      "category": "AI models and free APIs",
+      "where": "Laptop (command line)",
+      "use": "Keep coding when your Claude limit runs out",
+      "type": "tool",
+      "link": "https://github.com/diegosouzapw/OmniRoute",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Runs locally as an OpenAI-compatible endpoint. Provider counts vary by source (about 237 to 380); the free tokens come from providers' own free tiers. Matched from a Hindi voiceover heard as Amni Route, so identification is medium confidence.",
+      "source": "https://github.com/diegosouzapw/OmniRoute"
+    },
+    {
+      "name": "task-observer",
+      "can": "Meta-skill that watches your corrections and repeated work and suggests new skills or skill updates; it only recommends, you decide",
+      "tags": "claude skill, task observer, improve skills, learn workflow, meta skill, automation",
+      "category": "Boosting Claude",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Turn a task you keep repeating into a reusable skill",
+      "type": "skill",
+      "link": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "CC BY 4.0 licence. Install: npx skills add https://github.com/rebelytics/one-skill-to-rule-them-all --skill task-observer. It stores observations locally; avoid on sensitive work. Matched from a Hindi voiceover (Task Observer), medium confidence.",
+      "source": "https://github.com/rebelytics/one-skill-to-rule-them-all"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DeQtE6eOFWG/",
+  "addedAt": "2026-12-15"
+}

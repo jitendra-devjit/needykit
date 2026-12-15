@@ -1,0 +1,55 @@
+{
+  "title": "3 GitHub repos: T3 Code, Craft Anything, Sherlock",
+  "summary": "Four trending repos are shown; Impeccable was already saved. T3 Code controls coding agents from desktop or phone, Craft Anything rebuilds a site or app with an agent, Sherlock finds usernames across social sites.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "T3 Code",
+      "can": "One interface for Claude Code, Codex and other coding agents running on your machine; you still need each agent signed in",
+      "tags": "coding agent, claude code, codex, agent control, remote, phone app, desktop app, ai coding, orchestration",
+      "category": "Coding agents and automation",
+      "where": "Laptop app",
+      "use": "Start a Claude Code task at your desk and continue it from your phone",
+      "type": "repo",
+      "link": "https://github.com/pingdotgg/t3code",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence for the code. Install: winget install T3Tools.T3Code (Windows), or run npx t3@latest. Needs an agent installed and logged in first.",
+      "source": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "name": "Craft Anything",
+      "can": "Inspects a website, app or game and has a coding agent build your own version; early alpha, needs Claude Code signed in",
+      "tags": "clone website, rebuild app, clean room, rust, coding agent, claude code, copy design, reverse engineer",
+      "category": "Coding agents and automation",
+      "where": "Laptop app",
+      "use": "Rebuild the look and behaviour of a site you like as your own project",
+      "type": "repo",
+      "link": "https://github.com/storytold/craft-anything",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT or Apache-2.0 licence. Prebuilt installers on GitHub Releases; building from source needs Rust 1.97+. Early alpha.",
+      "source": "https://github.com/storytold/craft-anything"
+    },
+    {
+      "name": "Sherlock",
+      "can": "Searches 400+ sites for accounts with a given username; only finds public profiles",
+      "tags": "osint, username search, social media accounts, find profiles, reconnaissance, cli, python",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Check where a username is already taken before picking a brand name",
+      "type": "repo",
+      "link": "https://github.com/sherlock-project/sherlock",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Install: pipx install sherlock-project, then run: sherlock username.",
+      "source": "https://github.com/sherlock-project/sherlock"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DgfPM8IoSM8/",
+  "addedAt": "2026-12-15"
+}

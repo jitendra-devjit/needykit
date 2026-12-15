@@ -1,0 +1,25 @@
+{
+  "title": "rea-video: break down any video shot by shot",
+  "summary": "Agent skill and CLI that analyses a video shot by shot and writes a plan to remake it in your own style.",
+  "group": "Video Editing",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "rea-video",
+      "can": "Splits a video into shots and says how each was made; one video at a time and accuracy drops on recompressed downloads",
+      "tags": "video analysis, reverse engineer video, shot breakdown, editing style, claude code skill, ffmpeg, recreate video",
+      "category": "Video editing",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Study how a viral reel is cut, then remake it with your own footage",
+      "type": "skill",
+      "link": "https://github.com/JuneYaooo/rea-video",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Apache-2.0 licence. Needs ffmpeg and Python 3.10+. Tell your agent: Install https://github.com/JuneYaooo/rea-video then break down this video. Use only to learn the structure, not to copy others' footage.",
+      "source": "https://github.com/JuneYaooo/rea-video"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DgM5AmKShIz/",
+  "addedAt": "2026-12-15"
+}

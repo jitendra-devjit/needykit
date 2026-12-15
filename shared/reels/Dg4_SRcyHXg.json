@@ -1,0 +1,25 @@
+{
+  "title": "FingerprintJS: free browser visitor ID library",
+  "summary": "Free JavaScript library that gives each website visitor an ID from browser traits, without logins. The free version is less accurate than the paid one.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "FingerprintJS",
+      "can": "Makes a visitor ID in the browser; accuracy is lower than the paid Fingerprint product and it can be spoofed",
+      "tags": "browser fingerprint, visitor id, tracking, fraud detection, analytics, javascript library, identify users",
+      "category": "App and backend",
+      "where": "Code library (in your project)",
+      "use": "Count unique visitors on your site without asking them to log in",
+      "type": "repo",
+      "link": "https://github.com/fingerprintjs/fingerprintjs",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Install with: npm install @fingerprintjs/fingerprintjs. The paid Fingerprint Identification platform is a separate closed-source product.",
+      "source": "https://github.com/fingerprintjs/fingerprintjs"
+    }
+  ],
+  "url": "https://www.instagram.com/p/Dg4_SRcyHXg/",
+  "addedAt": "2026-12-15"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "OmniGet: free downloader for 1,800+ sites",
+  "summary": "Free open-source desktop app that downloads videos, music and courses you can already access, and offers a local MCP server for agents.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "OmniGet",
+      "can": "Downloads media from many sites using yt-dlp; skips DRM lessons and breaks when sites change",
+      "tags": "video downloader, yt-dlp, download courses, music, torrents, mcp server, desktop app, 4k",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Save a YouTube tutorial for offline study",
+      "type": "tool",
+      "link": "https://github.com/tonhowtf/omniget",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "GPL-3.0 licence. Windows, macOS, Linux. Download from GitHub Releases and check the SHA-256 hash; the installer is unsigned so Windows warns. Add yt-dlp and FFmpeg in Settings. Download only content you have rights to.",
+      "source": "https://github.com/tonhowtf/omniget"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DfrjoLFEntZ/",
+  "addedAt": "2026-12-15"
+}

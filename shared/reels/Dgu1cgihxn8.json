@@ -1,0 +1,25 @@
+{
+  "title": "rustyfiles: fast free File Explorer replacement",
+  "summary": "Free open-source Rust file manager with tabs, dual panes and archive browsing. The 17x speed claim is the developer's own test.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "rustyfiles",
+      "can": "Replaces Windows File Explorer with a faster file manager; macOS build is beta, Linux not released",
+      "tags": "file manager, file explorer, rust, windows 11, fast copy, tabs, dual pane, preview",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Copy a folder with 100,000 small files without freezing",
+      "type": "tool",
+      "link": "https://github.com/gelenmedya/rustyfiles",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence, no account or ads. Windows 11 installer on GitHub Releases (unsigned, SmartScreen may warn); macOS: brew install --cask gelenmedya/rustyfiles/rustyfiles. Beware look-alike sites.",
+      "source": "https://github.com/gelenmedya/rustyfiles"
+    }
+  ],
+  "url": "https://www.instagram.com/p/Dgu1cgihxn8/",
+  "addedAt": "2026-12-15"
+}
