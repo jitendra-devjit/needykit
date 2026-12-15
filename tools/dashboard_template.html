@@ -280,6 +280,8 @@ function shownReels() {
   return list.sort(by[state.sort]);
 }
 
+const starred = (list) => list.filter((x) => x.stars !== undefined && !x.archived).sort((a, b) => b.stars - a.stars);
+
 function sidebar() {
   const side = document.getElementById('side');
   const item = (label, count, active, onclick, lead) =>
@@ -289,7 +291,7 @@ function sidebar() {
     el('div', { class: 'brand' }, el('span', { class: 'logo' }, 'NK'), 'Needykit'),
     item('All finds', String(reels.length), state.page === 'reels' && !state.group && !state.price, () => { state.price = ''; go('reels', '')(); }),
     item('Links and tools', String(uniqueResources(reels).length), state.page === 'links' && !state.kind, go('links', '')),
-    item('Top GitHub repos ★', '25', state.page === 'top', go('top', '')),
+    item('Top GitHub repos ★', String(starred(uniqueResources(reels)).length), state.page === 'top', go('top', '')),
     el('div', { class: 'label' }, 'Type'),
     ...KINDS.map((k) => [k, uniqueResources(reels).filter((x) => kind(x) === k).length]).filter(([, n]) => n)
       .map(([k, n]) => item(k, String(n), state.page === 'links' && state.kind === k, go('links', '', k))),
@@ -383,8 +385,8 @@ function shownLinks() {
 }
 
 function topPage(out) {
-  const list = shownLinks().filter((x) => x.stars !== undefined && !x.archived).sort((a, b) => b.stars - a.stars).slice(0, 25);
-  out.append(el('h1', {}, 'Top GitHub repos'), el('p', { class: 'sub' }, 'The most starred in your collection. Stars show popularity, not quality or safety.'));
+  const list = starred(shownLinks());
+  out.append(el('h1', {}, 'Top GitHub repos'), el('p', { class: 'sub' }, `${list.length} repos, most starred first. Stars show popularity, not quality or safety.`));
   if (!list.length) return out.append(el('div', { class: 'empty' }, 'Nothing found.'));
   out.append(table(['#', 'Name', 'Stars', 'Price', 'What it does', 'Category'], list.map((x, i) => [
     String(i + 1),
