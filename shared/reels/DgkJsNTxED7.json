@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgkJsNTxED7/",
+  "title": "OSIRIS: open-source real-time OSINT dashboard",
+  "summary": "Self-hosted dashboard combining flight tracking, public CCTV feeds, earthquakes, conflict maps and news.",
+  "group": "Security & OSINT",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "OSIRIS",
+      "can": "Real-time OSINT map dashboard in the browser using WebGL; uses public data feeds only.",
+      "tags": "osint, geoint, dashboard, flight tracking, cctv, earthquake, news, map",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Watch global events on one map.",
+      "type": "repo",
+      "link": "https://github.com/simplifaisoul/osiris",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. git clone the repo, then npm install and run per the README.",
+      "source": "https://github.com/simplifaisoul/osiris"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

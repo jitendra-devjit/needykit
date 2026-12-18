@@ -1,0 +1,25 @@
+{
+  "title": "Sniffnet: monitor your network traffic",
+  "summary": "Open-source app that shows which servers and apps your device talks to, for auditing your own network.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Sniffnet",
+      "can": "Shows live network traffic by app and server with notifications; it only sees the machine it runs on, use only on your own network",
+      "tags": "network monitor, traffic, wifi, security, packet, privacy, firewall, audit",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Check which apps send data when you are on public Wi-Fi",
+      "type": "tool",
+      "link": "https://github.com/GyulyVGC/sniffnet",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Apache-2.0 / MIT style licence, free. Download from sniffnet.app or GitHub releases.",
+      "source": "https://github.com/GyulyVGC/sniffnet"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DhCHB0ETjR6/",
+  "addedAt": "2026-12-18"
+}

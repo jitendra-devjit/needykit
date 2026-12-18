@@ -1,0 +1,25 @@
+{
+  "title": "Handy: free offline speech-to-text app",
+  "summary": "A GitHub list reel; the one tool clearly shown is Handy, a free offline dictation app.",
+  "group": "Dev Tools",
+  "confidence": "medium",
+  "resources": [
+    {
+      "name": "Handy",
+      "can": "Turns your speech into text in any text box, fully offline; accuracy depends on the chosen model",
+      "tags": "speech to text, dictation, voice typing, offline, whisper, transcription",
+      "category": "Voice and sound",
+      "where": "Laptop app",
+      "use": "Dictate into your editor or chat box without sending audio to the cloud",
+      "type": "tool",
+      "link": "https://github.com/cjpais/Handy",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence, free. Download the installer from handy.computer or GitHub releases.",
+      "source": "https://github.com/cjpais/Handy"
+    }
+  ],
+  "url": "https://www.instagram.com/p/Dcs3cgvtR0P/",
+  "addedAt": "2026-12-18"
+}

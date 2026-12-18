@@ -1,0 +1,25 @@
+{
+  "title": "Voicebox: open-source local voice studio",
+  "summary": "Open-source desktop voice studio that clones voices, generates speech and dictates into any app, all running on your own machine.",
+  "group": "Voice and Audio",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Voicebox",
+      "can": "Clones a voice from a few seconds of audio, makes speech and dictates into any app locally; needs a decent computer for the models",
+      "tags": "voice clone, text to speech, tts, dictation, speech to text, elevenlabs alternative, offline, voice agent",
+      "category": "Voice and sound",
+      "where": "Laptop app",
+      "use": "Dictate into any app with a hotkey or give your agent a custom voice without paying ElevenLabs",
+      "type": "tool",
+      "link": "https://github.com/jamiepine/voicebox",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence, free, runs locally, no API key needed. Download the app from voicebox.sh or the GitHub releases page.",
+      "source": "https://github.com/jamiepine/voicebox"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DaGI7PJNNWP/",
+  "addedAt": "2026-12-18"
+}

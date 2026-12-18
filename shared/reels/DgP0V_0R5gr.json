@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgP0V_0R5gr/",
+  "title": "Decepticon: autonomous AI red team agent",
+  "summary": "Open-source agent that runs automated penetration tests and security research inside Docker. For authorized testing only.",
+  "group": "Security & OSINT",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Decepticon",
+      "can": "Autonomous red-team agent with a terminal CLI and Docker stack; needs an LLM provider key and must only be used on systems you are allowed to test.",
+      "tags": "security, red team, pentest, hacking agent, vulnerability, cybersecurity, docker, ai agent",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Practise an automated security assessment on your own lab machines.",
+      "type": "repo",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "Apache-2.0. Needs Docker with Compose v2 and an LLM API key (may cost money). Install: curl -fsSL https://decepticon.red/install | bash, then run decepticon onboard.",
+      "source": "https://github.com/BitterSecurity/Decepticon"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

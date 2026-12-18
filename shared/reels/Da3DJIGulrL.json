@@ -1,0 +1,25 @@
+{
+  "title": "Ghost Downloader 3: fast open-source downloader",
+  "summary": "Cross-platform download manager with chunked fast downloads, site parsers and a browser extension.",
+  "group": "Dev Tools",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Ghost Downloader 3",
+      "can": "Downloads files in parallel chunks with a browser extension and aria2-style RPC; it will not help with content you have no right to download",
+      "tags": "downloader, download manager, fast download, aria2, browser extension, youtube, huggingface",
+      "category": "Files, security and jobs",
+      "where": "Laptop app",
+      "use": "Speed up big model or release downloads from GitHub and Hugging Face",
+      "type": "tool",
+      "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "GPL-3.0 licence, free. Get installers from GitHub releases or gd.xychr.com.",
+      "source": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    }
+  ],
+  "url": "https://www.instagram.com/p/Da3DJIGulrL/",
+  "addedAt": "2026-12-18"
+}

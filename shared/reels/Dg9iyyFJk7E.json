@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/Dg9iyyFJk7E/",
+  "title": "Explainer Video: 100+ YouTube animation styles in code",
+  "summary": "A Claude Code or Codex skill with 132 Three.js and Canvas templates that copy the look of popular YouTube explainer channels. One prompt makes a 1080p MP4 with voice and captions. The link in the caption is dead; the matching repo is doorlessai/explainer-video.",
+  "group": "Video Editing",
+  "confidence": "medium",
+  "resources": [
+    {
+      "name": "explainer-video",
+      "can": "Makes a 1080p explainer video from one prompt using 100+ ready YouTube-style templates; needs an AI coding agent and does not generate real footage.",
+      "tags": "video, animation, explainer, youtube style, motion graphics, threejs, canvas, faceless channel, mp4",
+      "category": "Making shorts",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Make a Kurzgesagt-style explainer from a topic without paying for an AI video model.",
+      "type": "repo",
+      "link": "https://github.com/doorlessai/explainer-video",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Needs an AI coding agent (Claude Code, Codex or Cursor) and a laptop with Node; the agent itself may need a paid plan. See Quick Start in the README.",
+      "source": "https://github.com/doorlessai/explainer-video"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

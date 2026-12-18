@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgzvNDeG7qa/",
+  "title": "Anti AI-slop design skills for Claude Code",
+  "summary": "A list of free Claude Code design skills. Two were new: awesome-design-md and diagram-design.",
+  "group": "Claude Skills/MCP",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "awesome-design-md",
+      "can": "Collection of DESIGN.md files that copy real brand design systems so a coding agent builds a matching UI; reference only.",
+      "tags": "design system, design.md, ui, brand, frontend, claude code, styling",
+      "category": "Images and design",
+      "where": "Inside Claude Code / an AI agent",
+      "use": "Drop a DESIGN.md into your project so Claude builds in that style.",
+      "type": "repo",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Copy a DESIGN.md file from the repo into your project.",
+      "source": "https://github.com/VoltAgent/awesome-design-md"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

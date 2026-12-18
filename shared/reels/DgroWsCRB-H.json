@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgroWsCRB-H/",
+  "title": "Vulnerator AI: AI pentest agent on Kali",
+  "summary": "Open-source agent that runs an observe-orient-decide-act pentest loop with Hermes Agent and a Kali container. For authorized testing only.",
+  "group": "Security & OSINT",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "vulnerator-ai",
+      "can": "Automated pentest agent using Hermes Agent and Kali tools in Docker; needs an OpenRouter key and permission to test the target.",
+      "tags": "pentest, kali linux, security agent, hermes agent, vulnerability scan, docker, mcp",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Run a guided security test on your own lab network.",
+      "type": "repo",
+      "link": "https://github.com/irraz/vulnerator-ai",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Needs Docker with Compose v2, openssl and an OpenRouter API key (model use may cost money). Use the installer in the README, then docker compose exec -it ooda-agent hermes chat.",
+      "source": "https://github.com/irraz/vulnerator-ai"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

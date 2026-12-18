@@ -1,0 +1,40 @@
+{
+  "url": "https://www.instagram.com/p/Dg-EB6uzEE9/",
+  "title": "Free alternatives: Obsidian and LanguageTool",
+  "summary": "List of free alternatives to paid apps. Two were not saved before: Obsidian (notes) and LanguageTool (grammar).",
+  "group": "AI Tool Lists",
+  "confidence": "medium",
+  "resources": [
+    {
+      "name": "Obsidian",
+      "can": "Notes app that keeps plain Markdown files on your laptop; core app is free, Sync and Publish are paid, and the app itself is not open source.",
+      "tags": "notes, markdown, notion alternative, knowledge base, second brain, local notes",
+      "category": "Learning, data and stock",
+      "where": "Laptop app",
+      "use": "Keep project notes locally instead of paying for Notion.",
+      "type": "tool",
+      "link": "https://obsidian.md",
+      "verified": true,
+      "pricing": "free",
+      "openSource": false,
+      "about": "Free for personal use and commercial use needs no payment (optional licence). Paid extras: Sync and Publish. Download the app from obsidian.md.",
+      "source": "https://obsidian.md/pricing"
+    },
+    {
+      "name": "LanguageTool",
+      "can": "Checks grammar and spelling in 25+ languages; free plan limits text to 2,000 characters per field, Premium adds more checks.",
+      "tags": "grammar, spelling, grammarly alternative, proofreading, writing, browser extension",
+      "category": "Files, security and jobs",
+      "where": "Website",
+      "use": "Proof-read a cover letter instead of paying for Grammarly.",
+      "type": "tool",
+      "link": "https://languagetool.org",
+      "verified": true,
+      "pricing": "freemium",
+      "openSource": true,
+      "about": "Core is open source (LGPL-2.1). Free Basic plan has browser add-ons; Premium is paid, price not confirmed.",
+      "source": "https://languagetool.org/premium"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "ArcReel: self-hosted AI video workspace",
+  "summary": "Open-source workspace that turns a story or script into characters, storyboards and short videos using AI providers you connect.",
+  "group": "Video Editing",
+  "confidence": "medium",
+  "resources": [
+    {
+      "name": "ArcReel",
+      "can": "Plans scenes and generates assets and video with AI agents; you must self-host it and bring your own AI provider keys, so generation can cost money",
+      "tags": "ai video, storyboard, script to video, short video, self hosted, agent, comics, reels",
+      "category": "Making shorts",
+      "where": "Laptop (command line)",
+      "use": "Turn a short story into a storyboarded AI video",
+      "type": "repo",
+      "link": "https://github.com/ArcReel/ArcReel",
+      "verified": true,
+      "pricing": "unknown",
+      "openSource": true,
+      "about": "AGPL-3.0 licence. Software is free but video and image generation need your own provider keys (cost unknown). Install steps are in the README (docker based).",
+      "source": "https://github.com/ArcReel/ArcReel"
+    }
+  ],
+  "url": "https://www.instagram.com/p/DerJz42ROXP/",
+  "addedAt": "2026-12-18"
+}

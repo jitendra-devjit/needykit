@@ -1,0 +1,55 @@
+{
+  "url": "https://www.instagram.com/p/DgfGn1ntXFD/",
+  "title": "10 self-hosted GitHub repos: APIs, MCP, Langflow, OpenHands",
+  "summary": "List of open-source repos. New ones: Public APIs, Awesome MCP Servers, Langflow and OpenHands.",
+  "group": "GitHub Repos",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Awesome MCP Servers",
+      "can": "Curated list of MCP servers to extend AI agents; a list, not a tool.",
+      "tags": "mcp, mcp server, awesome list, agent tools, claude",
+      "category": "Boosting Claude",
+      "where": "Website",
+      "use": "Find an MCP server for a database or browser.",
+      "type": "repo",
+      "link": "https://github.com/punkpeye/awesome-mcp-servers",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Browse the README.",
+      "source": "https://github.com/punkpeye/awesome-mcp-servers"
+    },
+    {
+      "name": "Langflow",
+      "can": "Drag-and-drop builder for AI agents and workflows; needs Python and your own model key.",
+      "tags": "langflow, ai agent builder, workflow, low code, rag, visual builder",
+      "category": "Coding agents and automation",
+      "where": "Laptop (command line)",
+      "use": "Build a chat-with-your-documents flow visually.",
+      "type": "tool",
+      "link": "https://github.com/langflow-ai/langflow",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Needs Python 3.11 to 3.14 and uv. Install: uv pip install langflow -U (or Docker). Model keys may cost money.",
+      "source": "https://github.com/langflow-ai/langflow"
+    },
+    {
+      "name": "OpenHands",
+      "can": "AI software-engineer agent that edits code and runs commands in a Docker sandbox; needs Docker, Node 24 and an LLM key.",
+      "tags": "openhands, coding agent, ai software engineer, autonomous, docker, devin alternative",
+      "category": "Coding agents and automation",
+      "where": "Laptop (command line)",
+      "use": "Let an agent fix an issue in a test repo.",
+      "type": "tool",
+      "link": "https://github.com/OpenHands/OpenHands",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "MIT licence. Needs Node.js 24+, uv and Docker; install: npm install -g @openhands/agent-canvas. LLM key may cost money.",
+      "source": "https://github.com/OpenHands/OpenHands"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

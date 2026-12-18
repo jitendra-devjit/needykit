@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgVE4rCRhS3/",
+  "title": "ShadowBroker: open-source geospatial intel dashboard",
+  "summary": "Self-hosted dashboard that maps live global data such as flights, satellites and news for OSINT work.",
+  "group": "Security & OSINT",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "ShadowBroker",
+      "can": "Self-hosted map dashboard for open-source intelligence; optional Shodan key; use only public data legally.",
+      "tags": "osint, geoint, map, flight tracking, satellites, dashboard, threat intelligence, self hosted",
+      "category": "Files, security and jobs",
+      "where": "Laptop (command line)",
+      "use": "Explore real-time global data on your own machine.",
+      "type": "repo",
+      "link": "https://github.com/BigBodyCobain/Shadowbroker",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "AGPL-3.0 licence. Run with Docker: git clone the repo, docker compose pull, docker compose up -d. Optional API keys for extra sources.",
+      "source": "https://github.com/BigBodyCobain/Shadowbroker"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}

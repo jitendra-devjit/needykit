@@ -1,0 +1,25 @@
+{
+  "url": "https://www.instagram.com/p/DgpL8QURqR-/",
+  "title": "70 hands-on cybersecurity projects",
+  "summary": "Open-source collection of 70 projects from beginner to advanced with source code and learning roadmaps.",
+  "group": "Security & OSINT",
+  "confidence": "high",
+  "resources": [
+    {
+      "name": "Cybersecurity-Projects",
+      "can": "Collection of 70 practice projects with code and roadmaps; learning material, not a ready-made tool.",
+      "tags": "cybersecurity, projects, learning, infosec, roadmap, beginner, source code",
+      "category": "Learning, data and stock",
+      "where": "Website",
+      "use": "Pick one project a week to build security skills for a portfolio.",
+      "type": "repo",
+      "link": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "verified": true,
+      "pricing": "free",
+      "openSource": true,
+      "about": "AGPL-3.0 licence. Just clone or browse the repo; each project lists its own setup.",
+      "source": "https://github.com/CarterPerez-dev/Cybersecurity-Projects"
+    }
+  ],
+  "addedAt": "2026-12-18"
+}
